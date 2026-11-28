@@ -40,11 +40,11 @@ Antworte kurz in eigenen Worten. Ergänze unter jeder Frage deine Antwort.
    <p id="info" class="hinweis">Treffpunkt: Bibliothek</p>
    ```
 
-   **Antwort:**
+   **Antwort: nav ist eine Navigationsbar mit einem Dropdown-Menü und im Dropdown-Menü sind mehrere Anker. .hinweis damit wird die Hinweisklasse von CSS in HTML angesprochen. #info, dieser Link führt zur ID-Info. p heißt Paragraph und ist ein Textabschnitt**
 
 8. Eine Karte hat einen Rahmen. Wo liegen `padding` und `margin` relativ zu Inhalt und Rahmen? Welcher Wert vergrößert den Abstand **innerhalb** der Karte?
 
-   **Antwort:**
+   **Antwort: padding ist der Abstand zwischen Karte und Border, Margin ist der Abstand zur nächsten Border. Das heißt, erst kommt die Karte, dann kommt Padding, dann Border, dann Margin.**
 
 9. Für `<p id="meldung" class="hinweis">Hallo</p>` gelten diese Regeln. Welche Textfarbe gewinnt und warum?
 
@@ -60,13 +60,13 @@ Antworte kurz in eigenen Worten. Ergänze unter jeder Frage deine Antwort.
    }
    ```
 
-   **Antwort:**
+   **Antwort: ich würde sagen P gewinnt, weil P ganz außen steht und alles umschließt. Blau. meine Antwort ist falsch, ich habe sie nachgeguckt, aber erst nachdem ich die Antwort gegeben habe, sie ist rot, weil ID eindeutig ist, ist das stärkste. Danach kommt Class und danach kommt Selektor. meine Eselsbrücke ist je rarer ein Element, desto stärker.**
 
 ## Teil 4: Reflexion
 
-- Was war leicht?
-- Was war schwierig?
-- Welche Konzepte möchtest du in der nächsten Sitzung noch einmal erklärt bekommen?
-- Hast du die Aufgaben selbstständig gelöst oder externe Quellen verwendet? Falls ja, welche?
+- Was war leicht? Ich fand es gut, am Anfang war es einfach, Anforderungsbereich. 1, 2 und 3 waren für mich deutlich getrennt. Das ist cool.
+- Was war schwierig? 7, 8 und 9.
+- Welche Konzepte möchtest du in der nächsten Sitzung noch einmal erklärt bekommen? Wir können gerne bei der nächsten Sitzung alles nochmal durchgehen, ohne Hilfe, denn merke ich auch, was sitzen geblieben ist.
+- Hast du die Aufgaben selbstständig gelöst oder externe Quellen verwendet? Falls ja, welche? Manchmal habe ich Claude gefragt. Bei dem Boxmodell habe Quellcode anzeigen gedrückt und mir das Boxmodell angeguckt?
 
 **Meine Antworten:**

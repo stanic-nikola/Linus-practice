@@ -20,14 +20,15 @@ Erstelle in `index.html` und `styles.css` eine kleine Seite für einen fiktiven 
 4. Im Abschnitt `#anmeldung` stehen eine zweite Überschrift, ein kurzer Hinweis und ein Formular. Verwende `action="#anmeldung"` und `method="get"`. Das ist nur eine lokale Demo: Der Browser zeigt die eingegebenen Werte in der URL; es werden keine Daten gespeichert.
 5. Das Formular enthält diese Felder mit jeweils passendem `label`, eindeutiger `id` und dem angegebenen `name`:
 
-   | Beschriftung | `type` | `name` | Pflichtfeld? |
-   | --- | --- | --- | --- |
-   | Vorname | `text` | `vorname` | ja |
-   | E-Mail-Adresse | `email` | `email` | ja |
-   | Wunschtermin | `date` | `termin` | ja |
-   | Erinnerung per E-Mail | `checkbox` | `erinnerung` | nein |
+   | Beschriftung          | `type`     | `name`       | Pflichtfeld? |
+   | --------------------- | ---------- | ------------ | ------------ |
+   | Vorname               | `text`     | `vorname`    | ja           |
+   | E-Mail-Adresse        | `email`    | `email`      | ja           |
+   | Wunschtermin          | `date`     | `termin`     | ja           |
+   | Erinnerung per E-Mail | `checkbox` | `erinnerung` | nein         |
 
    Ergänze einen Button zum Absenden. Das `for` jedes Labels muss auf die `id` seines Feldes zeigen. Das Kontrollkästchen erhält `value="ja"`.
+
 6. Im `footer` steht ein kurzer Hinweis, dass die Seite eine Übung ist. Nutze die vorhandene Klasse `karte` für beide Inhaltsabschnitte.
 
 ### CSS

@@ -1,13 +1,61 @@
 /* TODO: body mit Hintergrund, Textfarbe, Zeilenabstand und margin gestalten. */
-
+body {
+  background-color: #f3f7fb;
+  color: #1d2a35;
+  padding: 0px;
+  margin: 0px;
+  line-height: 1.5;
+}
 /* TODO: header und seine Navigationslinks gestalten. */
-
+header,
+nav {
+  background-color: #17324d;
+  color: white;
+  padding: 10px;
+}
+header nav {
+  background-color: #214466;
+  text-align: center;
+}
+header nav a {
+  margin-right: 10px;
+  color: white;
+}
 /* TODO: main auf höchstens 720px begrenzen, mittig setzen und seitlich polstern. */
-
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
 /* TODO: .karte mit Hintergrund, Rahmen sowie Innen- und Außenabstand gestalten. */
-
+.karte {
+  background-color: white;
+  padding: 5px;
+  border: 1px dashed gray;
+  margin: 2px;
+}
 /* TODO: #anmeldung durch einen farbigen linken Rand hervorheben. */
-
+#anmeldung {
+  border-left: 3px dashed #0b7285;
+}
 /* TODO: h1 und h2 gemeinsam ohne oberen Außenabstand gestalten. */
-
+h1,
+h2 {
+  margin-top: 0px;
+}
 /* TODO: Beschriftungen, Eingabefelder, Button und footer lesbar gestalten. */
+label {
+  display: block;
+  margin-top: 5px;
+}
+input {
+  padding: 5px;
+  margin-bottom: 5px;
+}
+button {
+  background-color: blue;
+  border: 5px dashed red;
+}
+footer {
+  padding: 5px;
+}
