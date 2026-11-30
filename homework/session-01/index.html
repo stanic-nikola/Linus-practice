@@ -30,15 +30,17 @@
       </section>
 
       <section id="anmeldung" class="karte">
-        <h2>Anmelden</h2>
-        <form action="/login" method="post">
-          <label for="username">Benutzername:</label>
-          <input type="text" name="username" id="username" />
-          <label for="password">Passwort:</label>
-          <input type="password" name="password" id="password" />
+        <h2>Anmeldung</h2>
+        <p>das Anmeldeformular ist Pflicht.</p>
+        <form action="#anmeldung" method="get">
+          <label for="vorname">Vorname:</label>
+          <input type="vorname" name="vorname" id="vorname" required />
           <label for="mail">E-Mail: </label>
-          <input type="email" name="mail" id="mail" />
-          <button type="submit">Login</button>
+          <input type="email" name="mail" id="mail" required />
+          <label for="termin">Wunschtermin:</label>
+          <input type="date" name="termin" id="termin" required />
+          <label> <input type="checkbox" id="erinnerung" />Erinnerung per E-Mail </label>
+          <button type="submit">Anmelden</button>
         </form>
         <!-- TODO: Überschrift, Hinweis und Demo-Formular mit vier korrekt beschrifteten Feldern. -->
       </section>
