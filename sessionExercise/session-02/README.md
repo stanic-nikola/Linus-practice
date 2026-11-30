@@ -54,6 +54,32 @@ php -S localhost:8000
 
 Lass das Terminal geöffnet. Jede Anfrage erscheint dort als Log-Zeile. Beenden mit `Strg` + `C`.
 
+### Alternative: PHP über Docker (ohne lokale Installation)
+
+Wenn PHP nicht installiert ist, aber Docker verfügbar ist, kannst du den Server auch in einem Container starten. Docker muss vorher laufen:
+
+- **Docker Desktop:** Programm starten (Wal-Symbol in der Menüleiste).
+- **[Colima](https://github.com/abiosoft/colima) (macOS):** `colima status` prüft, ob es läuft, und `colima start` startet es. Colima gibt standardmäßig nur deinen Benutzerordner (`~`) für Container frei. Das Repository muss also darin liegen.
+
+Danach:
+
+```bash
+cd sessionExercise/session-02
+docker run --rm -it -p 8000:8000 -v "$PWD":/app -w /app php:8.3-cli php -S 0.0.0.0:8000
+```
+
+- `-p 8000:8000` macht Port 8000 des Containers auf deinem Rechner erreichbar.
+- `-v "$PWD":/app` stellt den aktuellen Ordner im Container unter `/app` bereit. Änderungen an den Dateien sind sofort sichtbar.
+- `0.0.0.0` statt `localhost` ist nötig, damit der Server von außerhalb des Containers erreichbar ist.
+- Im Browser öffnest du trotzdem ganz normal `http://localhost:8000/…`. Beenden mit `Strg` + `C`.
+- Windows (PowerShell): `${PWD}` statt `"$PWD"` schreiben.
+
+Auch die PHP-Dateien und Tests lassen sich so im Terminal ausführen, z. B.:
+
+```bash
+docker run --rm -v "$PWD":/app -w /app php:8.3-cli php live-coding/tests/run-tests.php
+```
+
 > **Warum nicht Live Server?** Live Server liefert Dateien nur unverändert aus. PHP-Code muss aber **auf dem Server ausgeführt** werden, bevor die Antwort an den Browser geht. Mehr dazu in [Übung 1 von Modul 5](module-05-php/README.md#5-warum-reicht-live-server-nicht).
 
 ## Übersicht und Adressen

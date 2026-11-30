@@ -1,18 +1,18 @@
-# Teil A: HTTP-Theorie
+# Teil 1: Theorie (Module 1–4)
 
-Antworte in eigenen Worten direkt unter jeder Frage. Denk an die Regeln aus dem Feedback zu Hausaufgabe 1:
+Antworte in eigenen Worten direkt unter jeder Frage. Denk an die drei Regeln aus dem Feedback zu Hausaufgabe 1:
 
-1. **Beantworte jede Teilfrage.** Viele Fragen haben zwei oder drei Teile.
-2. **Verwende die Fachbegriffe korrekt** (Request, Response, Header, Body, Statuscode, Methode …).
+1. **Beantworte jede Teilfrage.** Die meisten Fragen haben zwei oder drei Teile. Hake sie einzeln ab.
+2. **Verwende die Fachbegriffe korrekt**, z. B. _Element_, _Attribut_, _Selektor_, _Request_, _Response_, _Header_, _Statuscode_.
 3. **Gib ein konkretes Beispiel**, wenn danach gefragt wird.
 
-Grundlage: [Theorie Modul 4](../../sessionExercise/session-02/module-04-http/theory.md)
+Nachschlagen darfst du in den Unterlagen aus den Sitzungen, z. B. in der [HTTP-Theorie](../../sessionExercise/session-02/module-04-http/theory.md). Schreib aber in eigenen Worten.
 
 ---
 
-## Frage 1 – Zustandslosigkeit
+## Frage 1 – Vom Eintippen bis zur fertigen Seite (Modul 1)
 
-Was bedeutet es, dass HTTP **zustandslos** ist? Nenne einen Vorteil dieser Eigenschaft und erkläre an einem Beispiel aus dem Alltag (z. B. Onlineshop), welches Problem dadurch entsteht.
+Du gibst `https://www.example.com/kontakt` im Browser ein. Beschreibe die Aufgaben von **Client** und **Server** und nenne die Schritte in der richtigen Reihenfolge, bis die Seite angezeigt wird. Erwähne dabei DNS, den Verbindungsaufbau, Request, Response und das Darstellen.
 
 **✍️ Deine Antwort:**
 
@@ -20,23 +20,9 @@ Was bedeutet es, dass HTTP **zustandslos** ist? Nenne einen Vorteil dieser Eigen
 
 ---
 
-## Frage 2 – Client und Server
+## Frage 2 – HTML, CSS und JavaScript (Modul 1)
 
-Beschreibe die Rollen von Client und Server. Wer beginnt die Kommunikation? Nenne zwei Beispiele für Clients, die **kein** Browser sind.
-
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 3 – URI, URL und URN
-
-Erkläre den Unterschied zwischen URI, URL und URN. Ordne die folgenden Beispiele zu und begründe kurz:
-
-- `https://www.fh-aachen.de/studium`
-- `urn:isbn:978-3-89864-829-7`
-- `mailto:info@example.org`
+Welche Aufgabe hat jede der drei Sprachen? Gib zu **jeder** ein kurzes Codebeispiel (eine Zeile reicht).
 
 **✍️ Deine Antwort:**
 
@@ -44,21 +30,15 @@ Erkläre den Unterschied zwischen URI, URL und URN. Ordne die folgenden Beispiel
 
 ---
 
-## Frage 4 – Aufbau einer URL
+## Frage 3 – Element und Attribut (Modul 2)
 
-Zerlege die folgende URL in ihre Bestandteile (Schema, Host, Port, Pfad, Query-Parameter, Fragment). Welcher Bestandteil wird **nicht** an den Server gesendet, und warum?
+**a)** Erkläre den Unterschied zwischen einem **Element** und einem **Attribut**. Nenne im folgenden Code das Element und alle Attribute (jeweils mit Name und Wert).
 
-`https://shop.example.org:8443/produkte/suche?kategorie=buecher&seite=2#ergebnisse`
+**b)** In welchem Teil des HTML5-Grundgerüsts steht das Element `<title>`, und wo sieht man seinen Inhalt im Browser?
 
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 5 – URL-Encoding
-
-Warum gibt es URL-Encoding? Wie sieht die Query aus, wenn ein Suchfeld mit `name="q"` den Wert `Tom & Jerry` per GET sendet? Was würde der Server ohne Kodierung falsch verstehen?
+```html
+<a href="#anmeldung" class="button">Jetzt anmelden</a>
+```
 
 **✍️ Deine Antwort:**
 
@@ -66,9 +46,55 @@ Warum gibt es URL-Encoding? Wie sieht die Query aus, wenn ein Suchfeld mit `name
 
 ---
 
-## Frage 6 – Aufbau von Request und Response
+## Frage 4 – Formulare (Modul 2)
 
-Aus welchen vier Teilen besteht eine HTTP-Nachricht? Schreibe einen vollständigen, minimalen `GET`-Request für die Seite `/kontakt` auf dem Host `www.example.org` und die passende erfolgreiche Response (mit Statuszeile, mindestens zwei Headern und kurzem HTML-Body).
+Erkläre die Aufgabe der Attribute `action`, `method` und `name` in einem Formular. Wozu dienen `for` beim `label` und `id` beim `input`? Was passiert mit einem Feld, das **kein** `name`-Attribut hat?
+
+**✍️ Deine Antwort:**
+
+>
+
+---
+
+## Frage 5 – Selektoren (Modul 3)
+
+Erkläre die folgenden fünf Selektorarten. Gib zu jeder **ein eigenes CSS-Beispiel** und sage in einem Satz, **welche Elemente** davon getroffen werden.
+
+| Selektorart             | Beispiel | Was wird getroffen? |
+| ----------------------- | -------- | ------------------- |
+| Elementselektor         |          |                     |
+| Klassenselektor         |          |                     |
+| ID-Selektor             |          |                     |
+| Gruppierter Selektor    |          |                     |
+| Nachfahrenselektor      |          |                     |
+
+---
+
+## Frage 6 – Box-Modell und Spezifität (Modul 3)
+
+**a)** Nenne die vier Bereiche des Box-Modells von innen nach außen. Wie breit ist die Box insgesamt (ohne `box-sizing`), wenn `width: 200px; padding: 10px; border: 2px solid; margin: 20px;` gesetzt ist? Zeige den Rechenweg.
+
+**b)** Welche Farbe hat der Text? Begründe mit dem Begriff **Spezifität**.
+
+```html
+<p id="hinweis" class="wichtig">Bitte Ausweis mitbringen.</p>
+```
+
+```css
+#hinweis { color: green; }
+.wichtig { color: red; }
+p { color: blue; }
+```
+
+**✍️ Deine Antwort:**
+
+>
+
+---
+
+## Frage 7 – Aufbau von Request und Response (Modul 4)
+
+Aus welchen vier Teilen besteht eine HTTP-Nachricht? Schreibe einen vollständigen `GET`-Request für die Seite `/kurse?semester=3` auf dem Host `campus.example.org` **und** eine passende erfolgreiche Response mit Statuszeile, mindestens zwei Headern und einem kurzen HTML-Body.
 
 **✍️ Deine Antwort:**
 
@@ -78,35 +104,9 @@ Aus welchen vier Teilen besteht eine HTTP-Nachricht? Schreibe einen vollständig
 
 ---
 
-## Frage 7 – GET vs. POST
+## Frage 8 – GET vs. POST (Modul 4)
 
-Nenne vier Unterschiede zwischen `GET` und `POST`. Ist `POST` sicherer als `GET`? Begründe deine Antwort.
-
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 8 – Szenario: die richtige Methode
-
-Welche HTTP-Methode passt jeweils? Begründe jede Wahl in einem Satz.
-
-| Szenario                                                                         | Methode | Begründung |
-| -------------------------------------------------------------------------------- | ------- | ---------- |
-| a) Die Liste aller Kurse wird angezeigt.                                         |         |            |
-| b) Ein neuer Kommentar wird unter einen Beitrag geschrieben.                     |         |            |
-| c) Nur die E-Mail-Adresse eines bestehenden Profils wird geändert.               |         |            |
-| d) Ein Benutzerkonto wird gelöscht.                                              |         |            |
-| e) Ein Programm will nur wissen, wie groß eine Datei ist, ohne sie herunterzuladen. |      |            |
-| f) Eine Suchseite soll als Lesezeichen gespeichert werden können.                |         |            |
-| g) Ein komplettes Profil wird durch eine neue Version ersetzt.                   |         |            |
-
----
-
-## Frage 9 – HTTP-Header
-
-Was sind HTTP-Header? Erkläre die Aufgabe der folgenden Header und gib an, ob sie im Request, in der Response oder in beiden vorkommen: `Host`, `User-Agent`, `Content-Type`, `Location`, `Set-Cookie`.
+Nenne **vier** Unterschiede zwischen `GET` und `POST`. Wann verwendest du welche Methode (je ein Beispiel)? Ist `POST` sicherer als `GET`? Begründe.
 
 **✍️ Deine Antwort:**
 
@@ -114,29 +114,45 @@ Was sind HTTP-Header? Erkläre die Aufgabe der folgenden Header und gib an, ob s
 
 ---
 
-## Frage 10 – Szenario: der richtige Statuscode
+## Frage 9 – Szenario: die richtige Methode (Modul 4)
 
-Welcher Statuscode passt jeweils? Nenne Code **und** Bezeichnung und begründe kurz.
+Welche HTTP-Methode passt? Begründe jede Wahl in einem Satz.
 
-| Szenario                                                                                   | Statuscode | Begründung |
-| ------------------------------------------------------------------------------------------ | ---------- | ---------- |
-| a) Die angefragte Seite wurde erfolgreich geliefert.                                       |            |            |
-| b) Ein neuer Benutzer wurde erfolgreich angelegt.                                          |            |            |
-| c) Die Seite `/impressum.html` gibt es nicht.                                              |            |            |
-| d) Die Seite ist dauerhaft unter einer neuen Adresse erreichbar.                           |            |            |
-| e) Eine nicht angemeldete Person ruft den internen Bereich auf.                            |            |            |
-| f) Eine angemeldete Person ohne Admin-Rechte ruft die Admin-Seite auf.                     |            |            |
-| g) Im PHP-Skript tritt ein Programmierfehler auf.                                          |            |            |
-| h) Der Browser hat die Datei im Cache, und sie hat sich seitdem nicht geändert.            |            |            |
-| i) Ein Formular wird mit `DELETE` an eine Adresse geschickt, die nur `GET` und `POST` erlaubt. |        |            |
-
-Erkläre zusätzlich: Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
+| Szenario                                                                    | Methode | Begründung |
+| --------------------------------------------------------------------------- | ------- | ---------- |
+| a) Die Liste aller Lerngruppen wird angezeigt.                              |         |            |
+| b) Eine neue Lerngruppe wird angelegt.                                      |         |            |
+| c) Nur der Raum einer bestehenden Lerngruppe wird geändert.                 |         |            |
+| d) Eine Lerngruppe wird gelöscht.                                           |         |            |
+| e) Ein Programm will nur die Header einer Seite sehen, ohne den Body.       |         |            |
 
 ---
 
-## Frage 11 – HTTPS
+## Frage 10 – Szenario: der richtige Statuscode (Modul 4)
 
-Was ist der Unterschied zwischen HTTP und HTTPS? Nenne die drei Schutzziele, die TLS erfüllt, und erkläre jedes in einem Satz. Welche Informationen kann ein Angreifer im selben WLAN trotz HTTPS noch sehen?
+Welcher Statuscode passt? Nenne **Code und Bezeichnung** und begründe kurz.
+
+| Szenario                                                                   | Statuscode | Begründung |
+| -------------------------------------------------------------------------- | ---------- | ---------- |
+| a) Die Seite wurde erfolgreich geliefert.                                  |            |            |
+| b) Eine neue Anmeldung wurde gespeichert.                                  |            |            |
+| c) Die Adresse `/raumplan.html` gibt es nicht.                             |            |            |
+| d) Die Seite ist dauerhaft unter einer neuen Adresse erreichbar.           |            |            |
+| e) Eine nicht angemeldete Person ruft den internen Bereich auf.            |            |            |
+| f) Auf dem Server ist ein Programmfehler aufgetreten.                      |            |            |
+
+Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
+
+---
+
+## Frage 11 – URL, Query und URL-Encoding (Modul 4)
+
+Zerlege die URL in Schema, Host, Port, Pfad, Query-Parameter und Fragment:
+
+`https://campus.example.org:8443/lerngruppen/suche?fach=Web+Engineering&ort=Aachen#ergebnisse`
+
+**a)** Welcher Teil wird **nicht** an den Server geschickt, und wofür wird er verwendet?
+**b)** Wie sieht die Query aus, wenn das Feld `name="fach"` den Wert `HTML & CSS` per GET sendet? Warum muss das `&` kodiert werden?
 
 **✍️ Deine Antwort:**
 
@@ -144,54 +160,10 @@ Was ist der Unterschied zwischen HTTP und HTTPS? Nenne die drei Schutzziele, die
 
 ---
 
-## Frage 12 – Keep-Alive und HTTP-Versionen
+## Frage 12 – Zustandslosigkeit und HTTPS (Modul 4)
 
-Was bedeutet **Keep-Alive**, und warum wurde es mit HTTP/1.1 zum Standard? Vergleiche dazu kurz, wie HTTP/1.0 und HTTP/1.1 Verbindungen nutzen.
-
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 13 – Pipelining und Multiplexing
-
-Erkläre den Unterschied zwischen **Pipelining** (HTTP/1.1) und **Multiplexing** (HTTP/2). Was ist **Head-of-Line-Blocking**, und welches der beiden Verfahren löst es (auf HTTP-Ebene)?
-
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 14 – HTTP/3 und QUIC
-
-Auf welchem Transportprotokoll basiert HTTP/3? Welches Problem von HTTP/2 über TCP löst QUIC? Nenne einen weiteren Vorteil von HTTP/3.
-
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 15 – Forward Proxy und Reverse Proxy
-
-Erkläre den Unterschied zwischen einem Forward Proxy und einem Reverse Proxy. Nenne für jeden ein typisches Einsatzbeispiel. Was hat ein CDN mit einem Reverse Proxy zu tun?
-
-**✍️ Deine Antwort:**
-
->
-
----
-
-## Frage 16 – Praxis: Developer Tools
-
-Öffne eine Webseite deiner Wahl (nicht example.com) mit geöffnetem Network-Tab.
-
-1. Welche Seite hast du untersucht?
-2. Wie viele Requests wurden insgesamt geladen?
-3. Nenne für das Hauptdokument: Methode, Statuscode, HTTP-Version und `Content-Type`.
-4. Finde eine Anfrage mit einem anderen Statuscode als `200` (z. B. `204`, `301`, `304`). Welcher ist es, und was bedeutet er?
+**a)** Was bedeutet es, dass HTTP **zustandslos** ist? Welches Problem entsteht dadurch bei einem Login, und welcher Mechanismus löst es?
+**b)** Was ist der Unterschied zwischen HTTP und HTTPS? Nenne die drei Schutzziele von TLS.
 
 **✍️ Deine Antwort:**
 

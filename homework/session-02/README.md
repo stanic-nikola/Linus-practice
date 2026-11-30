@@ -1,161 +1,132 @@
-# Hausaufgabe 02: HTTP und PHP
+# Hausaufgabe 02: Wiederholung Module 1–4
 
-**Zeit:** etwa 60–90 Minuten · **Hilfsmittel:** VS Code, Terminal, PHP 8, Browser mit Developer Tools, PHP-Dokumentation ([php.net](https://www.php.net/manual/de/)) · **Abgabe:** deine bearbeiteten Dateien aus diesem Ordner
+**Zeit:** etwa 75–90 Minuten · **Hilfsmittel:** VS Code, Live Server, Browser mit Developer Tools, Terminal mit `curl`, Dokumentation (z. B. [MDN](https://developer.mozilla.org/de/)) · **Abgabe:** deine bearbeiteten Dateien aus diesem Ordner
 
-Diese Hausaufgabe wiederholt die Inhalte aus Sitzung 2: das HTTP-Protokoll (Modul 4) und die PHP-Grundlagen (Modul 5). Bearbeite die drei Teile der Reihe nach. Schreibe Erklärungen in eigenen Worten. Wenn du etwas nachschlägst, notiere die Quelle in der Reflexion am Ende von [theory.md](theory.md).
+Diese Hausaufgabe wiederholt alles, was wir bisher gemeinsam gemacht haben: Web-Grundlagen (Modul 1), HTML (Modul 2), CSS (Modul 3) und das HTTP-Protokoll (Modul 4). PHP brauchst du dafür **nicht**.
 
-> **Bitte keine KI-Werkzeuge** (ChatGPT, Copilot usw.) zum Lösen verwenden. Es geht darum, dass **du** die Grundlagen sicher beherrschst. Fehler sind in Ordnung, die besprechen wir gemeinsam.
+Bearbeite die vier Teile der Reihe nach. Schreibe Erklärungen in eigenen Worten. Wenn du etwas nachschlägst, notiere die Quelle in der Reflexion am Ende von [theory.md](theory.md). **Bitte keine KI-Werkzeuge** (ChatGPT, Copilot usw.) verwenden.
 
-| Teil | Inhalt                                   | Dateien                                            | Zeit        |
-| ---- | ---------------------------------------- | -------------------------------------------------- | ----------- |
-| A    | HTTP-Theorie (16 Fragen)                 | [theory.md](theory.md)                             | 20–25 Min.  |
-| B    | PHP-Grundlagen (6 kleine Aufgabendateien) | [php-basics/](php-basics/)                         | 20–30 Min.  |
-| C    | Studierendenverwaltung                   | [student-management/](student-management/)         | 25–35 Min.  |
-| –    | Bonus (optional)                         | [student-management/](student-management/)         | beliebig    |
+> **Tipp aus Hausaufgabe 1:** Lies die Anforderungen wie ein Pflichtenheft. Arbeite sie als Checkliste ab und übernimm Werte **exakt** (z. B. `name="vorname"`, nicht `name="username"`). Ein Wert, der nur „ungefähr passt“, ist in der Klausur falsch.
 
----
-
-## Voraussetzungen
-
-```bash
-php -v
-```
-
-muss **PHP 8.0 oder neuer** anzeigen. Eine Installationsanleitung findest du in der [README von Sitzung 2](../../sessionExercise/session-02/README.md#php-installieren).
+| Teil | Inhalt                               | Dateien                                                | Zeit        |
+| ---- | ------------------------------------ | ------------------------------------------------------ | ----------- |
+| 1    | Theorie (12 Fragen)                  | [theory.md](theory.md)                                 | 25 Min.     |
+| 2    | Praxisprojekt „Lerngruppen-Börse“    | [index.html](index.html), [styles.css](styles.css)     | 30–35 Min.  |
+| 3    | Klausurähnliche CSS-Aufgabe          | [exam-exercise.html](exam-exercise.html), [exam-exercise.css](exam-exercise.css) | 10 Min. |
+| 4    | HTTP-Praxis                          | [http-practice.md](http-practice.md)                   | 25 Min.     |
 
 ---
 
-## Teil A: HTTP-Theorie (20–25 Minuten)
+## 1. Theorie (25 Minuten)
 
-Öffne [theory.md](theory.md) und schreibe deine Antworten direkt unter die Fragen. Die Fragen 8 und 10 sind Praxisszenarien, in denen du die passende HTTP-Methode bzw. den passenden Statuscode wählst und **begründest**. Für Frage 16 brauchst du den Browser mit geöffnetem Network-Tab.
+Öffne [theory.md](theory.md) und beantworte die zwölf Fragen direkt darunter. Die Fragen 1–2 gehören zu Modul 1, 3–4 zu Modul 2, 5–6 zu Modul 3 und 7–12 zu Modul 4.
 
 **Akzeptanzkriterien**
 
-- [ ] Alle 16 Fragen sind beantwortet, jede Teilfrage einzeln.
-- [ ] Fachbegriffe sind korrekt verwendet.
-- [ ] Bei den Szenario-Tabellen steht zu jeder Zeile eine Begründung.
+- [ ] Alle zwölf Fragen sind beantwortet, jede Teilfrage einzeln.
+- [ ] Wo ein Beispiel verlangt ist, steht ein konkretes Beispiel.
+- [ ] Bei den Szenario-Tabellen (Fragen 9 und 10) steht zu jeder Zeile eine Begründung.
 - [ ] Die Reflexion ist ausgefüllt.
 
 ---
 
-## Teil B: PHP-Grundlagen (20–30 Minuten)
+## 2. Praxisprojekt: Lerngruppen-Börse (30–35 Minuten)
 
-Im Ordner [php-basics/](php-basics/) liegen sechs Dateien. Jede Aufgabe beschreibt im `TODO`-Kommentar, was zu tun ist, und nennt die **erwartete Ausgabe**. Führe jede Datei im Terminal aus und vergleiche:
+Erstelle in `index.html` und `styles.css` eine Seite, auf der Studierende sich für eine Lerngruppe anmelden können. Die Dateien enthalten TODO-Kommentare als Startpunkte. Lass die TODO-Kommentare stehen.
 
-```bash
-cd homework/session-02/php-basics
-php 01-types-and-casting.php
-```
+### HTML
 
-| Datei                                                                   | Thema                                          |
-| ----------------------------------------------------------------------- | ---------------------------------------------- |
-| [01-types-and-casting.php](php-basics/01-types-and-casting.php)         | Variablen, Datentypen, Type Casting            |
-| [02-comparisons.php](php-basics/02-comparisons.php)                     | `==` vs. `===`, `!=` vs. `!==`, Logik          |
-| [03-strings.php](php-basics/03-strings.php)                             | Interpolation, `.` und `.=`, String-Funktionen |
-| [04-arrays.php](php-basics/04-arrays.php)                               | indizierte, assoziative, mehrdimensionale Arrays |
-| [05-conditions-and-loops.php](php-basics/05-conditions-and-loops.php)   | `if`/`elseif`/`else`, `for`, `while`, `foreach`, `break`, `continue` |
-| [06-functions.php](php-basics/06-functions.php)                         | Funktionen, Standardwerte, Rückgabewerte       |
+1. Ergänze einen passenden Titel im Browser-Tab: `Lerngruppen-Börse`.
+2. Im `header` stehen eine Hauptüberschrift (`h1`), ein kurzer Einführungssatz und eine `nav` mit Sprunglinks zu `#gruppen` und `#anmeldung`.
+3. Im Abschnitt `#gruppen` stehen eine Überschrift (`h2`), ein kurzer Absatz und eine **ungeordnete** Liste mit **mindestens drei** Lerngruppen (Fach, Wochentag und Uhrzeit, z. B. „Datenbanken – Mittwoch, 16:00 Uhr“).
+4. Im Abschnitt `#anmeldung` stehen eine Überschrift (`h2`), ein kurzer Hinweis und ein Formular mit `action="https://httpbin.org/get"` und `method="get"`.
+5. Das Formular enthält **genau** diese Felder, jeweils mit `label`, passender eindeutiger `id` und dem angegebenen `name`:
+
+   | Beschriftung          | `type`     | `name`     | Pflichtfeld? | Weitere Attribute       |
+   | --------------------- | ---------- | ---------- | ------------ | ----------------------- |
+   | Vorname               | `text`     | `vorname`  | ja           |                         |
+   | E-Mail-Adresse        | `email`    | `email`    | ja           |                         |
+   | Semester              | `number`   | `semester` | ja           | `min="1"` und `max="12"` |
+   | Wunschtermin          | `date`     | `termin`   | nein         |                         |
+   | Online teilnehmen     | `checkbox` | `online`   | nein         | `value="ja"`            |
+
+   Das `for` jedes Labels zeigt auf die `id` seines Feldes. Ergänze einen Button zum Absenden.
+
+6. Im `footer` stehen ein Hinweis, dass dies eine Übungsseite ist, und ein Link „Nach oben“, der zu `#seitenanfang` springt.
+
+### CSS
+
+Setze die Gestaltung ausschließlich in `styles.css` um:
+
+1. Verwende mindestens je einen **Elementselektor**, **Klassenselektor**, **ID-Selektor**, **gruppierten Selektor** und **Nachfahrenselektor**.
+2. `body`: Hintergrund `#f5f3ee`, Schriftfarbe `#2b2b2b`, gut lesbarer Zeilenabstand, kein äußerer Standardabstand des Browsers.
+3. `header`: Hintergrund `#3b2f63`, weiße Schrift, Innenabstand. Die Navigationslinks sind weiß und haben Abstand zueinander.
+4. `main`: höchstens `760px` breit und mittig. Auf schmalen Fenstern bleibt links und rechts Innenabstand.
+5. `.karte` mit **genau** diesen Werten: weißer Hintergrund, `padding: 20px`, `border: 1px solid #d6d0c4`, `margin-bottom: 24px`.
+6. `#anmeldung` bekommt zusätzlich einen linken Rand `6px solid #3b2f63`.
+7. `h1` und `h2` erhalten **gemeinsam** (gruppierter Selektor) keinen oberen Außenabstand.
+8. Beschriftungen und Formularfelder stehen untereinander und haben gut erkennbaren Abstand. Der Button hat sichtbaren Hintergrund und Rahmen.
 
 **Akzeptanzkriterien**
 
-- [ ] Jede Datei läuft ohne Fehler und ohne Warnungen.
-- [ ] Die Ausgabe entspricht jeweils der „Erwarteten Ausgabe“.
-- [ ] Die Vorhersagen stehen als Kommentar **vor** dem Ausführen in der Datei, auch die falschen. Korrigiere sie nicht nachträglich, sondern schreibe die Erklärung dazu.
-- [ ] Die Erklärungsfragen in den Dateien sind beantwortet.
+- [ ] Alle HTML-Anforderungen 1–6 sind erfüllt, alle `name`-Werte stimmen exakt.
+- [ ] Ein Klick auf jedes Label setzt den Cursor ins richtige Feld.
+- [ ] Ohne Vorname, E-Mail oder Semester lässt sich das Formular nicht absenden.
+- [ ] Alle CSS-Anforderungen 1–8 sind erfüllt, die Werte stimmen exakt.
+- [ ] Die Seite sieht auch in einem schmalen Browserfenster ordentlich aus.
 
 ---
 
-## Teil C: Studierendenverwaltung (25–35 Minuten)
+## 3. Klausurähnliche CSS-Aufgabe (10 Minuten)
 
-Eine kleine PHP-Anwendung, die alle Konzepte aus Sitzung 2 verbindet.
+Öffne `exam-exercise.html` und lies die Struktur. **Ändere das HTML nicht.** Schreibe in `exam-exercise.css` **eine Regel pro Anforderung**:
 
-**Dateien:**
+1. Das Element mit `id="pflicht"` erhält `background-color: #eef4ff`.
+2. Nur `li`-Elemente **innerhalb** von `#wahl` erhalten `padding: 6px`. Die Liste in `#pflicht` bleibt unverändert.
+3. Alle Elemente mit `class="online"` erhalten `font-style: italic`, in **beiden** Listen.
+4. Nur Elemente mit der Klasse `hinweis` **innerhalb** von `#pflicht` erhalten `color: #b02a37`. Der Hinweis in `#wahl` bleibt schwarz.
+5. `h1` und `h2` erhalten mit **einer** Regel (gruppierter Selektor) `font-family: Georgia, serif`.
+6. Nur Links **innerhalb** von `#pflicht` erhalten `color: #14532d`.
 
-- [student-management/functions.php](student-management/functions.php): wiederverwendbare Logik (Funktionsrümpfe mit `TODO`)
-- [student-management/index.php](student-management/index.php): Daten und HTML-Seite
-- [student-management/styles.css](student-management/styles.css): Gestaltung
+**Zusatzfrage zur Spezifität:** Angenommen, in der CSS-Datei stünden zusätzlich diese beiden Regeln:
 
-### Aufgaben
-
-1. Setze die Funktionen in `functions.php` um: `hasPassed()`, `getStatusLabel()`, `countPassed()`, `countFailed()`, `calculateAverage()` und `calculatePassRate()`.
-2. Zeige in `index.php` alle Studierenden **dynamisch** mit `foreach` in der HTML-Tabelle an: Name, Punkte, Status.
-3. Bestanden ist, wer **mindestens 50 Punkte** hat. Verwende die Konstante `PASSING_THRESHOLD`.
-4. Jede Tabellenzeile bekommt die CSS-Klasse `passed` oder `failed`.
-5. Zeige unter der Tabelle die Statistik an: Anzahl Studierende, bestanden, nicht bestanden, Durchschnittspunkte und Bestehensquote.
-6. Gestalte die Seite in `styles.css`. Bestandene und nicht bestandene Personen haben unterschiedliche Farben.
-
-### Erwartete Ergebnisse
-
-| Wert                  | Erwartet |
-| --------------------- | -------- |
-| Anzahl Studierende    | 4        |
-| Bestanden             | 3        |
-| Nicht bestanden       | 1        |
-| Durchschnittspunkte   | 70.5     |
-| Bestehensquote        | 75 %     |
-
-### Akzeptanzkriterien
-
-- [ ] Kein Name und keine Punktzahl steht fest im HTML, alles kommt aus dem Array `$students`.
-- [ ] Die Logik steht in Funktionen in `functions.php`, nicht direkt im HTML.
-- [ ] Funktionen geben Werte mit `return` zurück und verwenden **Typdeklarationen** (sind vorgegeben).
-- [ ] Ein leeres Array führt nicht zu einem Fehler (keine Division durch 0).
-- [ ] Namen werden mit `htmlspecialchars()` ausgegeben.
-- [ ] Die Seite zeigt keine Warnungen oder Fehler an.
-- [ ] Alle Pflicht-Tests sind bestanden (siehe unten).
-- [ ] Wenn du in `$students` testweise eine fünfte Person hinzufügst, passt sich alles automatisch an. **Entferne sie danach wieder.**
-
-### Anwendung starten
-
-```bash
-cd homework/session-02
-php -S localhost:8000
+```css
+#highlight { color: purple; }
+#pflicht li { color: orange; }
 ```
 
-Öffne <http://localhost:8000/student-management/> im Browser. Beenden mit `Strg` + `C`.
+Welche Farbe hat der Text „Datenbanken“? Begründe deine Antwort als Kommentar am Ende von `exam-exercise.css`.
 
-> Live Server reicht hier nicht aus, weil er kein PHP ausführt.
-
-### Tests ausführen
-
-Öffne ein **zweites** Terminal (der Server darf weiterlaufen):
-
-```bash
-cd homework/session-02
-php tests/run-tests.php
-```
-
-Jeder Test zeigt `[OK]` oder `[FEHLER]` mit dem erwarteten und dem erhaltenen Wert. Am Anfang schlagen die meisten Tests fehl, das ist normal. Die Tests prüfen u. a. die Bestehensgrenze (49 und 50 Punkte), die Zählungen, Durchschnitt, Bestehensquote, leere Arrays und die fertige Seite.
-
-> Ändere die Testdateien nicht. Wenn ein Test fehlschlägt, liegt der Fehler in deinem Code. Lies die Meldung genau: Was wurde erwartet, was kam heraus?
+Öffne die Seite mit Live Server und kontrolliere jede Anforderung. Achte besonders auf den Unterschied zwischen einer Regel für das Element mit einer ID (`#pflicht`) und einer Regel für seine Nachfahren (`#pflicht li`).
 
 ---
 
-## Bonus (optional)
+## 4. HTTP-Praxis (25 Minuten)
 
-Bearbeite die Bonusaufgaben nur, wenn Teil A–C fertig sind. Die Tests prüfen Bonus-Funktionen automatisch, sobald es sie in `functions.php` gibt.
+Öffne [http-practice.md](http-practice.md). Dort analysierst du HTTP-Nachrichten, untersuchst dein eigenes Formular aus Teil 2 im Network-Tab (GET und POST) und schickst Anfragen mit `curl`.
 
-1. **Filtern per GET-Parameter:** Mit `?status=passed`, `?status=failed` oder ohne Parameter (alle) wird die Tabelle gefiltert. Ergänze dazu Links oder ein kleines GET-Formular über der Tabelle.
-   - `readStatusFilter(array $query): string` liefert `'passed'`, `'failed'` oder `'all'`. Fehlender, leerer, unbekannter oder falsch typisierter Parameter (z. B. `?status[]=x`) ergibt `'all'`, ohne Warnung.
-   - `filterStudentsByStatus(array $students, string $status): array`
-2. **Sortieren:** `sortStudentsByPoints(array $students): array` liefert die Studierenden absteigend nach Punkten sortiert.
-3. **Höchste und niedrigste Punktzahl:** `findHighestPoints(array $students): ?int` und `findLowestPoints(array $students): ?int`. Bei einem leeren Array: `null`.
-4. **Daten auslagern:** Verschiebe das Array `$students` in eine neue Datei `student-management/data.php`, die das Array mit `return [...];` zurückgibt. Lade es in `index.php` mit `$students = require __DIR__ . '/data.php';`. Damit ist die Datenquelle von der Darstellung getrennt. Genau diese Stelle ersetzen wir in Sitzung 3 durch eine Datenbank.
-5. **Leere Liste:** Wenn `$students` leer ist, zeigt die Seite statt der Tabelle den Hinweis „Keine Studierenden vorhanden“ und die Statistik ohne Fehler. Probiere es aus und stelle die Daten danach wieder her.
+**Akzeptanzkriterien**
 
-> Die Funktionen liegen bereits in einer eigenen Datei `functions.php`, die mit `require_once` geladen wird. Das ist für die Tests nötig und deshalb schon vorgegeben.
+- [ ] Die Tabelle zu Aufgabe 1 ist vollständig ausgefüllt.
+- [ ] Die Vergleichstabelle GET/POST enthält deine echten Beobachtungen aus dem Network-Tab.
+- [ ] Zu jeder curl-Aufgabe stehen der Befehl und deine Antwort.
+- [ ] Das Formular in `index.html` ist am Ende wieder auf `method="get"` und `action="https://httpbin.org/get"` eingestellt.
 
 ---
+
+## Start mit Live Server
+
+Öffne diesen Ordner in VS Code. Klicke mit der rechten Maustaste auf `index.html` und wähle **Open with Live Server**. Für Teil 3 öffne `exam-exercise.html` auf dieselbe Weise.
 
 ## Abgabe
 
-1. Prüfe alle Akzeptanzkriterien und führe die Tests ein letztes Mal aus.
-2. Committe deine Änderungen mit einer aussagekräftigen Nachricht und pushe sie auf den Branch **`homework`**:
+1. Prüfe alle Akzeptanzkriterien und lies deine Texte einmal auf Tippfehler durch.
+2. Committe deine Änderungen und pushe sie auf den Branch **`homework`**:
 
    ```bash
    git switch homework
    git add homework/session-02
-   git commit -m "Hausaufgabe 02: HTTP und PHP"
+   git commit -m "Hausaufgabe 02: Wiederholung Module 1-4"
    git push
    ```
 
