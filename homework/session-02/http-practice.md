@@ -78,7 +78,9 @@ Date: Mon, 07 Dec 2026 18:30:00 GMT
 
 ---
 
-## Aufgabe 3: curl (10 Minuten)
+## Aufgabe 3 (optional): curl (10 Minuten)
+
+Diese Aufgabe ist freiwillig. Sie zeigt dir dieselben HTTP-Nachrichten noch einmal ohne Browser, direkt im Terminal.
 
 Öffne ein Terminal. Unter **Windows (PowerShell)** schreibst du immer `curl.exe` statt `curl`. Setze URLs mit `?` oder `&` immer in **doppelte Anführungszeichen**.
 

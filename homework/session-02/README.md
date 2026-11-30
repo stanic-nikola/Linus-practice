@@ -1,6 +1,6 @@
 # Hausaufgabe 02: Wiederholung Module 1–4
 
-**Zeit:** etwa 75–90 Minuten · **Hilfsmittel:** VS Code, Live Server, Browser mit Developer Tools, Terminal mit `curl`, Dokumentation (z. B. [MDN](https://developer.mozilla.org/de/)) · **Abgabe:** deine bearbeiteten Dateien aus diesem Ordner
+**Zeit:** etwa 70–80 Minuten (plus 10 Minuten optional) · **Hilfsmittel:** VS Code, Live Server, Browser mit Developer Tools, Dokumentation (z. B. [MDN](https://developer.mozilla.org/de/)) · **Abgabe:** deine bearbeiteten Dateien aus diesem Ordner
 
 Diese Hausaufgabe wiederholt alles, was wir bisher gemeinsam gemacht haben: Web-Grundlagen (Modul 1), HTML (Modul 2), CSS (Modul 3) und das HTTP-Protokoll (Modul 4). PHP brauchst du dafür **nicht**.
 
@@ -13,7 +13,7 @@ Bearbeite die vier Teile der Reihe nach. Schreibe Erklärungen in eigenen Worten
 | 1    | Theorie (12 Fragen)                  | [theory.md](theory.md)                                 | 25 Min.     |
 | 2    | Praxisprojekt „Lerngruppen-Börse“    | [index.html](index.html), [styles.css](styles.css)     | 30–35 Min.  |
 | 3    | Klausurähnliche CSS-Aufgabe          | [exam-exercise.html](exam-exercise.html), [exam-exercise.css](exam-exercise.css) | 10 Min. |
-| 4    | HTTP-Praxis                          | [http-practice.md](http-practice.md)                   | 25 Min.     |
+| 4    | HTTP-Praxis (curl optional)          | [http-practice.md](http-practice.md)                   | 15 Min. (+ 10 Min. optional) |
 
 ---
 
@@ -101,16 +101,16 @@ Welche Farbe hat der Text „Datenbanken“? Begründe deine Antwort als Komment
 
 ---
 
-## 4. HTTP-Praxis (25 Minuten)
+## 4. HTTP-Praxis (15 Minuten, curl optional)
 
-Öffne [http-practice.md](http-practice.md). Dort analysierst du HTTP-Nachrichten, untersuchst dein eigenes Formular aus Teil 2 im Network-Tab (GET und POST) und schickst Anfragen mit `curl`.
+Öffne [http-practice.md](http-practice.md). Dort analysierst du HTTP-Nachrichten und untersuchst dein eigenes Formular aus Teil 2 im Network-Tab (GET und POST). Aufgabe 3 mit `curl` im Terminal ist **optional**.
 
 **Akzeptanzkriterien**
 
 - [ ] Die Tabelle zu Aufgabe 1 ist vollständig ausgefüllt.
 - [ ] Die Vergleichstabelle GET/POST enthält deine echten Beobachtungen aus dem Network-Tab.
-- [ ] Zu jeder curl-Aufgabe stehen der Befehl und deine Antwort.
 - [ ] Das Formular in `index.html` ist am Ende wieder auf `method="get"` und `action="https://httpbin.org/get"` eingestellt.
+- [ ] _Optional:_ Zu jeder bearbeiteten curl-Aufgabe stehen der Befehl und deine Antwort.
 
 ---
 
