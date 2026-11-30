@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Übung 4: GET vs. POST</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+        color: #1d2a35;
+        background-color: #f3f7fb;
+      }
+
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+      }
+
+      form {
+        padding: 16px;
+        background-color: #ffffff;
+        border: 1px solid #c9d6e3;
+      }
+
+      label,
+      input,
+      button {
+        display: block;
+        margin-bottom: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Übung 4: GET vs. POST</h1>
+
+      <!--
+        Aufgabe (siehe exercise-04-get-vs-post.md):
+
+        1. Lies das Formular und schreibe auf, welchen HTTP-Request der Browser
+           beim Absenden erzeugen wird (Methode, Pfad, Query, Body).
+        2. Öffne die Seite über den PHP-Server:
+           http://localhost:8000/module-04-http/exercise-04-get-vs-post.html
+        3. Sende das Formular mit method="get" ab und untersuche URL und Network-Tab.
+
+        TODO: Ändere danach method="get" in method="post" und vergleiche.
+      -->
+      <form action="request-info.php" method="get">
+        <label for="favorite-topic">Lieblingsthema aus Sitzung 1</label>
+        <input id="favorite-topic" name="topic" type="text" value="CSS Selektoren" />
+
+        <button type="submit">Absenden</button>
+      </form>
+    </main>
+  </body>
+</html>
