@@ -18,16 +18,23 @@ Connection: keep-alive
 
 ```
 
-| Bestandteil                 | Deine Antwort |
-| --------------------------- | ------------- |
-| HTTP-Methode                |               |
-| Request-Target (Pfad)       |               |
-| HTTP-Version                |               |
-| Query-Parameter (Name = Wert) |             |
-| Header (Namen auflisten)    |               |
-| Body                        |               |
+| Bestandteil                   | Deine Antwort                              |
+| ----------------------------- | ------------------------------------------ |
+| HTTP-Methode                  | GET                                        |
+| Request-Target (Pfad)         | /kurse/suche                               |
+| HTTP-Version                  | 1.1                                        |
+| Query-Parameter (Name = Wert) | fach=web-engineering&semester=3&sprache=de |
+| Header (Namen auflisten)      | Host: campus.example.org                   |
+
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) Firefox/133.0
+Accept: text/html,application/xhtml+xml
+Accept-Language: de-DE,de;q=0.9,en;q=0.8
+Connection: keep-alive |
+| Body | x |
 
 **Zusatzfrage:** Welcher Header verrät, dass der Client die Verbindung offen halten möchte? Wie heißt dieses Konzept?
+
+> Connection: keep-alive
 
 ---
 
@@ -48,13 +55,21 @@ Cache-Control: no-cache
 </html>
 ```
 
-| Bestandteil   | Deine Antwort |
-| ------------- | ------------- |
-| HTTP-Version  |               |
-| Statuscode und Bedeutung |    |
-| Content-Type  |               |
-| Header (Namen auflisten) |    |
-| Body (was ist es?)       |    |
+| Bestandteil              | Deine Antwort            |
+| ------------------------ | ------------------------ |
+| HTTP-Version             | 1.1                      |
+| Statuscode und Bedeutung | 200 OK, SUCESS           |
+| Content-Type             | text/html; charset=UTF-8 |
+| Header (Namen auflisten) | Content-Type,            |
+
+Content-Length,
+Cache-Control |
+| Body (was ist es?) | <!doctype html>
+
+<html lang="de">
+  <head><title>Suchergebnisse</title></head>
+  <body><h1>3 Kurse gefunden</h1></body>
+</html>|
 
 ---
 
@@ -71,14 +86,14 @@ Origin: https://campus.example.org
 vorname=Linus&kurs=Web+Engineering&notiz=Gruppe+A%2FB
 ```
 
-| Bestandteil                 | Deine Antwort |
-| --------------------------- | ------------- |
-| HTTP-Methode                |               |
-| Request-Target              |               |
-| HTTP-Version                |               |
-| Query-Parameter             |               |
-| Content-Type                |               |
-| Body (dekodiert, Name = Wert) |             |
+| Bestandteil                   | Deine Antwort |
+| ----------------------------- | ------------- |
+| HTTP-Methode                  |               |
+| Request-Target                |               |
+| HTTP-Version                  |               |
+| Query-Parameter               |               |
+| Content-Type                  |               |
+| Body (dekodiert, Name = Wert) |               |
 
 **Zusatzfragen:**
 
@@ -97,11 +112,11 @@ Content-Length: 0
 
 ```
 
-| Bestandteil   | Deine Antwort |
-| ------------- | ------------- |
-| Statuscode und Kategorie |    |
-| Content-Type  |               |
-| Body          |               |
+| Bestandteil              | Deine Antwort |
+| ------------------------ | ------------- |
+| Statuscode und Kategorie |               |
+| Content-Type             |               |
+| Body                     |               |
 
 **Zusatzfragen:**
 
