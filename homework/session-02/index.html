@@ -4,20 +4,49 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- TODO: Passender Titel für den Browser-Tab. -->
-    <title></title>
+    <title>Lerngruppen-Börse</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header id="seitenanfang">
       <!-- TODO: Hauptüberschrift, Einführungssatz und Navigation zu #gruppen und #anmeldung. -->
+      <h1>Lerngruppen-Börse</h1>
+      <p>Handeln mit Verstand, nicht zocken.</p>
+      <nav>
+        <a href="#grupen">Gruppen</a>
+        <a href="#anmeldung">Anmeldung</a>
+      </nav>
     </header>
 
     <main>
       <section id="gruppen" class="karte">
+        <h2>Gruppen</h2>
+        <p>wir bieten jede Woche die Gruppen an.</p>
+        <ul>
+          <li>Datenbanken – Mittwoch, 14:00 Uhr“</li>
+          <li>Python - Freitag, 16:00 Uhr“</li>
+          <li>Mumerik - Montag, 16:00 Uhr“</li>
+        </ul>
         <!-- TODO: Überschrift, kurzer Absatz und Liste mit mindestens drei Lerngruppen. -->
       </section>
 
       <section id="anmeldung" class="karte">
+        <h2>Anmeldung</h2>
+        <p>Hier kannst du dich zu einer Lerngruppe anmelden</p>
+        <p>*Pflichfelder</p>
+        <form action="https://httpbin.org/get" method="get">
+          <label for="vorname">Vorname:</label>
+          <input id="vorname" type="text" name="vorname" required />
+          <label for="email">E-Mail Adresse:</label>
+          <input id="email" type="email" name="email" required />
+          <label for="semester">Semester:</label>
+          <input id="semester" type="number" name="semester" min="1" max="12 required" />
+          <label for="termin">Termin:</label>
+          <input id="termin" type="date" name="termin" />
+          <label for="online">Online teilnehmen:</label>
+          <input id="online" type="checkbox" name="online" value="ja" />
+          <button id="absenden" type="submit">Absenden</button>
+        </form>
         <!-- TODO: Überschrift, Hinweis und Formular mit den fünf Feldern aus der README. -->
       </section>
     </main>
