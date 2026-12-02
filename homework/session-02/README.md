@@ -8,12 +8,12 @@ Bearbeite die vier Teile der Reihe nach. Schreibe Erklärungen in eigenen Worten
 
 > **Tipp aus Hausaufgabe 1:** Lies die Anforderungen wie ein Pflichtenheft. Arbeite sie als Checkliste ab und übernimm Werte **exakt** (z. B. `name="vorname"`, nicht `name="username"`). Ein Wert, der nur „ungefähr passt“, ist in der Klausur falsch.
 
-| Teil | Inhalt                               | Dateien                                                | Zeit        |
-| ---- | ------------------------------------ | ------------------------------------------------------ | ----------- |
-| 1    | Theorie (12 Fragen)                  | [theory.md](theory.md)                                 | 25 Min.     |
-| 2    | Praxisprojekt „Lerngruppen-Börse“    | [index.html](index.html), [styles.css](styles.css)     | 30–35 Min.  |
-| 3    | Klausurähnliche CSS-Aufgabe          | [exam-exercise.html](exam-exercise.html), [exam-exercise.css](exam-exercise.css) | 10 Min. |
-| 4    | HTTP-Praxis (curl optional)          | [http-practice.md](http-practice.md)                   | 15 Min. (+ 10 Min. optional) |
+| Teil | Inhalt                            | Dateien                                                                          | Zeit                         |
+| ---- | --------------------------------- | -------------------------------------------------------------------------------- | ---------------------------- |
+| 1    | Theorie (12 Fragen)               | [theory.md](theory.md)                                                           | 25 Min.                      |
+| 2    | Praxisprojekt „Lerngruppen-Börse“ | [index.html](index.html), [styles.css](styles.css)                               | 30–35 Min.                   |
+| 3    | Klausurähnliche CSS-Aufgabe       | [exam-exercise.html](exam-exercise.html), [exam-exercise.css](exam-exercise.css) | 10 Min.                      |
+| 4    | HTTP-Praxis (curl optional)       | [http-practice.md](http-practice.md)                                             | 15 Min. (+ 10 Min. optional) |
 
 ---
 
@@ -42,13 +42,13 @@ Erstelle in `index.html` und `styles.css` eine Seite, auf der Studierende sich f
 4. Im Abschnitt `#anmeldung` stehen eine Überschrift (`h2`), ein kurzer Hinweis und ein Formular mit `action="https://httpbin.org/get"` und `method="get"`.
 5. Das Formular enthält **genau** diese Felder, jeweils mit `label`, passender eindeutiger `id` und dem angegebenen `name`:
 
-   | Beschriftung          | `type`     | `name`     | Pflichtfeld? | Weitere Attribute       |
-   | --------------------- | ---------- | ---------- | ------------ | ----------------------- |
-   | Vorname               | `text`     | `vorname`  | ja           |                         |
-   | E-Mail-Adresse        | `email`    | `email`    | ja           |                         |
-   | Semester              | `number`   | `semester` | ja           | `min="1"` und `max="12"` |
-   | Wunschtermin          | `date`     | `termin`   | nein         |                         |
-   | Online teilnehmen     | `checkbox` | `online`   | nein         | `value="ja"`            |
+   | Beschriftung      | `type`     | `name`     | Pflichtfeld? | Weitere Attribute        |
+   | ----------------- | ---------- | ---------- | ------------ | ------------------------ |
+   | Vorname           | `text`     | `vorname`  | ja           |                          |
+   | E-Mail-Adresse    | `email`    | `email`    | ja           |                          |
+   | Semester          | `number`   | `semester` | ja           | `min="1"` und `max="12"` |
+   | Wunschtermin      | `date`     | `termin`   | nein         |                          |
+   | Online teilnehmen | `checkbox` | `online`   | nein         | `value="ja"`             |
 
    Das `for` jedes Labels zeigt auf die `id` seines Feldes. Ergänze einen Button zum Absenden.
 
@@ -91,8 +91,12 @@ Setze die Gestaltung ausschließlich in `styles.css` um:
 **Zusatzfrage zur Spezifität:** Angenommen, in der CSS-Datei stünden zusätzlich diese beiden Regeln:
 
 ```css
-#highlight { color: purple; }
-#pflicht li { color: orange; }
+#highlight {
+  color: purple;
+}
+#pflicht li {
+  color: orange;
+}
 ```
 
 Welche Farbe hat der Text „Datenbanken“? Begründe deine Antwort als Kommentar am Ende von `exam-exercise.css`.
