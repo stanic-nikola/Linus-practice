@@ -107,7 +107,7 @@ Erkläre die Aufgabe der Attribute `action`, `method` und `name` in einem Formul
 
 **✍️ Verbesserte Antwort:**
 
->
+> das Nameattribut ist zum Zuordnen für den Server gedacht und ist der Schlüssel vom Argumenten Paar.
 
 ---
 
@@ -115,13 +115,13 @@ Erkläre die Aufgabe der Attribute `action`, `method` und `name` in einem Formul
 
 Erkläre die folgenden fünf Selektorarten. Gib zu jeder **ein eigenes CSS-Beispiel** und sage in einem Satz, **welche Elemente** davon getroffen werden.
 
-| Selektorart          | Beispiel | Was wird getroffen?                                  |
-| -------------------- | -------- | ---------------------------------------------------- |
-| Elementselektor      | `nav`    | Alle Elemente mit dem Element Nav, Navigationsbar.   |
-| Klassenselektor      | `.cls`   | Alle Klassen Class cls.                              |
-| ID-Selektor          | `#id`    | Alle IDs mit ID.                                     |
-| Gruppierter Selektor | `h1, h2` | Das Komma ist ein und, alle Überschriften h1 und h2. |
-| Nachfahrenselektor   | `nav a`  | Alle Anker-Elemente in einer Navigationsbar.         |
+| Selektorart          | Beispiel     | Was wird getroffen?                                  |
+| -------------------- | ------------ | ---------------------------------------------------- |
+| Elementselektor      | `nav`        | Alle Elemente mit dem Element Nav, Navigationsbar.   |
+| Klassenselektor      | `.karte`     | Alle Klassen Class cls.                              |
+| ID-Selektor          | `#anmeldung` | Alle IDs mit ID.                                     |
+| Gruppierter Selektor | `h1, h2`     | Das Komma ist ein und, alle Überschriften h1 und h2. |
+| Nachfahrenselektor   | `nav a`      | Alle Anker-Elemente in einer Navigationsbar.         |
 
 **💬 Feedback: 🟡 teilweise**
 
@@ -131,10 +131,10 @@ Erkläre die folgenden fünf Selektorarten. Gib zu jeder **ein eigenes CSS-Beisp
 
 **✍️ Verbesserte Tabelle:**
 
-| Selektorart     | Beispiel | Was wird getroffen? |
-| --------------- | -------- | ------------------- |
-| Klassenselektor |          |                     |
-| ID-Selektor     |          |                     |
+| Selektorart     | Beispiel   | Was wird getroffen?                                              |
+| --------------- | ---------- | ---------------------------------------------------------------- |
+| Klassenselektor | .karte     | es werden alle HTML-Elemente getroffen, die Teil der Klasse ist. |
+| ID-Selektor     | #anmeldung | eine ID ist eindeutig. Deshalb wird nur eine getroffen.          |
 
 ---
 
@@ -177,7 +177,7 @@ p {
 
 **✍️ Verbesserte Antwort:**
 
->
+> 200px + 2*10px + 2*20px +2\*2px = 264px. ID: (1,0,0) Class: (0,1,0) Element: (0,0,1). Die Farben werden deshalb überschrieben, weil die Selektoren immer spezifischer werden, höher gewichtet.
 
 ---
 
@@ -210,7 +210,20 @@ Content-Length: [Zahl]
 
 **✍️ Verbesserte Antwort:**
 
+> der Server trennt die verschiedenen HTTP-Nachrichten durch ein Leerzeichen.
+
 ```http
+GET /kurse?semester=3 HTTPS 3
+Host: campus.example.org
+
+HTTP/1.1 200 OK
+Date: 2026-12-03
+Server: nginx
+Content-Length: 27
+
+<!DOCTYPE html>
+<html lang="de">
+  [head, title, body]
 
 ```
 
@@ -235,7 +248,7 @@ Nenne **vier** Unterschiede zwischen `GET` und `POST`. Wann verwendest du welche
 
 **✍️ Verbesserte Antwort:**
 
->
+> lesezeichen werden mit #coding hinter der URL notiert, damit der Browser weiß, wohin er in der HTML-Seite scrollen muss. Diese lesezeichen werden jedoch nicht an den Server geschickt, beziehungsweise tauchen nicht im Serverlog auf. Deshalb ist dies eine bedeutende Methode für XML-Hacker.
 
 ---
 
@@ -266,14 +279,14 @@ Welche HTTP-Methode passt? Begründe jede Wahl in einem Satz.
 
 Welcher Statuscode passt? Nenne **Code und Bezeichnung** und begründe kurz.
 
-| Szenario                                                         | Statuscode  | Begründung |
-| ---------------------------------------------------------------- | ----------- | ---------- |
-| a) Die Seite wurde erfolgreich geliefert.                        | 200 OK      |            |
-| b) Eine neue Anmeldung wurde gespeichert.                        | 201 Created |            |
-| c) Die Adresse `/raumplan.html` gibt es nicht.                   |             |            |
-| d) Die Seite ist dauerhaft unter einer neuen Adresse erreichbar. |             |            |
-| e) Eine nicht angemeldete Person ruft den internen Bereich auf.  |             |            |
-| f) Auf dem Server ist ein Programmfehler aufgetreten.            |             |            |
+| Szenario                                                         | Statuscode            | Begründung |
+| ---------------------------------------------------------------- | --------------------- | ---------- | --- |
+| a) Die Seite wurde erfolgreich geliefert.                        | 200 OK                |            |
+| b) Eine neue Anmeldung wurde gespeichert.                        | 201 Created           |            |
+| c) Die Adresse `/raumplan.html` gibt es nicht.                   | 404 Not Found         |            |
+| d) Die Seite ist dauerhaft unter einer neuen Adresse erreichbar. | 30x Permenandly Moved |            |     |
+| e) Eine nicht angemeldete Person ruft den internen Bereich auf.  | 403 not authorysied   |            |
+| f) Auf dem Server ist ein Programmfehler aufgetreten.            | 50x Server Error      |            |
 
 Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
 
@@ -362,7 +375,7 @@ Ein Schutzziel ist das, was eine Sicherheitsmaßnahme garantieren soll: „Wovor
 
 **✍️ Verbesserte Antwort:**
 
->
+> wenn ich zum Beispiel bei Amazon erstmal was in den Warenkorb lege, dann in den wahren Korb geher lädt die Seite neu, das heißt der Client schickt eine neue Infrage an den Server, und dann, da der Server zustandslos ist, weiß er nicht mehr, wer der Client ist und um das Problem zu lösen, gibt es die Session ID, da schickt der Client alle Informationen mit, damit der Server ihn wieder erkennt. ohne Cookie würde der Server nichts von dir wissen. Es gibt drei schutzziele, die TlS beim verbindungsaufbau sicherstellt: vertraulichkeit, der Inhalt ist sicher. Verschlüsselt hinter einem schlüssel, zum Beispiel mit dem RSA-Verfahren. Integrität, wenn jemand versucht, den Schlüssel zu fälschen., dann wird das unterbunden. Authenticität: der Server speichert Zertifikate von mehreren Personen und weiß dadurch immer ganz genau, welcher Client zu ihm spricht und kann versichern, dass das du bist und kein Fremder.
 
 ---
 
@@ -386,7 +399,7 @@ Was war leicht? Was war schwierig? Welche Begriffe möchtest du noch einmal besp
 Jede Frage einzeln gestellt, ich habe die beantwortet und Claude hat das in die MD-Datei hier geschrieben.
 
 - Hast du nur **diktiert**, und Claude hat es Wort für Wort aufgeschrieben? ja
-- Oder hat Claude auch etwas **umformuliert, ergänzt oder erklärt**?
+- Oder hat Claude auch etwas **umformuliert, ergänzt oder erklärt**? nein, nichts ungeschrieben, eins zu eins übernommen. Aber ich werde das in Zukunft nicht mehr so machen.
 
 **✍️ Deine Antwort:**
 
