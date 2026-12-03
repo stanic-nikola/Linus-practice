@@ -2,17 +2,61 @@
    Setze die Anforderungen aus der README hier um. Lass die TODO-Kommentare stehen. */
 
 /* TODO 1: body – Hintergrund, Schriftfarbe, Zeilenabstand, kein äußerer Standardabstand */
-
+body {
+  background-color: #f5f3ee;
+  color: #2b2b2b;
+  padding: 10px;
+  margin: 0;
+}
 /* TODO 2: header – dunkler Hintergrund, weiße Schrift, Innenabstand */
-
+header {
+  background: #3b2f63;
+  color: white;
+  padding: 10px;
+}
 /* TODO 3: Navigationslinks im header (Nachfahrenselektor) */
-
+header nav a {
+  color: white;
+  margin: 30px;
+}
 /* TODO 4: main – maximale Breite, mittig, Innenabstand links und rechts */
-
+main {
+  max-width: 720px;
+  text-align: center;
+}
 /* TODO 5: .karte – Box-Modell mit den exakten Werten aus der README */
-
+.karte {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #d6d0c4;
+  margin-bottom: 24px;
+}
 /* TODO 6: #anmeldung – farbiger linker Rand */
-
+#anmeldung {
+  border-left: 6px solid #3b2f63;
+}
 /* TODO 7: h1 und h2 gemeinsam (gruppierter Selektor) */
-
+h1,
+h2 {
+  margin-top: 0;
+}
 /* TODO 8: Beschriftungen, Formularfelder und Button */
+#anmeldung {
+  display: block;
+}
+label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 4px;
+}
+button {
+  background-color: white;
+  border-radius: 8px;
+  border: 2px solid green;
+  padding: 8px;
+}
+button:hover {
+  color: black;
+  background-color: green;
+  border-color: black;
+}

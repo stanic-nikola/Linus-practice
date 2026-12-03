@@ -1,13 +1,29 @@
 /* Klausuraufgabe: Schreibe hier genau eine Regel pro Anforderung aus der README (Teil 3). */
 
 /* TODO 1 */
-
+#pflicht {
+  background-color: #eef4ff;
+}
 /* TODO 2 */
-
+#wahl li {
+  padding: 6px;
+}
 /* TODO 3 */
-
+.online {
+  font-size: italic;
+}
 /* TODO 4 */
-
+#pflicht .hinweis {
+  color: #b02a37;
+}
 /* TODO 5 */
-
+h1,
+h2 {
+  font-family: Georgia, serif;
+}
 /* TODO 6 */
+#pflicht li {
+  color: #14532d;
+}
+
+/* Zusatzfrage: orange, weil #pflicht li ID plus Element hat, mehr als #highlight. */
