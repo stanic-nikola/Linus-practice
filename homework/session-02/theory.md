@@ -33,7 +33,7 @@ Du gibst `https://www.example.com/kontakt` im Browser ein. Beschreibe die Aufgab
 
 **✍️ Verbesserte Antwort:**
 
->
+> Der Client schickt einen Request an den Server, der Server schickt einen Response und der Client stellt die Response vom Server im Browser dar. Der Server hat die Aufgabe, dem Client auf seine Fragen jederzeit zu antworten.
 
 ---
 
@@ -54,7 +54,7 @@ Welche Aufgabe hat jede der drei Sprachen? Gib zu **jeder** ein kurzes Codebeisp
 
 **✍️ Verbesserte Antwort:**
 
->
+> HTML baut die Struktur, CSS ist für das Aussehen zuständig und JavaScript für das Verhalten, also User Interaktion. <button id="btn">Login</button> #### button{color: green} #### document.addEventListener(function dokument.getElementByID("btn").textContent() = "Hallo"
 
 ---
 
@@ -82,7 +82,7 @@ Welche Aufgabe hat jede der drei Sprachen? Gib zu **jeder** ein kurzes Codebeisp
 
 **✍️ Verbesserte Antwort:**
 
->
+> ein Element ist ein HTML Tag. Es wird in Klammern geschrieben(<>). Ein Attribut wird innerhalb eines Tags verwendet, um ihn besser für CSS zu beschreiben.
 
 ---
 
@@ -131,10 +131,10 @@ Erkläre die folgenden fünf Selektorarten. Gib zu jeder **ein eigenes CSS-Beisp
 
 **✍️ Verbesserte Tabelle:**
 
-| Selektorart          | Beispiel | Was wird getroffen? |
-| -------------------- | -------- | ------------------- |
-| Klassenselektor      |          |                     |
-| ID-Selektor          |          |                     |
+| Selektorart     | Beispiel | Was wird getroffen? |
+| --------------- | -------- | ------------------- |
+| Klassenselektor |          |                     |
+| ID-Selektor     |          |                     |
 
 ---
 
@@ -243,13 +243,13 @@ Nenne **vier** Unterschiede zwischen `GET` und `POST`. Wann verwendest du welche
 
 Welche HTTP-Methode passt? Begründe jede Wahl in einem Satz.
 
-| Szenario                                                              | Methode | Begründung |
-| --------------------------------------------------------------------- | ------- | ---------- |
-| a) Die Liste aller Lerngruppen wird angezeigt.                        | GET | GET holt nur Daten, ändert nichts. |
-| b) Eine neue Lerngruppe wird angelegt.                                | POST | POST legt einen neuen Datensatz an. |
-| c) Nur der Raum einer bestehenden Lerngruppe wird geändert.           | PATCH | PATCH verändert einen bestehenden Datensatz. |
-| d) Eine Lerngruppe wird gelöscht.                                     | DELETE | DELETE löscht den Datensatz. |
-| e) Ein Programm will nur die Header einer Seite sehen, ohne den Body. | FETCH |            |
+| Szenario                                                              | Methode | Begründung                                   |
+| --------------------------------------------------------------------- | ------- | -------------------------------------------- |
+| a) Die Liste aller Lerngruppen wird angezeigt.                        | GET     | GET holt nur Daten, ändert nichts.           |
+| b) Eine neue Lerngruppe wird angelegt.                                | POST    | POST legt einen neuen Datensatz an.          |
+| c) Nur der Raum einer bestehenden Lerngruppe wird geändert.           | PATCH   | PATCH verändert einen bestehenden Datensatz. |
+| d) Eine Lerngruppe wird gelöscht.                                     | DELETE  | DELETE löscht den Datensatz.                 |
+| e) Ein Programm will nur die Header einer Seite sehen, ohne den Body. | FETCH   |                                              |
 
 **💬 Feedback: 🟢 gut, bis auf e)**
 
@@ -266,14 +266,14 @@ Welche HTTP-Methode passt? Begründe jede Wahl in einem Satz.
 
 Welcher Statuscode passt? Nenne **Code und Bezeichnung** und begründe kurz.
 
-| Szenario                                                         | Statuscode | Begründung |
-| ---------------------------------------------------------------- | ---------- | ---------- |
-| a) Die Seite wurde erfolgreich geliefert.                        | 200 OK |            |
+| Szenario                                                         | Statuscode  | Begründung |
+| ---------------------------------------------------------------- | ----------- | ---------- |
+| a) Die Seite wurde erfolgreich geliefert.                        | 200 OK      |            |
 | b) Eine neue Anmeldung wurde gespeichert.                        | 201 Created |            |
-| c) Die Adresse `/raumplan.html` gibt es nicht.                   |            |            |
-| d) Die Seite ist dauerhaft unter einer neuen Adresse erreichbar. |            |            |
-| e) Eine nicht angemeldete Person ruft den internen Bereich auf.  |            |            |
-| f) Auf dem Server ist ein Programmfehler aufgetreten.            |            |            |
+| c) Die Adresse `/raumplan.html` gibt es nicht.                   |             |            |
+| d) Die Seite ist dauerhaft unter einer neuen Adresse erreichbar. |             |            |
+| e) Eine nicht angemeldete Person ruft den internen Bereich auf.  |             |            |
+| f) Auf dem Server ist ein Programmfehler aufgetreten.            |             |            |
 
 Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
 
@@ -287,14 +287,14 @@ Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
 
 **✍️ Verbesserte Tabelle:**
 
-| Szenario | Statuscode | Begründung |
-| -------- | ---------- | ---------- |
+| Szenario | Statuscode  | Begründung |
+| -------- | ----------- | ---------- |
 | a)       | 200 OK      |            |
 | b)       | 201 Created |            |
-| c)       |            |            |
-| d)       |            |            |
-| e)       |            |            |
-| f)       |            |            |
+| c)       |             |            |
+| d)       |             |            |
+| e)       |             |            |
+| f)       |             |            |
 
 ---
 
@@ -344,7 +344,7 @@ Zerlege die URL in Schema, Host, Port, Pfad, Query-Parameter und Fragment:
 > Vermutlich schickt der Client einen Session-Cookie mit.
 >
 > b) HTTP heißt Hypertext Transfer Protocol, HTTPS Hypertext Transfer Protocol Secure. Wenn man eine HTTP-Verbindung aufbaut, braucht man keinen TLS-Handshake (Transport Layer Security), bei HTTPS schon.
-> Schutzziele: 
+> Schutzziele:
 
 **💬 Feedback: 🟡 teilweise**
 
@@ -383,8 +383,9 @@ Was war leicht? Was war schwierig? Welche Begriffe möchtest du noch einmal besp
 ✅ Ehrliche Reflexion mit Quellenangabe, danke! Statuscodes und Schutzziele besprechen wir in der nächsten Sitzung.
 
 ❓ **Frage zu „Claude hat abgetippt“:** Was genau hat Claude gemacht?
+Jede Frage einzeln gestellt, ich habe die beantwortet und Claude hat das in die MD-Datei hier geschrieben.
 
-- Hast du nur **diktiert**, und Claude hat es Wort für Wort aufgeschrieben?
+- Hast du nur **diktiert**, und Claude hat es Wort für Wort aufgeschrieben? ja
 - Oder hat Claude auch etwas **umformuliert, ergänzt oder erklärt**?
 
 **✍️ Deine Antwort:**
