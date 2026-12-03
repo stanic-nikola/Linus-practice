@@ -1,0 +1,16 @@
+/* TODO: Schreibe hier die fünf Regeln aus Teil 3 der README.md. */
+#standorte {
+  background-color: #eef4ff;
+}
+#standorte li {
+  padding: 8px;
+}
+#hauptbibliothek {
+  border: 2px solid #274690;
+}
+.barrierefrei {
+  font-weight: bold;
+}
+#standorte a {
+  color: #14532d;
+}
