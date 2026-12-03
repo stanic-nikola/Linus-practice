@@ -8,6 +8,14 @@ Antworte in eigenen Worten direkt unter jeder Frage. Denk an die drei Regeln aus
 
 Nachschlagen darfst du in den Unterlagen aus den Sitzungen, z. B. in der [HTTP-Theorie](../../sessionExercise/session-02/module-04-http/theory.md). Schreib aber in eigenen Worten.
 
+## 💬 Feedback vorab
+
+Du hast alle Fragen bearbeitet, und bei HTTP-Methoden, URL und Box-Modell sitzt schon viel. Oft fehlt aber eine Teilfrage, ein Beispiel oder eine Begründung. **Der Professor sieht nur, was auf dem Papier steht.**
+
+**Deine Aufgabe:** Lies das Feedback zu jeder Frage und schreib unter **✍️ Verbesserte Antwort** eine neue, vollständige Antwort. Bei 🟢 reicht es, den genannten Punkt zu ergänzen. Bitte ohne KI.
+
+Eine Abgabe ohne Tippfehler und in Schriftsprache (statt gesprochener Sprache) wirkt sicherer und professioneller.
+
 ---
 
 ## Frage 1 – Vom Eintippen bis zur fertigen Seite (Modul 1)
@@ -17,6 +25,15 @@ Du gibst `https://www.example.com/kontakt` im Browser ein. Beschreibe die Aufgab
 **✍️ Deine Antwort:**
 
 > der Client guckt erstmal im DNS-Katalog, welche IP-Adresse zu dem Hostname passt., dann kontaktiert er den Server und der Verbindungsaufbau mit TCP Three-Ray Handshake kann beginnen. Der Client fragt den Server, kann ich synchronisen? Der Server antwortet ja, Acknowledgement und fragt den Client zurück, ob ich synchronisen kann, und dann antwortet der Client wieder Acknowledgement und da sind drei Wege. Danach kommt TLS. Das ist die Sicherheitsstufe.
+
+**💬 Feedback: 🟡 teilweise**
+
+✅ DNS, TCP-3-Way-Handshake und TLS in der richtigen Reihenfolge.
+❌ Du hörst nach dem Verbindungsaufbau auf. Es fehlen **Request, Response, Darstellen** und die **Aufgabe des Servers**. Tipp: Nummeriere die Schritte.
+
+**✍️ Verbesserte Antwort:**
+
+>
 
 ---
 
@@ -29,6 +46,15 @@ Welche Aufgabe hat jede der drei Sprachen? Gib zu **jeder** ein kurzes Codebeisp
 > HTML baut die Struktur, CSS ist für das Aussehen zuständig und JavaScript für das Verhalten, also User Interaktion.
 >
 > Zum Beispiel ein Button, der wird in HTML angelegt und in CSS schöner gemacht, und in JavaScript mit Add-Event Listener, get Element by ID, wenn der Button angeklickt wird, dann erscheint der Text unter die Änderung mittels JavaScript.
+
+**💬 Feedback: 🟡 teilweise**
+
+✅ Die Aufgaben der drei Sprachen stimmen, und die Button-Idee ist gut.
+❌ Verlangt war **echter Code**, je eine Zeile für HTML, CSS und JavaScript. Du beschreibst ihn nur in Worten.
+
+**✍️ Verbesserte Antwort:**
+
+>
 
 ---
 
@@ -49,6 +75,15 @@ Welche Aufgabe hat jede der drei Sprachen? Gib zu **jeder** ein kurzes Codebeisp
 >
 > b) Im head. Den Titel sieht man im Tab des Fensters. Also nicht auf der Webseite, sondern der Tab.
 
+**💬 Feedback: 🟢 gut**
+
+✅ Element, Attribute mit Werten und b) sind richtig.
+❌ Erkläre, was ein Element und was ein Attribut **ist**. Wo steht das Attribut genau, und in welcher Form wird es geschrieben?
+
+**✍️ Verbesserte Antwort:**
+
+>
+
 ---
 
 ## Frage 4 – Formulare (Modul 2)
@@ -63,6 +98,17 @@ Erkläre die Aufgabe der Attribute `action`, `method` und `name` in einem Formul
 >
 > In dem Action-Attribut steht die Zieladresse.
 
+**💬 Feedback: 🟠 schwach**
+
+✅ `action` (Zieladresse) und `method` stimmen. In deiner `index.html` setzt du `name`, `id` und `for` sogar richtig.
+❌ `name` hat **nichts mit dem Label** zu tun. Schau dir nach dem Absenden deines Formulars die URL an: Wofür steht `vorname=` dort?
+❌ Ein Feld ohne `name` hat nichts mit einem fehlenden Label zu tun. Probier es aus: Entferne bei einem Feld `name` und sende das Formular ab.
+❌ `for`/`id`: Was passiert, wenn du auf ein Label klickst?
+
+**✍️ Verbesserte Antwort:**
+
+>
+
 ---
 
 ## Frage 5 – Selektoren (Modul 3)
@@ -76,6 +122,19 @@ Erkläre die folgenden fünf Selektorarten. Gib zu jeder **ein eigenes CSS-Beisp
 | ID-Selektor          | `#id`    | Alle IDs mit ID.                                     |
 | Gruppierter Selektor | `h1, h2` | Das Komma ist ein und, alle Überschriften h1 und h2. |
 | Nachfahrenselektor   | `nav a`  | Alle Anker-Elemente in einer Navigationsbar.         |
+
+**💬 Feedback: 🟡 teilweise**
+
+✅ Element-, Gruppen- und Nachfahrenselektor sind richtig.
+❌ `.cls` und `#id` sind Platzhalter, keine eigenen Beispiele. Nimm echte Namen aus deiner Seite.
+❌ Ein Selektor trifft immer **Elemente**, keine „Klassen“ oder „IDs“. Und wie viele Elemente darf es mit derselben ID geben?
+
+**✍️ Verbesserte Tabelle:**
+
+| Selektorart          | Beispiel | Was wird getroffen? |
+| -------------------- | -------- | ------------------- |
+| Klassenselektor      |          |                     |
+| ID-Selektor          |          |                     |
 
 ---
 
@@ -109,6 +168,17 @@ p {
 >
 > Am Anfang ist die Farbe blau, die wird durch Rot überschrieben und rot wird durch Grün überschrieben.
 
+**💬 Feedback: 🟡 a) gut, b) Begründung ungenau**
+
+✅ Reihenfolge, 264 px und Grün sind richtig.
+❌ a) Schreib den Rechenweg als Rechnung mit Zahlen.
+❌ b) „Seltener“ ist kein Fachbegriff. Gib die Spezifität als Zahlen an, z. B. (1,0,0).
+❌ b) „Blau wird durch Rot überschrieben …“: Entscheidet hier die **Reihenfolge** im Code? Welche Farbe hätte der Text, wenn `#hinweis` ganz unten stünde?
+
+**✍️ Verbesserte Antwort:**
+
+>
+
 ---
 
 ## Frage 7 – Aufbau von Request und Response (Modul 4)
@@ -133,6 +203,17 @@ Content-Length: [Zahl]
   [head, title, body]
 ```
 
+**💬 Feedback: 🟠 schwach**
+
+✅ Die Grundstruktur von Request und Response stimmt.
+❌ Methode, URL und Protokoll sind zusammen nur **ein** Teil. Wie heißt diese erste Zeile, und welcher Teil fehlt noch zwischen Header und Body?
+
+**✍️ Verbesserte Antwort:**
+
+```http
+
+```
+
 ---
 
 ## Frage 8 – GET vs. POST (Modul 4)
@@ -147,6 +228,15 @@ Nenne **vier** Unterschiede zwischen `GET` und `POST`. Wann verwendest du welche
 >
 > Post ist für Passwörter da, aber wenn keine TLS-Verbindung aufgebaut wurde, also kein HTTPS steht, dann ist Post auch Kacke. Und man sollte auf SQL-Injection achten und Co. Post ist nicht pauschal sicher.
 
+**💬 Feedback: 🟡 teilweise**
+
+✅ Idempotenz, URL vs. Body und die Sicherheitsfrage (nur HTTPS schützt) sind richtig.
+❌ Nur **2 von 4** Unterschieden. Denk an Lesezeichen und Verlauf, Länge der URL und Caching.
+
+**✍️ Verbesserte Antwort:**
+
+>
+
 ---
 
 ## Frage 9 – Szenario: die richtige Methode (Modul 4)
@@ -160,6 +250,15 @@ Welche HTTP-Methode passt? Begründe jede Wahl in einem Satz.
 | c) Nur der Raum einer bestehenden Lerngruppe wird geändert.           | PATCH | PATCH verändert einen bestehenden Datensatz. |
 | d) Eine Lerngruppe wird gelöscht.                                     | DELETE | DELETE löscht den Datensatz. |
 | e) Ein Programm will nur die Header einer Seite sehen, ohne den Body. | FETCH |            |
+
+**💬 Feedback: 🟢 gut, bis auf e)**
+
+✅ a) bis d) sind richtig, PATCH bei c) ist genau erkannt.
+❌ e) `fetch` ist eine JavaScript-Funktion, keine HTTP-Methode. Such in der HTTP-Theorie die Methode, die nur die Header liefert, und ergänze die Begründung.
+
+**✍️ Verbesserung e):**
+
+>
 
 ---
 
@@ -179,6 +278,23 @@ Welcher Statuscode passt? Nenne **Code und Bezeichnung** und begründe kurz.
 Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
 
 > 4xx ist Client Error und 5xx ist Server Error.
+
+**💬 Feedback: 🟠 unvollständig**
+
+✅ a), b) und der Unterschied 4xx/5xx sind richtig.
+❌ c) bis f) und **alle Begründungen** fehlen. Tipp: Du kennst die Klassen schon. Überleg bei jeder Zeile zuerst, ob es 3xx, 4xx oder 5xx ist, und schlag dann den genauen Code in der HTTP-Theorie nach.
+❌ 4xx/5xx: Ergänze einen Satz dazu, **wer** jeweils den Fehler verursacht hat.
+
+**✍️ Verbesserte Tabelle:**
+
+| Szenario | Statuscode | Begründung |
+| -------- | ---------- | ---------- |
+| a)       | 200 OK      |            |
+| b)       | 201 Created |            |
+| c)       |            |            |
+| d)       |            |            |
+| e)       |            |            |
+| f)       |            |            |
 
 ---
 
@@ -204,6 +320,16 @@ Zerlege die URL in Schema, Host, Port, Pfad, Query-Parameter und Fragment:
 >
 > b) Das & muss kodiert werden, weil es einen neuen Query-Parameter trennt. Das Plus ist für Leerzeichen.
 
+**💬 Feedback: 🟢 gut**
+
+✅ Die Zerlegung ist komplett richtig, ebenso die Begründung zum `&`.
+❌ a) Was macht der Browser genau mit `#ergebnisse`?
+❌ b) Die **Query selbst** fehlt. Schreib sie auf. Wie wird `&` kodiert?
+
+**✍️ Verbesserte Antwort:**
+
+>
+
 ---
 
 ## Frage 12 – Zustandslosigkeit und HTTPS (Modul 4)
@@ -220,6 +346,24 @@ Zerlege die URL in Schema, Host, Port, Pfad, Query-Parameter und Fragment:
 > b) HTTP heißt Hypertext Transfer Protocol, HTTPS Hypertext Transfer Protocol Secure. Wenn man eine HTTP-Verbindung aufbaut, braucht man keinen TLS-Handshake (Transport Layer Security), bei HTTPS schon.
 > Schutzziele: 
 
+**💬 Feedback: 🟡 teilweise**
+
+✅ „Der Server hat Amnesie“ ist ein gutes Bild, und der Session-Cookie ist die richtige Lösung.
+❌ a) Überleg: Du loggst dich ein und klickst auf die nächste Seite. Was weiß der Server bei dieser zweiten Anfrage über dich, ohne Cookie? Was wäre die Folge?
+❌ b) Die drei Schutzziele fehlen (siehe unten).
+
+**❓ Deine Frage: Was sind „Schutzziele“?**
+
+Ein Schutzziel ist das, was eine Sicherheitsmaßnahme garantieren soll: „Wovor schützt mich TLS?“ Stell dir einen Brief vor, der unterwegs durch fremde Hände geht:
+
+- **Vertraulichkeit:** Niemand unterwegs kann mitlesen. Der Brief ist versiegelt, keine Postkarte. TLS erreicht das durch Verschlüsselung.
+- **Integrität:** Niemand kann den Inhalt unbemerkt ändern. Ein gebrochenes Siegel fällt auf.
+- **Authentizität:** Der Absender ist wirklich der, der er vorgibt zu sein. Bei TLS beweist das Zertifikat, dass du mit dem echten Server sprichst.
+
+**✍️ Verbesserte Antwort:**
+
+>
+
 ---
 
 ## Reflexion
@@ -233,3 +377,18 @@ Was war leicht? Was war schwierig? Welche Begriffe möchtest du noch einmal besp
 > Besprechen möchte ich noch Statuscodes und Schutzziele. Und gerne auch noch das, was ich falsch gemacht habe.
 >
 > Quellen: Claude hat abgetippt, Nikolas theory.md nachgeschlagen, Podcast gehört.
+
+**💬 Feedback**
+
+✅ Ehrliche Reflexion mit Quellenangabe, danke! Statuscodes und Schutzziele besprechen wir in der nächsten Sitzung.
+
+❓ **Frage zu „Claude hat abgetippt“:** Was genau hat Claude gemacht?
+
+- Hast du nur **diktiert**, und Claude hat es Wort für Wort aufgeschrieben?
+- Oder hat Claude auch etwas **umformuliert, ergänzt oder erklärt**?
+
+**✍️ Deine Antwort:**
+
+>
+
+Fürs Diktieren kannst du die Diktierfunktion von macOS nehmen (zweimal `Fn` drücken). In der Klausur schreibst du aber selbst, also übe das ruhig schon jetzt.

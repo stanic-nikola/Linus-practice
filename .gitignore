@@ -17,3 +17,16 @@ settings.json
 # Abhängigkeiten und Logs
 node_modules/
 *.log
+
+# Claude
+.claude/
+
+# Geheimnisse
+.env
+.env.*
+*.key
+*.pem
+
+# Abhängigkeiten und Logs
+node_modules/
+*.log

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Campus-Lernabend</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="seitenanfang">
+      <h1>Campus-Lernabend</h1>
+      <p>Hier geht es um ein Campus-Lernsystem, das aufgesetzt wird von Linus Fritz.</p>
+      <nav>
+        <a href="#programm">Programm</a>
+        <a href="#anmeldung">Anmelden</a>
+      </nav>
+      <!-- TODO: Hauptüberschrift, Einführung und Navigation zu #programm und #anmeldung. -->
+    </header>
+
+    <main>
+      <section id="programm" class="karte">
+        <h2>Programm</h2>
+        <p>Aachen, 25. November ab 18:00 Uhr:</p>
+        <ul>
+          <li>Registrierung und Networking</li>
+          <li>Keynote: How to build a Team</li>
+          <li>GTA VI spielen</li>
+        </ul>
+        <!-- TODO: Überschrift, Ort/Beginn und Liste mit mindestens drei Programmpunkten. -->
+      </section>
+
+      <section id="anmeldung" class="karte">
+        <h2>Anmeldung</h2>
+        <p>das Anmeldeformular ist Pflicht.</p>
+        <form action="#anmeldung" method="get">
+          <label for="vorname">Vorname:</label>
+          <input type="vorname" name="vorname" id="vorname" required />
+          <label for="mail">E-Mail: </label>
+          <input type="email" name="mail" id="mail" required />
+          <label for="termin">Wunschtermin:</label>
+          <input type="date" name="termin" id="termin" required />
+          <label> <input type="checkbox" id="erinnerung" />Erinnerung per E-Mail </label>
+          <button type="submit">Anmelden</button>
+        </form>
+        <!-- TODO: Überschrift, Hinweis und Demo-Formular mit vier korrekt beschrifteten Feldern. -->
+      </section>
+    </main>
+
+    <footer>
+      <p>Dies ist eine Übungsalte.</p>
+      <!-- TODO: Kurzer Hinweis zur Übungsseite. -->
+    </footer>
+  </body>
+</html>
