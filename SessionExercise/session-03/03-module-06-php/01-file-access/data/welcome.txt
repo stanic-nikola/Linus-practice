@@ -1,0 +1,3 @@
+Willkommen im Block 6.1: Dateizugriff mit PHP.
+Diese Datei liegt im Ordner data/ und wird nur GELESEN.
+Die Beispiele schreiben ausschliesslich in data/generated/.

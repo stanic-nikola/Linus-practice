@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beispiel-Shop – HTTP-Wiederholung</title>
+    <style>
+      body {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 24px 16px;
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+      }
+      form {
+        margin-bottom: 24px;
+        padding: 16px;
+        border: 1px solid #c8d3dd;
+        border-radius: 8px;
+      }
+      .note {
+        padding: 12px;
+        background-color: #fff6d6;
+        border-left: 4px solid #e0b400;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Beispiel-Shop</h1>
+
+    <p class="note">
+      Illustratives Beispiel für die HTTP-Wiederholung. Die Ziele
+      <code>/search.php</code> und <code>/order.php</code> gibt es absichtlich
+      nicht. Wenn du die Formulare über den PHP-Server absendest, antwortet er
+      mit <code>404 Not Found</code>. Den gesendeten Request kannst du trotzdem
+      im Network-Tab der Developer Tools ansehen.
+    </p>
+
+    <h2>Produktsuche</h2>
+    <form action="/search.php" method="get">
+      <label for="query">Suchbegriff:</label>
+      <input id="query" type="text" name="query" />
+      <button type="submit">Suchen</button>
+    </form>
+
+    <h2>Bestellung: Produkt 42</h2>
+    <form action="/order.php?productId=42" method="post">
+      <label for="quantity">Menge:</label>
+      <input id="quantity" type="number" name="quantity" min="1" required />
+
+      <label>
+        <input type="checkbox" name="express" value="yes" />
+        Expressversand
+      </label>
+
+      <button type="submit">Bestellen</button>
+    </form>
+  </body>
+</html>
