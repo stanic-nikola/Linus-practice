@@ -2,6 +2,10 @@
 
 Schreibe deine Antworten direkt in diese Datei. Für Aufgabe 2 brauchst du dein fertiges Formular aus Teil 2.
 
+> **📌 Noch offen (Stand: 04.12.):** Dieser Teil ist noch **komplett leer**. Pflicht sind Aufgabe 1 (Tabelle) und Aufgabe 2 (Vergleichstabelle plus drei Fragen). Aufgabe 3 ist optional.
+>
+> Tipp: Für Aufgabe 2 brauchst du ein Formular, das sich absenden lässt. Prüf vorher in deiner `index.html` das Attribut `max` beim Semester-Feld. Dort stimmt etwas mit den Anführungszeichen nicht.
+
 > **Datenschutz:** Die Formulardaten werden an den öffentlichen Testdienst `httpbin.org` geschickt, der sie nur als Antwort zurückspiegelt. Verwende deshalb **nur ausgedachte Daten**, z. B. die E-Mail-Adresse `test@example.org`.
 
 ---
@@ -75,6 +79,14 @@ Date: Mon, 07 Dec 2026 18:30:00 GMT
 1. Wie wurden Leerzeichen, `@` und Umlaute in der GET-URL kodiert? Nenne ein Beispiel aus deiner URL.
 2. Was ist mit dem Kontrollkästchen passiert, wenn du es **nicht** angehakt hast? Was, wenn doch?
 3. In welchem Feld der JSON-Antwort von httpbin stehen deine Daten bei GET (`args`) und bei POST (`form`)? Warum unterscheiden sich die beiden Felder?
+
+**✍️ Deine Antworten:**
+
+> 1.
+>
+> 2.
+>
+> 3.
 
 ---
 

@@ -16,6 +16,16 @@ Du hast alle Fragen bearbeitet, und bei HTTP-Methoden, URL und Box-Modell sitzt 
 
 Eine Abgabe ohne Tippfehler und in Schriftsprache (statt gesprochener Sprache) wirkt sicherer und professioneller.
 
+## 📌 Noch offen (Stand: 04.12.)
+
+- [ ] **Frage 8:** Deine verbesserte Antwort gehört zu Frage 11. Die Unterschiede GET/POST fehlen noch.
+- [ ] **Frage 9e:** noch nicht verbessert
+- [ ] **Frage 10:** Codes korrigieren und **alle Begründungen** ergänzen
+- [ ] **Frage 11:** noch nicht verbessert
+- [ ] **Teil 4:** [http-practice.md](http-practice.md) ist noch komplett leer
+
+Suche in dieser Datei nach **📌**. Dort steht jeweils, was noch fehlt.
+
 ---
 
 ## Frage 1 – Vom Eintippen bis zur fertigen Seite (Modul 1)
@@ -250,6 +260,13 @@ Nenne **vier** Unterschiede zwischen `GET` und `POST`. Wann verwendest du welche
 
 > lesezeichen werden mit #coding hinter der URL notiert, damit der Browser weiß, wohin er in der HTML-Seite scrollen muss. Diese lesezeichen werden jedoch nicht an den Server geschickt, beziehungsweise tauchen nicht im Serverlog auf. Deshalb ist dies eine bedeutende Methode für XML-Hacker.
 
+**📌 Noch offen:** Diese Antwort beantwortet Frage **11a** (Fragment), nicht Frage 8. Verschieb sie dorthin. Hier fehlen weiterhin die **zwei weiteren Unterschiede** zwischen GET und POST (siehe Feedback oben). Schreib sie als Liste:
+
+> 1. Idempotenz:
+> 2. Wo stehen die Daten (URL oder Body):
+> 3.
+> 4.
+
 ---
 
 ## Frage 9 – Szenario: die richtige Methode (Modul 4)
@@ -271,7 +288,10 @@ Welche HTTP-Methode passt? Begründe jede Wahl in einem Satz.
 
 **✍️ Verbesserung e):**
 
->
+**📌 Noch offen:** Methode **und** Begründung in einem Satz.
+
+> Methode:
+> Begründung:
 
 ---
 
@@ -300,6 +320,13 @@ Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
 
 **✍️ Verbesserte Tabelle:**
 
+**📌 Noch offen:** Du hast die Codes oben in die Originaltabelle geschrieben. Trag sie bitte **hier** ein, mit diesen Korrekturen:
+
+- d) und f): `30x` und `50x` reichen nicht. Gesucht ist der **genaue** Code mit korrekter Bezeichnung.
+- e) `403` passt nicht. Schlag nach, welcher 4xx-Code „nicht angemeldet“ bedeutet und was der Unterschied zu 403 ist.
+- In **jede** Zeile gehört eine kurze Begründung (ein Halbsatz reicht).
+- Ergänze unten den Satz zu 4xx/5xx: **Wer** hat den Fehler jeweils verursacht?
+
 | Szenario | Statuscode  | Begründung |
 | -------- | ----------- | ---------- |
 | a)       | 200 OK      |            |
@@ -308,6 +335,10 @@ Was unterscheidet die Klassen `4xx` und `5xx` grundsätzlich?
 | d)       |             |            |
 | e)       |             |            |
 | f)       |             |            |
+
+4xx/5xx – wer verursacht den Fehler?
+
+>
 
 ---
 
