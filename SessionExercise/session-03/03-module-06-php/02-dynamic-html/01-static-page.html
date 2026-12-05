@@ -1,0 +1,30 @@
+<!doctype html>
+<!--
+  Modul 6 · Block 6.2 · Beispiel 01
+  Thema: Eine STATISCHE Seite (zum Vergleich mit 02-dynamic-page.php)
+  Vorlesung: 06-PHP-File-und-DynHTML.pdf, Folien 7–8
+
+  Im Browser: http://localhost:8000/03-module-06-php/02-dynamic-html/01-static-page.html
+
+  Diese Datei liegt fertig auf dem Server. Der Server liest sie und schickt sie
+  UNVERÄNDERT an den Browser. Jeder Besucher bekommt zu jeder Zeit exakt
+  denselben Inhalt – wie eine Visitenkarte.
+
+  Frage: Lade die Seite mehrmals neu. Ändert sich irgendetwas? Warum nicht?
+-->
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Statische Seite</title>
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Willkommen im Kurs Web Engineering</h1>
+      <p>Diese Seite ist statisch. Ihr Inhalt steht fest in der HTML-Datei.</p>
+      <p>Heutiger Lerntipp: Wiederhole regelmäßig, statt alles am Ende zu lernen.</p>
+      <p><a href="02-dynamic-page.php">Zur dynamischen Version</a></p>
+    </main>
+  </body>
+</html>

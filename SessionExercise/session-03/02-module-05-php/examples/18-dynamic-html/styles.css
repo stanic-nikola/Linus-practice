@@ -1,0 +1,64 @@
+/*
+ * Gestaltung für 18-dynamic-html/index.php
+ *
+ * Die Klassen "passed" und "failed" setzt PHP auf dem Server.
+ * Der Browser wendet danach nur noch diese Regeln an.
+ */
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1d2a35;
+  background-color: #f3f7fb;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.welcome {
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-left: 4px solid #2f6db5;
+}
+
+.summary {
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  border: 1px solid #c8d3dd;
+  text-align: left;
+}
+
+th {
+  background-color: #e3ebf3;
+}
+
+tr.passed td:first-child {
+  border-left: 6px solid #2e8b57;
+}
+
+tr.failed {
+  background-color: #fdecec;
+}
+
+tr.failed td:first-child {
+  border-left: 6px solid #c0392b;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #51606d;
+}

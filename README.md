@@ -6,7 +6,7 @@
 | ------- | ------------------------------ | -------------------------------------------------------- | --------------------------------------------------- |
 | 1       | Web-Grundlagen, HTML, CSS      | `sessionExercise/` (Branch `session-01`)                 | [homework/session-01/](homework/session-01/README.md) |
 | 2       | HTTP-Protokoll (Modul 4)       | [sessionExercise/session-02/](sessionExercise/session-02/README.md) | [homework/session-02/](homework/session-02/README.md) |
-| 3       | PHP-Grundlagen (Modul 5)       | folgt                                                    | [homework/session-03/](homework/session-03/README.md) (vorbereitet) |
+| 3       | HTTP-Wiederholung, PHP (Modul 5, Modul 6) | [sessionExercise/session-03/](sessionExercise/session-03/README.md) | [homework/session-03/](homework/session-03/README.md) (vorbereitet) |
 
 ## Aufbau
 

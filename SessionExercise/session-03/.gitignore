@@ -1,0 +1,3 @@
+# Dateien, die die Lernbeispiele und Übungen in Modul 6 zur Laufzeit erzeugen.
+# Die vorgegebenen Beispieldateien in data/ bleiben versioniert.
+**/data/generated/

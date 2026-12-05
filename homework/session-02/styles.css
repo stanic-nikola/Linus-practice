@@ -23,6 +23,8 @@ header nav a {
 main {
   max-width: 720px;
   text-align: center;
+  margin: 0 auto;
+  width: 600px;
 }
 /* TODO 5: .karte – Box-Modell mit den exakten Werten aus der README */
 .karte {
