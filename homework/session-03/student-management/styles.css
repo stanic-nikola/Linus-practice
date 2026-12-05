@@ -1,0 +1,29 @@
+/*
+ * Hausaufgabe C: Gestaltung der Studierendenverwaltung
+ *
+ * Grundlayout ist vorgegeben. Ergänze die Regeln unter den TODO-Kommentaren.
+ */
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1d2a35;
+  background-color: #f3f7fb;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* TODO: Gestalte die Tabelle: volle Breite, weißer Hintergrund, sichtbare Zellränder
+         (Tipp: border-collapse) und Innenabstand in den Zellen. */
+
+/* TODO: Gestalte die Kopfzeile der Tabelle (th) mit Hintergrundfarbe und fetter Schrift. */
+
+/* TODO: Zeilen mit der Klasse "passed" sollen grün, Zeilen mit der Klasse "failed"
+         rot hervorgehoben werden (z. B. heller Hintergrund oder farbiger linker Rand). */
+
+/* TODO: Gestalte den Statistik-Bereich, z. B. als Karte mit Rahmen und Innenabstand. */

@@ -1,0 +1,16 @@
+# Web Engineering: Übungen und Hausaufgaben
+
+Übungsrepository für das Mentoring in Web Engineering.
+
+| Sitzung | Themen                         | Übungen in der Sitzung                                   | Hausaufgabe                                         |
+| ------- | ------------------------------ | -------------------------------------------------------- | --------------------------------------------------- |
+| 1       | Web-Grundlagen, HTML, CSS      | `sessionExercise/` (Branch `session-01`)                 | [homework/session-01/](homework/session-01/README.md) |
+| 2       | HTTP-Protokoll (Modul 4)       | [sessionExercise/session-02/](sessionExercise/session-02/README.md) | [homework/session-02/](homework/session-02/README.md) |
+| 3       | PHP-Grundlagen (Modul 5)       | folgt                                                    | [homework/session-03/](homework/session-03/README.md) (vorbereitet) |
+
+## Aufbau
+
+- `sessionExercise/`: Material und Live Coding aus den Sitzungen
+- `homework/session-XX/`: Hausaufgaben mit eigener README, Startdateien und `TODO`-Kommentaren
+
+Hausaufgaben werden auf den Branch `homework` gepusht und dort besprochen.
