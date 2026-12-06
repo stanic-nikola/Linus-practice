@@ -6,16 +6,16 @@ Lies zuerst den Ablauf in der [README](../README.md). Die Aufgaben sind so formu
 
 ## Bewertung
 
-| Aufgabe                          | Punkte | Selbsteinschätzung | Mentor |
-| -------------------------------- | -----: | -----------------: | -----: |
-| 1 Verarbeitungskette             |      5 |                    |        |
-| 2 Closures und Arrays            |      4 |                    |        |
-| 3 Ausgabe vorhersagen            |      6 |                    |        |
-| 4 Fehler finden                  |      6 |                    |        |
-| 5 Vorlage vervollständigen       |      8 |                    |        |
-| 6 Kurzfragen                     |      5 |                    |        |
-| 7 Klasse implementieren          |      6 |                    |        |
-| **Summe**                        | **40** |                    |        |
+| Aufgabe                    | Punkte | Selbsteinschätzung | Mentor |
+| -------------------------- | -----: | -----------------: | -----: |
+| 1 Verarbeitungskette       |      5 |                    |        |
+| 2 Closures und Arrays      |      4 |                    |        |
+| 3 Ausgabe vorhersagen      |      6 |                    |        |
+| 4 Fehler finden            |      6 |                    |        |
+| 5 Vorlage vervollständigen |      8 |                    |        |
+| 6 Kurzfragen               |      5 |                    |        |
+| 7 Klasse implementieren    |      6 |                    |        |
+| **Summe**                  | **40** |                    |        |
 
 > Trage die Selbsteinschätzung erst in Schritt 2 ein (nach der Kontrolle am Rechner): Wie viele Punkte hätte deine **Papierversion** bekommen?
 
@@ -33,11 +33,11 @@ Sie haben eine Website in PHP geschrieben und diese mit dem Apache Webserver geh
 
 **✍️ Antwort (I):**
 
->
+> 1. DNS, sucht die IP-Adresse aus der DNS Tabelle, 2. 3-Way-Handshake, Server und Client bauen eine Verbindung auf, 3. TLS, für die verschlüsselte Verbindung 4. der client will kurse.php und der server merkt es ist php, schickt es zur php interpreter dann kommt html zurück. Also von Client zu server, er kann php nicht in html umwandeln, also schickt er es weiter, zum php interpreter. Der interpreter interpretiert in html und schickt html an den server, der server dann zum Client, dann kann der user es im Browser sehen.
 
 **✍️ Antwort (II):**
 
->
+> weil der server/interpreter html an den client schickt, der client bekommt nie php zu sehen
 
 ---
 
@@ -67,16 +67,16 @@ $notenrechner = function () {
 **✍️ Antwort (I):**
 
 ```php
-
+$ergebnis = $grenzen[master][gut]
 ```
 
 **✍️ Antwort (II):**
 
->
+> 80 Punkte
 
 **✍️ Antwort (III):**
 
->
+> wenn man une ($grenzen) weglässt, kennt die annonyme funktion darin das array nicht und es wird nicht returned.
 
 ---
 
@@ -99,14 +99,14 @@ echo count($liste) . " / " . $liste[1];      // (6)
 
 **✍️ Antwort:**
 
-| Zeile | Ausgabe |
-| ----- | ------- |
-| (1)   |         |
-| (2)   |         |
-| (3)   |         |
-| (4)   |         |
-| (5)   |         |
-| (6)   |         |
+| Zeile | Ausgabe     |
+| ----- | ----------- |
+| (1)   | bool(true)  |
+| (2)   | bool(false) |
+| (3)   | Hallo Linus |
+| (4)   | int(12)     |
+| (5)   | bool(false) |
+| (6)   | 3 / 3       |
 
 ---
 
@@ -154,12 +154,15 @@ Finden Sie die **vier Fehler** im Code. Geben Sie zu jedem Fehler die **Zeilennu
 
 **✍️ Antwort:**
 
-| Zeile | Was ist falsch? | Korrektur (Code) |
-| ----- | --------------- | ---------------- |
-|       |                 |                  |
-|       |                 |                  |
-|       |                 |                  |
-|       |                 |                  |
+| Zeile | Was ist falsch?    | Korrektur (Code)  |
+| ----- | ------------------ | ----------------- |
+| 17    | $studierende       | studierende       |
+| 20    | $anzahlBestanden++ | anzahlBestanden++ |
+|       |                    |                   |
+|       |                    |                   |
+
+> ich hätte gesagt, mit Dollar ist Variable und ohne Dollar Wert der Variable.
+> bin mir aber nicht sicher. Das ist bestimmt falsch.
 
 ---
 
@@ -185,7 +188,7 @@ $datensaetze = [
 function summe(array $datensaetze, string $feld): int
 {
     // (I)
-
+    foreach()
 
 
 }
