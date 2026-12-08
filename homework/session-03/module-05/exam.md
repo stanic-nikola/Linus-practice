@@ -67,7 +67,7 @@ $notenrechner = function () {
 **✍️ Antwort (I):**
 
 ```php
-$ergebnis = $grenzen[master][gut]
+    $ergebnis = global $grenzen[master][gut];
 ```
 
 **✍️ Antwort (II):**
@@ -103,10 +103,10 @@ echo count($liste) . " / " . $liste[1];      // (6)
 | ----- | ----------- |
 | (1)   | bool(true)  |
 | (2)   | bool(false) |
-| (3)   | Hallo Linus |
+| (3)   | Hallo $name |
 | (4)   | int(12)     |
-| (5)   | bool(false) |
-| (6)   | 3 / 3       |
+| (5)   | bool(true)  |
+| (6)   | 3 / 8       |
 
 ---
 
@@ -154,15 +154,12 @@ Finden Sie die **vier Fehler** im Code. Geben Sie zu jedem Fehler die **Zeilennu
 
 **✍️ Antwort:**
 
-| Zeile | Was ist falsch?    | Korrektur (Code)  |
-| ----- | ------------------ | ----------------- |
-| 17    | $studierende       | studierende       |
-| 20    | $anzahlBestanden++ | anzahlBestanden++ |
-|       |                    |                   |
-|       |                    |                   |
-
-> ich hätte gesagt, mit Dollar ist Variable und ohne Dollar Wert der Variable.
-> bin mir aber nicht sicher. Das ist bestimmt falsch.
+| Zeile | Was ist falsch?                    | Korrektur (Code)                   |
+| ----- | ---------------------------------- | ---------------------------------- |
+| 17    | student                            | $student                           |
+|       |                                    |                                    |
+| 26    | 'Bestanden: $anzahlBestanden von ' | "Bestanden: $anzahlBestanden von " |
+|       |                                    |                                    |
 
 ---
 
@@ -241,7 +238,7 @@ function durchschnitt(array $datensaetze, string $feld): float
 
 **✍️ Antwort (I):**
 
->
+> Das Script bbricht bei require ab und wirfft einen fehler, include nicht.
 
 **✍️ Antwort (II):**
 
@@ -249,11 +246,11 @@ function durchschnitt(array $datensaetze, string $feld): float
 
 **✍️ Antwort (III):**
 
->
+> empty(0) ist true und insert(0) auch
 
 **✍️ Antwort (IV):**
 
->
+> if(false == 0) ist true und mit === fasle
 
 ---
 
