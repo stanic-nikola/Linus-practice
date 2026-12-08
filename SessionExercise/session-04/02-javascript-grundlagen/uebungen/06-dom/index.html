@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <title>Neuer Eintrag</title>
+    <!--
+        Übung 6: Das Frontend der Klausur-Programmieraufgabe, noch OHNE Server.
+        Ändere diese Datei nicht. Deine Arbeit passiert in script.js.
+
+        Öffnen: Datei im Browser öffnen (Live Server oder Doppelklick),
+        Developer Tools (F12) → Konsole offen lassen.
+    -->
+    <script src="script.js" defer></script>
+    <style>
+        body { font-family: sans-serif; max-width: 30rem; margin: 2rem auto; }
+        label { display: block; margin-top: 0.5rem; }
+        button { margin-top: 1rem; }
+        #datensatz { margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <h1>Infektionszahlen</h1>
+
+    <label>Region <input type="text" id="region"></label>
+    <label>Datum <input type="text" id="datum" placeholder="11.01.2021"></label>
+    <label>Neuinfiziert <input type="number" id="neuinfiziert"></label>
+    <label>Genesen <input type="number" id="genesen"></label>
+    <label>Verstorben <input type="number" id="verstorben"></label>
+
+    <button id="neuerEintrag">Neuer Eintrag</button>
+
+    <div id="datensatz"></div>
+</body>
+</html>
