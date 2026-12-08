@@ -1,162 +1,123 @@
-# Hausaufgabe 02: HTTP und PHP
+# Hausaufgabe 03: PHP im Klausurformat
 
-**Zeit:** etwa 60–90 Minuten · **Hilfsmittel:** VS Code, Terminal, PHP 8, Browser mit Developer Tools, PHP-Dokumentation ([php.net](https://www.php.net/manual/de/)) · **Abgabe:** deine bearbeiteten Dateien aus diesem Ordner
+**Hilfsmittel in Schritt 1:** keine · **in Schritt 3:** VS Code, Terminal, PHP 8, Browser, Vorlesungsfolien, Material aus [Sitzung 3](../../sessionExercise/session-03/README.md), [php.net](https://www.php.net/manual/de/) · **Abgabe:** Branch `homework-session-03`
 
-Diese Hausaufgabe wiederholt die Inhalte aus Sitzung 2: das HTTP-Protokoll (Modul 4) und die PHP-Grundlagen (Modul 5). Bearbeite die drei Teile der Reihe nach. Schreibe Erklärungen in eigenen Worten. Wenn du etwas nachschlägst, notiere die Quelle in der Reflexion am Ende von [theory.md](theory.md).
+In der Klausur schreibst du PHP-Code **mit dem Stift auf Papier**. Es gibt keinen Rechner, der dir Fehler anzeigt, und keine Autovervollständigung. Genau das üben wir hier. Die Aufgaben haben dieselben Typen und dieselbe Formulierung wie in der Klausur:
 
-> **Bitte keine KI-Werkzeuge** (ChatGPT, Copilot usw.) zum Lösen verwenden. Es geht darum, dass **du** die Grundlagen sicher beherrschst. Fehler sind in Ordnung, die besprechen wir gemeinsam.
+- Abläufe erläutern (z. B. was zwischen Browser und Server passiert)
+- einen Funktionsaufruf zu gegebenem Code schreiben
+- eine Vorlage mit Lücken vervollständigen
+- Fehler mit Zeilennummer finden und korrigieren
+- die Ausgabe von Code vorhersagen
+- Kurzfragen für 1 bis 2 Punkte
 
-| Teil | Inhalt                                   | Dateien                                            | Zeit        |
-| ---- | ---------------------------------------- | -------------------------------------------------- | ----------- |
-| A    | HTTP-Theorie (16 Fragen)                 | [theory.md](theory.md)                             | 20–25 Min.  |
-| B    | PHP-Grundlagen (6 kleine Aufgabendateien) | [php-basics/](php-basics/)                         | 20–30 Min.  |
-| C    | Studierendenverwaltung                   | [student-management/](student-management/)         | 25–35 Min.  |
-| –    | Bonus (optional)                         | [student-management/](student-management/)         | beliebig    |
+> **Bitte keine KI-Werkzeuge** (ChatGPT, Copilot usw.). In der Klausur hast du sie auch nicht. Fehler sind ausdrücklich erwünscht: Sie zeigen uns, was wir noch üben müssen.
+
+## Die zwei Probeklausuren
+
+| Teil | Thema | Datei | Wann? |
+| --- | --- | --- | --- |
+| Modul 5 | PHP-Grundlagen: Verarbeitungskette, Typen, Arrays, Funktionen, Closures, Klassen | [module-05/exam.md](module-05/exam.md) | **jetzt** |
+| Modul 6 | Formulare, GET/POST, Dateizugriff, Validierung, Filter | [module-06/exam.md](module-06/exam.md) | **erst nach Sitzung 4**, wenn wir Modul 6 durchgenommen haben |
+
+Beide haben 40 Punkte und 40 Minuten (wie in der Klausur: **1 Punkt ≈ 1 Minute**).
 
 ---
 
-## Voraussetzungen
+## Ablauf für jede Probeklausur
+
+**Vorher:** Wechsle auf deinen Branch, damit beide Commits dort landen:
 
 ```bash
-php -v
+git switch homework-session-03
+git pull
 ```
 
-muss **PHP 8.0 oder neuer** anzeigen. Eine Installationsanleitung findest du in der [README von Sitzung 2](../../sessionExercise/session-02/README.md#php-installieren).
+### Schritt 1: Klausurmodus (40 Minuten, auf Papier)
 
----
+1. Lege Papier und einen **Kugelschreiber** bereit (kein Bleistift, wie in der Klausur). Öffne `exam.md` nur zum Lesen oder drucke die Datei aus.
+2. Stelle einen Timer auf **40 Minuten**. Schließe alles andere: kein Terminal, keine Folien, kein Internet.
+3. Mach es wie in der Klausur:
+   - Verschaffe dir zuerst einen Überblick über alle Aufgaben.
+   - Beginne mit den Aufgaben, die dir am leichtesten fallen.
+   - Schreibe zu jeder Antwort die Aufgabennummer, z. B. „2 (I)“.
+   - Schreibe leserlich und rücke Code ein. Was der Korrektor nicht lesen kann, gibt keine Punkte.
+   - Beantworte **jede Teilfrage**, auch wenn du nur einen Teil weißt. Eine halbe Antwort gibt Teilpunkte, eine leere gibt 0.
+4. Wenn der Timer klingelt: Stift weg. Unfertiges bleibt unfertig.
+5. Fotografiere deine Blätter und lege die Fotos in den Ordner `paper/` der Probeklausur (z. B. `module-05/paper/seite-1.jpg`). Den Ordner legst du selbst an.
 
-## Teil A: HTTP-Theorie (20–25 Minuten)
+### Schritt 2: Klausurversion übertragen (10–15 Minuten)
 
-Öffne [theory.md](theory.md) und schreibe deine Antworten direkt unter die Fragen. Die Fragen 8 und 10 sind Praxisszenarien, in denen du die passende HTTP-Methode bzw. den passenden Statuscode wählst und **begründest**. Für Frage 16 brauchst du den Browser mit geöffnetem Network-Tab.
+Übertrage deine Papierantworten **unverändert** in den Computer, auch die falschen:
 
-**Akzeptanzkriterien**
+- Theorie und Tabellen in die Felder **✍️ Antwort** in `exam.md`
+- Code in die Dateien im Ordner `check/` (in `exam.md` steht bei jeder Aufgabe, welche Datei es ist)
 
-- [ ] Alle 16 Fragen sind beantwortet, jede Teilfrage einzeln.
-- [ ] Fachbegriffe sind korrekt verwendet.
-- [ ] Bei den Szenario-Tabellen steht zu jeder Zeile eine Begründung.
-- [ ] Die Reflexion ist ausgefüllt.
-
----
-
-## Teil B: PHP-Grundlagen (20–30 Minuten)
-
-Im Ordner [php-basics/](php-basics/) liegen sechs Dateien. Jede Aufgabe beschreibt im `TODO`-Kommentar, was zu tun ist, und nennt die **erwartete Ausgabe**. Führe jede Datei im Terminal aus und vergleiche:
+Führe noch nichts aus. Committe den Stand dann sofort:
 
 ```bash
-cd homework/session-02/php-basics
-php 01-types-and-casting.php
+git add homework/session-03/module-05
+git commit -m "Modul 5: Klausurversion"
 ```
 
-| Datei                                                                   | Thema                                          |
-| ----------------------------------------------------------------------- | ---------------------------------------------- |
-| [01-types-and-casting.php](php-basics/01-types-and-casting.php)         | Variablen, Datentypen, Type Casting            |
-| [02-comparisons.php](php-basics/02-comparisons.php)                     | `==` vs. `===`, `!=` vs. `!==`, Logik          |
-| [03-strings.php](php-basics/03-strings.php)                             | Interpolation, `.` und `.=`, String-Funktionen |
-| [04-arrays.php](php-basics/04-arrays.php)                               | indizierte, assoziative, mehrdimensionale Arrays |
-| [05-conditions-and-loops.php](php-basics/05-conditions-and-loops.php)   | `if`/`elseif`/`else`, `for`, `while`, `foreach`, `break`, `continue` |
-| [06-functions.php](php-basics/06-functions.php)                         | Funktionen, Standardwerte, Rückgabewerte       |
+Dieser Commit ist deine „abgegebene Klausur“. So sehen wir später genau, was du unter Klausurbedingungen konntest und was du erst am Rechner gefunden hast.
 
-**Akzeptanzkriterien**
+### Schritt 3: Kontrolle und Korrektur (30–45 Minuten)
 
-- [ ] Jede Datei läuft ohne Fehler und ohne Warnungen.
-- [ ] Die Ausgabe entspricht jeweils der „Erwarteten Ausgabe“.
-- [ ] Die Vorhersagen stehen als Kommentar **vor** dem Ausführen in der Datei, auch die falschen. Korrigiere sie nicht nachträglich, sondern schreibe die Erklärung dazu.
-- [ ] Die Erklärungsfragen in den Dateien sind beantwortet.
+Jetzt darfst du ausprobieren und nachschlagen (aber weiterhin keine KI):
 
----
-
-## Teil C: Studierendenverwaltung (25–35 Minuten)
-
-Eine kleine PHP-Anwendung, die alle Konzepte aus Sitzung 2 verbindet.
-
-**Dateien:**
-
-- [student-management/functions.php](student-management/functions.php): wiederverwendbare Logik (Funktionsrümpfe mit `TODO`)
-- [student-management/index.php](student-management/index.php): Daten und HTML-Seite
-- [student-management/styles.css](student-management/styles.css): Gestaltung
-
-### Aufgaben
-
-1. Setze die Funktionen in `functions.php` um: `hasPassed()`, `getStatusLabel()`, `countPassed()`, `countFailed()`, `calculateAverage()` und `calculatePassRate()`.
-2. Zeige in `index.php` alle Studierenden **dynamisch** mit `foreach` in der HTML-Tabelle an: Name, Punkte, Status.
-3. Bestanden ist, wer **mindestens 50 Punkte** hat. Verwende die Konstante `PASSING_THRESHOLD`.
-4. Jede Tabellenzeile bekommt die CSS-Klasse `passed` oder `failed`.
-5. Zeige unter der Tabelle die Statistik an: Anzahl Studierende, bestanden, nicht bestanden, Durchschnittspunkte und Bestehensquote.
-6. Gestalte die Seite in `styles.css`. Bestandene und nicht bestandene Personen haben unterschiedliche Farben.
-
-### Erwartete Ergebnisse
-
-| Wert                  | Erwartet |
-| --------------------- | -------- |
-| Anzahl Studierende    | 4        |
-| Bestanden             | 3        |
-| Nicht bestanden       | 1        |
-| Durchschnittspunkte   | 70.5     |
-| Bestehensquote        | 75 %     |
-
-### Akzeptanzkriterien
-
-- [ ] Kein Name und keine Punktzahl steht fest im HTML, alles kommt aus dem Array `$students`.
-- [ ] Die Logik steht in Funktionen in `functions.php`, nicht direkt im HTML.
-- [ ] Funktionen geben Werte mit `return` zurück und verwenden **Typdeklarationen** (sind vorgegeben).
-- [ ] Ein leeres Array führt nicht zu einem Fehler (keine Division durch 0).
-- [ ] Namen werden mit `htmlspecialchars()` ausgegeben.
-- [ ] Die Seite zeigt keine Warnungen oder Fehler an.
-- [ ] Alle Pflicht-Tests sind bestanden (siehe unten).
-- [ ] Wenn du in `$students` testweise eine fünfte Person hinzufügst, passt sich alles automatisch an. **Entferne sie danach wieder.**
-
-### Anwendung starten
+1. Führe die Dateien in `check/` aus und starte die Tests (Befehle unten).
+2. Korrigiere deinen Code, bis alle Tests bestanden sind. Lies jede Fehlermeldung genau: Welche Zeile? Was wurde erwartet?
+3. Vergleiche die Ausgabe-Aufgabe mit `check/task-3-output.php`. Schreibe bei jeder falschen Vorhersage unter die Tabelle, **warum** PHP diese Ausgabe erzeugt.
+4. Verbessere deine Theorie-Antworten direkt in `exam.md`. Überschreiben ist erlaubt, die Papierversion steht ja im ersten Commit.
+5. Trage in der Bewertungstabelle oben in `exam.md` die **Selbsteinschätzung** ein: Wie viele Punkte hätte deine **Papierversion** bekommen?
+6. Notiere unter der Bewertungstabelle in 2 bis 3 Sätzen, welche Fehler du in der echten Klausur vermeiden willst.
 
 ```bash
-cd homework/session-02
-php -S localhost:8000
+git add homework/session-03/module-05
+git commit -m "Modul 5: korrigiert"
 ```
 
-Öffne <http://localhost:8000/student-management/> im Browser. Beenden mit `Strg` + `C`.
+Für Modul 6 gilt derselbe Ablauf, nur mit `module-06` statt `module-05`.
 
-> Live Server reicht hier nicht aus, weil er kein PHP ausführt.
+---
 
-### Tests ausführen
+## Befehle
 
-Öffne ein **zweites** Terminal (der Server darf weiterlaufen):
+Alle Befehle im Ordner `homework/session-03`:
 
 ```bash
-cd homework/session-02
-php tests/run-tests.php
+php -v                                         # muss PHP 8.0 oder neuer zeigen
+
+php module-05/check/task-3-output.php          # eine Datei ausführen
+php module-05/tests/run-tests.php              # alle Tests für Modul 5
+php module-05/tests/run-tests.php 5            # nur Aufgabe 5
+
+php -S localhost:8000                          # Server für Seiten im Browser
 ```
 
-Jeder Test zeigt `[OK]` oder `[FEHLER]` mit dem erwarteten und dem erhaltenen Wert. Am Anfang schlagen die meisten Tests fehl, das ist normal. Die Tests prüfen u. a. die Bestehensgrenze (49 und 50 Punkte), die Zählungen, Durchschnitt, Bestehensquote, leere Arrays und die fertige Seite.
+Seiten im Browser (Server läuft, Beenden mit `Strg` + `C`):
 
-> Ändere die Testdateien nicht. Wenn ein Test fehlschlägt, liegt der Fehler in deinem Code. Lies die Meldung genau: Was wurde erwartet, was kam heraus?
+- Modul 5, Aufgabe 5: <http://localhost:8000/module-05/check/task-5-infection-table.php>
+- Modul 6, Aufgaben 4, 5 und 7: <http://localhost:8000/module-06/check/form.html>, <http://localhost:8000/module-06/check/course-registration.php>, <http://localhost:8000/module-06/check/task-7-category-select.php>
 
----
+> Ändere die Testdateien nicht. Am Anfang schlagen alle Tests fehl, das ist normal. Für Theorie und Ausgabe-Aufgaben gibt es keine Tests, die korrigieren wir gemeinsam.
 
-## Bonus (optional)
+## Akzeptanzkriterien (pro Probeklausur)
 
-Bearbeite die Bonusaufgaben nur, wenn Teil A–C fertig sind. Die Tests prüfen Bonus-Funktionen automatisch, sobald es sie in `functions.php` gibt.
-
-1. **Filtern per GET-Parameter:** Mit `?status=passed`, `?status=failed` oder ohne Parameter (alle) wird die Tabelle gefiltert. Ergänze dazu Links oder ein kleines GET-Formular über der Tabelle.
-   - `readStatusFilter(array $query): string` liefert `'passed'`, `'failed'` oder `'all'`. Fehlender, leerer, unbekannter oder falsch typisierter Parameter (z. B. `?status[]=x`) ergibt `'all'`, ohne Warnung.
-   - `filterStudentsByStatus(array $students, string $status): array`
-2. **Sortieren:** `sortStudentsByPoints(array $students): array` liefert die Studierenden absteigend nach Punkten sortiert.
-3. **Höchste und niedrigste Punktzahl:** `findHighestPoints(array $students): ?int` und `findLowestPoints(array $students): ?int`. Bei einem leeren Array: `null`.
-4. **Daten auslagern:** Verschiebe das Array `$students` in eine neue Datei `student-management/data.php`, die das Array mit `return [...];` zurückgibt. Lade es in `index.php` mit `$students = require __DIR__ . '/data.php';`. Damit ist die Datenquelle von der Darstellung getrennt. Genau diese Stelle ersetzen wir in Sitzung 3 durch eine Datenbank.
-5. **Leere Liste:** Wenn `$students` leer ist, zeigt die Seite statt der Tabelle den Hinweis „Keine Studierenden vorhanden“ und die Statistik ohne Fehler. Probiere es aus und stelle die Daten danach wieder her.
-
-> Die Funktionen liegen bereits in einer eigenen Datei `functions.php`, die mit `require_once` geladen wird. Das ist für die Tests nötig und deshalb schon vorgegeben.
-
----
+- [ ] Fotos der Papierversion liegen in `paper/`.
+- [ ] Es gibt zwei Commits: „Klausurversion“ (unverändert vom Papier) und „korrigiert“.
+- [ ] Jede Aufgabe und jede Teilfrage hat eine Antwort.
+- [ ] Alle Tests sind bestanden, und die Dateien laufen ohne Warnungen.
+- [ ] Zu jeder falschen Vorhersage in Aufgabe 3 steht eine Erklärung.
+- [ ] Die Selbsteinschätzung und deine 2–3 Sätze stehen in `exam.md`.
 
 ## Abgabe
 
-1. Prüfe alle Akzeptanzkriterien und führe die Tests ein letztes Mal aus.
-2. Committe deine Änderungen mit einer aussagekräftigen Nachricht und pushe sie auf den Branch **`homework`**:
+Deine beiden Commits liegen bereits auf `homework-session-03`. Jetzt nur noch hochladen:
 
-   ```bash
-   git switch homework
-   git add homework/session-02
-   git commit -m "Hausaufgabe 02: HTTP und PHP"
-   git push
-   ```
+```bash
+git push
+```
 
-3. Gib Bescheid, wenn alles gepusht ist. Ich schaue mir deine Lösung vor der nächsten Sitzung an.
+Gib Bescheid, wenn alles gepusht ist. Ich korrigiere zuerst deine **Papierversion** mit Punkten wie in der Klausur, danach besprechen wir die Korrekturen gemeinsam.
