@@ -1,0 +1,9 @@
+{
+  "name": "session-04-javascript-grundlagen",
+  "private": true,
+  "type": "module",
+  "description": "Modul 8: JavaScript-Grundlagen. Keine Abhängigkeiten, nur Node.js.",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  }
+}
