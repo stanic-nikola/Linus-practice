@@ -1,6 +1,6 @@
 # Hausaufgabe 03: PHP im Klausurformat
 
-**Hilfsmittel in Schritt 1:** keine · **in Schritt 3:** VS Code, Terminal, PHP 8, Browser, Vorlesungsfolien, Material aus [Sitzung 3](../../sessionExercise/session-03/README.md), [php.net](https://www.php.net/manual/de/) · **Abgabe:** Branch `homework`
+**Hilfsmittel in Schritt 1:** keine · **in Schritt 3:** VS Code, Terminal, PHP 8, Browser, Vorlesungsfolien, Material aus [Sitzung 3](../../sessionExercise/session-03/README.md), [php.net](https://www.php.net/manual/de/) · **Abgabe:** Branch `homework-session-03`
 
 In der Klausur schreibst du PHP-Code **mit dem Stift auf Papier**. Es gibt keinen Rechner, der dir Fehler anzeigt, und keine Autovervollständigung. Genau das üben wir hier. Die Aufgaben haben dieselben Typen und dieselbe Formulierung wie in der Klausur:
 
@@ -29,7 +29,7 @@ Beide haben 40 Punkte und 40 Minuten (wie in der Klausur: **1 Punkt ≈ 1 Minute
 **Vorher:** Wechsle auf deinen Branch, damit beide Commits dort landen:
 
 ```bash
-git switch homework
+git switch homework-session-03
 git pull
 ```
 
@@ -114,7 +114,7 @@ Seiten im Browser (Server läuft, Beenden mit `Strg` + `C`):
 
 ## Abgabe
 
-Deine beiden Commits liegen bereits auf `homework`. Jetzt nur noch hochladen:
+Deine beiden Commits liegen bereits auf `homework-session-03`. Jetzt nur noch hochladen:
 
 ```bash
 git push
