@@ -20,16 +20,21 @@
  * Achtung: '411' + '97' ergibt in JavaScript '41197'. Erst umwandeln!
  */
 export function summe(datensaetze, feld) {
-    // TODO
-    return -1;
+  let ins = 0;
+  for (const daten of datensaetze) {
+    ins = ins + Number(daten[feld]);
+  }
+  return ins;
 }
 
 /**
  * Durchschnitt des Feldes `feld`. Bei einem leeren Array: 0.
  */
 export function durchschnitt(datensaetze, feld) {
-    // TODO: leeres Array abfangen, dann summe() wiederverwenden
-    return -1;
+  if (datensaetze.length === 0) {
+    return 0;
+  }
+  return summe(datensaetze, feld) / datensaetze.length;
 }
 
 /**
@@ -42,6 +47,11 @@ export function durchschnitt(datensaetze, feld) {
  * Wer möchte: zweite Lösung mit filter() und map().
  */
 export function datenUeber(datensaetze, feld, grenze) {
-    // TODO
-    return null;
+  const neu = [];
+  for (const daten of datensaetze) {
+    if (Number(daten["neuinfiziert"]) > grenze) {
+      neu.push(daten);
+    }
+  }
+  return neu;
 }
