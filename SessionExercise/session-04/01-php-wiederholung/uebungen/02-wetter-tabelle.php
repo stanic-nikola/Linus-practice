@@ -34,19 +34,23 @@ $wetterdaten = [
     <table>
         <tr><th>Datum</th><th>Temperatur</th><th>Regen</th></tr>
         <?php
-        // TODO: Gib mit foreach für jeden Datensatz eine Zeile aus:
-        //         <tr><td>DATUM</td><td>TEMPERATUR</td><td>REGEN</td></tr>
-        //
-        //       Ist die Temperatur GRÖSSER als 25, bekommt die Zeile die Klasse "warm":
-        //         <tr class="warm"> ... </tr>
-        //
-        //       Tipp: Baue zuerst nur die Zeilen ohne Klasse. Wenn das klappt,
-        //       ergänze das if für die Klasse.
-        ?>
+        foreach ($wetterdaten as $tag) {
+            // Klasse "warm" nur bei Temperatur > 25, sonst keine Klasse
+            $klasse = ((int) $tag["temperatur"] > 25) ? ' class="warm"' : '';
+
+            echo "<tr$klasse>";
+            echo "<td>" . htmlspecialchars($tag["datum"]) . "</td>";
+            echo "<td>" . htmlspecialchars($tag["temperatur"]) . "</td>";
+            echo "<td>" . htmlspecialchars($tag["regen"]) . "</td>";
+            echo "</tr>\n";
+      }
+      ?>
     </table>
     <?php
     // TODO: Gib unter der Tabelle aus:  <p>Summe Regen: 12 mm</p>
     //       Die Zahl berechnest du mit summe().
+
+    echo "<p>Summe Regen: " . summe($wetterdaten, "regen") . " mm</p>";
     ?>
 </body>
 </html>

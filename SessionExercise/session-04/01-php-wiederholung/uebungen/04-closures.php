@@ -27,7 +27,7 @@ $tarifrechner = function () {
 };
 
 // TODO (a):
-$ergebnis1 = null;
+$ergebnis1 = $tarifrechner()("B", "tag");
 
 // ---------------------------------------------------------------
 // (b) Übersetzung von "danke" ins Englische ("en"), in ZWEI Schritten:
@@ -46,8 +46,8 @@ $woerterbuch = function () {
 };
 
 // TODO (b):
-$uebersetze = null;
-$ergebnis2 = null;
+$uebersetze = $woerterbuch();
+$ergebnis2 = $uebersetze("en", "danke");
 
 // ---------------------------------------------------------------
 // (c) Knobelaufgabe: Hier bekommt schon die ÄUSSERE Funktion einen Wert.
@@ -61,4 +61,4 @@ $begruessung = function ($gruss) {
 };
 
 // TODO (c):
-$ergebnis3 = null;
+$ergebnis3 = $begruessung("Guten Morgen")("Linus");

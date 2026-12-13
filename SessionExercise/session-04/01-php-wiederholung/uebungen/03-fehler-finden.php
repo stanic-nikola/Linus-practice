@@ -29,21 +29,21 @@ $buecher = [
     ["titel" => "HTTP verstehen", "sterne" => 4],
 ];
 
-function istEmpfohlen(int $sterne): bool
+function istEmpfohlen(int $sterne, int $mindestSterne): bool
 {
     return $sterne >= $mindestSterne;
 }
 
 $anzahl = 0;
 
-foreach ($buecher as buch) {
-    if (istEmpfohlen($buch["sterne"])) {
-        echo $buch["titel"] + ": empfohlen\n";
+foreach($buecher as $buch) {
+    if (istEmpfohlen($buch["sterne"], $mindestSterne)) {
+        echo $buch["titel"] . ": empfohlen\n";
         $anzahl++;
     } else {
         echo $buch["titel"] . ": nicht empfohlen\n";
     }
 }
 
-echo 'Empfohlen: $anzahl von ' . count($buecher) . "\n";
-echo "Erstes Buch: " . $buecher[1]["titel"] . "\n";
+echo "Empfohlen: $anzahl von " . count($buecher) . "\n";
+echo "Erstes Buch: " . $buecher[0]["titel"] . "\n";

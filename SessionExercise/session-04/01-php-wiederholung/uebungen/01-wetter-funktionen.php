@@ -22,7 +22,11 @@
 function summe(array $datensaetze, string $feld): int
 {
     // TODO: Startwert, foreach, (int) umwandeln und addieren, Ergebnis zurückgeben.
-    return -1;
+    $ergebnis = 0;
+    foreach($datensaetze as $daten){
+        $ergebnis += (int) ($daten[$feld]);
+    }
+    return $ergebnis;
 }
 
 /**
@@ -31,8 +35,12 @@ function summe(array $datensaetze, string $feld): int
  */
 function durchschnitt(array $datensaetze, string $feld): float
 {
+    if(count($datensaetze) === 0){
+        return 0.0;
+    }
+
     // TODO: Leeres Array zuerst abfangen. Dann summe() wiederverwenden.
-    return -1.0;
+    return summe($datensaetze, $feld) / count($datensaetze);
 }
 
 /**
@@ -43,5 +51,11 @@ function durchschnitt(array $datensaetze, string $feld): float
 function anzahlUeber(array $datensaetze, string $feld, int $grenze): int
 {
     // TODO: Zähler vor der Schleife, in der Schleife mit if prüfen und hochzählen.
-    return -1;
+    $anzahl=0;
+    foreach($datensaetze as $daten){
+        if((int)$daten[$feld] > $grenze){
+            $anzahl++;
+        }
+    }
+    return $anzahl;
 }
