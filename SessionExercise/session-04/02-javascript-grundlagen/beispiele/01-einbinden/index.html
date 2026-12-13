@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <title>JavaScript einbinden</title>
+    <!--
+        Folien 17–21: JavaScript wird über den script-Tag eingebunden.
+
+        defer: Die Datei wird parallel geladen, aber erst AUSGEFÜHRT, wenn der
+        DOM-Baum fertig ist. So findet document.getElementById() die Elemente.
+        Ohne defer im head würde getElementById() noch null liefern.
+
+        Ansehen: Datei im Browser öffnen (Doppelklick oder Live Server),
+        dann Developer Tools öffnen (F12) → Tab "Konsole".
+    -->
+    <script src="script.js" defer></script>
+    <style>
+        .rot { color: red; }
+    </style>
+</head>
+<body>
+    <h1>JavaScript im Browser</h1>
+
+    <label for="zahl">Neuinfektionen:</label>
+    <input type="number" id="zahl" value="120">
+    <button id="anzeigen">Anzeigen</button>
+
+    <div id="ausgabe"></div>
+</body>
+</html>
