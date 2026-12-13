@@ -2,9 +2,9 @@
 // Übung 4: Klasse InfektionsDaten
 // =====================================================
 //
-// Siehe beispiele/06-klassen.js.
+// Siehe sessionExercise/session-04/02-javascript-grundlagen/beispiele/06-klassen.js.
 //
-// Tests (im Ordner sessionExercise/session-04/02-javascript-grundlagen):
+// Tests (im Ordner homework/session-05):
 //   node tests/run-tests.js 4
 //
 // Warum genau diese Klasse? In der Klausur-Programmieraufgabe (20 P) gibt es im

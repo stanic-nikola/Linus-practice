@@ -1,0 +1,9 @@
+{
+  "name": "homework-session-05",
+  "private": true,
+  "type": "module",
+  "description": "Hausaufgabe 5: Übungen 4 bis 6 zu Modul 8 (JavaScript-Grundlagen). Keine Abhängigkeiten, nur Node.js.",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  }
+}

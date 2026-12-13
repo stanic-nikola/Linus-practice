@@ -2,7 +2,8 @@
 // Übung 5: Event Loop – Reihenfolge vorhersagen
 // =====================================================
 //
-// Siehe event-loop.md und beispiele/07-event-loop.js.
+// Siehe event-loop.md und beispiele/07-event-loop.js
+// (beide im Ordner sessionExercise/session-04/02-javascript-grundlagen).
 //
 // So gehst du vor:
 //   1. Lies den Code einer Funktion. NICHT ausführen!
@@ -10,7 +11,7 @@
 //   3. Erst dann testen. Bei einem Fehler: Schreibe als Kommentar darunter, WARUM
 //      die Reihenfolge anders ist.
 //
-// Tests (im Ordner sessionExercise/session-04/02-javascript-grundlagen):
+// Tests (im Ordner homework/session-05):
 //   node tests/run-tests.js 5
 
 // ---------------------------------------------------------------
