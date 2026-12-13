@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Schnellerfassung</title>
+    <!--
+        Gesamtübung, Schritt 5: das Frontend der Klausur-Programmieraufgabe, noch OHNE Server.
+        Ändere diese Datei nicht. Deine Arbeit passiert in js/script.js.
+
+        Öffnen (der PHP-Server läuft im Ordner gesamtuebung):
+          http://localhost:8000/erfassung.html
+        Ein Doppelklick auf die Datei reicht hier NICHT: script.js lädt das Model
+        mit import, und das erlaubt der Browser nur über http://.
+
+        Developer Tools (F12) → Konsole offen lassen.
+    -->
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Schnellerfassung</h1>
+        <nav>
+            <a href="index.html">Zur Startseite</a>
+        </nav>
+    </header>
+
+    <main>
+        <label for="station">Station</label>
+        <input type="text" id="station">
+
+        <label for="datum">Datum</label>
+        <input type="text" id="datum" placeholder="14.12.2026">
+
+        <label for="feinstaub">Feinstaub (µg/m³)</label>
+        <input type="number" id="feinstaub">
+
+        <p><button id="neuerEintrag">neuer Eintrag</button></p>
+
+        <div id="datensatz"></div>
+    </main>
+</body>
+</html>
