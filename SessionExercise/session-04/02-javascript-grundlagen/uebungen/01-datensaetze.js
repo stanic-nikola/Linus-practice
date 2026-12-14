@@ -49,8 +49,8 @@ export function durchschnitt(datensaetze, feld) {
 export function datenUeber(datensaetze, feld, grenze) {
   const neu = [];
   for (const daten of datensaetze) {
-    if (Number(daten["neuinfiziert"]) > grenze) {
-      neu.push(daten);
+    if (Number(daten[feld]) > grenze) {
+      neu.push(daten.datum);
     }
   }
   return neu;
