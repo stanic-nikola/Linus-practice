@@ -19,8 +19,7 @@
  *   →  { datum: '11.01.2021', neuinfiziert: 305, genesen: 99, verstorben: 5 }
  */
 export function datensatzErstellen(datum, neuinfiziert, genesen, verstorben) {
-    // TODO
-    return null;
+  return { datum, neuinfiziert, genesen, verstorben };
 }
 
 /**
@@ -29,8 +28,7 @@ export function datensatzErstellen(datum, neuinfiziert, genesen, verstorben) {
  *   alsJson({ datum: '11.01.2021', neuinfiziert: 305 })  →  '{"datum":"11.01.2021","neuinfiziert":305}'
  */
 export function alsJson(datensatz) {
-    // TODO
-    return null;
+  return JSON.stringify(datensatz);
 }
 
 /**
@@ -43,8 +41,11 @@ export function alsJson(datensatz) {
  * Achtung: Das Feld steht in einer Variable. Punkt oder eckige Klammern?
  */
 export function werteAusJson(jsonText, feld) {
-    // TODO
-    return null;
+  const neu = [];
+  for (const json of JSON.parse(jsonText)) {
+    neu.push(json[feld]);
+  }
+  return neu;
 }
 
 /**
@@ -54,6 +55,5 @@ export function werteAusJson(jsonText, feld) {
  *   →  '11.01.2021: 305 neu, 99 genesen, 5 verstorben'
  */
 export function alsText(datensatz) {
-    // TODO
-    return null;
+  return `${datensatz.datum}: ${datensatz.neuinfiziert} neu, ${datensatz.genesen} genesen, ${datensatz.verstorben} verstorben`;
 }

@@ -18,8 +18,11 @@
  * Zwei Zähler aus zwei Aufrufen von zaehlerErstellen() sind unabhängig voneinander.
  */
 export function zaehlerErstellen(start) {
-    // TODO: Variable für den Stand anlegen und eine Funktion zurückgeben
-    return null;
+  let count = start;
+  function zaehler() {
+    count++;
+  }
+  return zaehlerErstellen;
 }
 
 /**
@@ -29,13 +32,13 @@ export function zaehlerErstellen(start) {
  * einem Kommentar, warum es vorher falsch war.
  */
 export function funktionenListe() {
-    const liste = [];
-    for (var i = 0; i < 3; i++) {
-        liste.push(function () {
-            return i;
-        });
-    }
-    return liste;
+  const liste = [];
+  for (let i = 0; i < 3; i++) {
+    liste.push(function () {
+      return i;
+    });
+  }
+  return liste;
 }
 
 /**
@@ -44,15 +47,15 @@ export function funktionenListe() {
  * (Nicht den Wert direkt hinschreiben, sondern farbmischung aufrufen.)
  */
 export const farbmischung = function () {
-    const sekundaerfarben = {
-        rot: { blau: 'violett', gelb: 'orange' },
-        blau: { rot: 'violett', gelb: 'grün' },
-        gelb: { blau: 'grün', rot: 'orange' },
-    };
-    return function (farbe1, farbe2) {
-        return sekundaerfarben[farbe1][farbe2];
-    };
+  const sekundaerfarben = {
+    rot: { blau: "violett", gelb: "orange" },
+    blau: { rot: "violett", gelb: "grün" },
+    gelb: { blau: "grün", rot: "orange" },
+  };
+  return function (farbe1, farbe2) {
+    return sekundaerfarben[farbe1][farbe2];
+  };
 };
 
 // TODO (c):
-export const ergebnis = null;
+export const ergebnis = farbmischung()("rot", "gelb");
