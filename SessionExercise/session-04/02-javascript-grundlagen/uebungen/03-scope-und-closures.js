@@ -20,9 +20,10 @@
 export function zaehlerErstellen(start) {
   let count = start;
   function zaehler() {
-    count++;
+    count = count + 1;
+    return count;
   }
-  return zaehlerErstellen;
+  return zaehler;
 }
 
 /**

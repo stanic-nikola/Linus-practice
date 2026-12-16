@@ -13,45 +13,45 @@
 // 4.1 Objekt anlegen und lesen
 // =====================================================
 
-console.log('--- 4.1 Objekte ---');
+console.log("--- 4.1 Objekte ---");
 
 // PHP:  $datensatz = ["datum" => "08.01.2021", "neuinfiziert" => "411"];
 // JS:
 const datensatz = {
-    datum: '08.01.2021',
-    neuinfiziert: '411',
-    genesen: '103',
+  datum: "08.01.2021",
+  neuinfiziert: "411",
+  genesen: "103",
 };
 
-console.log(datensatz.datum);                 // 08.01.2021   Punkt-Schreibweise
-console.log(datensatz['datum']);              // 08.01.2021   eckige Klammern (wie PHP)
+console.log(datensatz.datum); // 08.01.2021   Punkt-Schreibweise
+console.log(datensatz["datum"]); // 08.01.2021   eckige Klammern (wie PHP)
 
 // Eckige Klammern brauchst du, wenn der Schlüssel in einer VARIABLE steht:
-const feld = 'genesen';
-console.log(datensatz[feld]);                 // 103
-console.log(datensatz.feld);                  // undefined ← sucht den Schlüssel "feld"!
+const feld = "genesen";
+console.log(datensatz[feld]); // 103
+console.log(datensatz.feld); // undefined ← sucht den Schlüssel "feld"!
 
 // Neue Eigenschaft hinzufügen:
-datensatz.verstorben = '8';
+datensatz.verstorben = "8";
 console.log(datensatz);
 
 // Einen Schlüssel lesen, den es nicht gibt → undefined (kein Fehler, keine Warnung)
-console.log(datensatz.region);                // undefined
+console.log(datensatz.region); // undefined
 
 // =====================================================
 // 4.2 Verschachtelt: Array von Objekten
 // =====================================================
 
-console.log('\n--- 4.2 Array von Objekten ---');
+console.log("\n--- 4.2 Array von Objekten ---");
 
 const datensaetze = [
-    { datum: '08.01.2021', neuinfiziert: '411' },
-    { datum: '09.01.2021', neuinfiziert: '97' },
+  { datum: "08.01.2021", neuinfiziert: "411" },
+  { datum: "09.01.2021", neuinfiziert: "97" },
 ];
 
-console.log(datensaetze[1].datum);            // 09.01.2021
+console.log(datensaetze[1].datum); // 09.01.2021
 for (const tag of datensaetze) {
-    console.log(`${tag.datum}: ${tag.neuinfiziert}`);
+  console.log(`${tag.datum}: ${tag.neuinfiziert}`);
 }
 
 // =====================================================
@@ -61,28 +61,29 @@ for (const tag of datensaetze) {
 // Eine Methode ist eine Eigenschaft, deren Wert eine Funktion ist.
 // this zeigt auf das Objekt, ÜBER DAS die Methode aufgerufen wurde.
 
-console.log('\n--- 4.3 Methoden und this ---');
+console.log("\n--- 4.3 Methoden und this ---");
 
 const auto = {
-    maxSpeed: 140,
-    distance: 0,
-    go: function (stunden) {
-        this.distance += this.maxSpeed * stunden;
-    },
-    getDistance() {                           // Kurzschreibweise, gleiche Bedeutung
-        return this.distance;
-    },
+  maxSpeed: 140,
+  distance: 0,
+  go: function (stunden) {
+    this.distance += this.maxSpeed * stunden;
+  },
+  getDistance() {
+    // Kurzschreibweise, gleiche Bedeutung
+    return this.distance;
+  },
 };
 
 auto.go(2);
-console.log(auto.getDistance());              // 280
+console.log(auto.getDistance()); // 280
 
 // ⚠️ this hängt davon ab, WIE die Funktion aufgerufen wird, nicht wo sie steht.
-const herausgezogen = auto.getDistance;       // nur die Funktion, ohne Objekt
+const herausgezogen = auto.getDistance; // nur die Funktion, ohne Objekt
 try {
-    console.log(herausgezogen());             // this ist jetzt NICHT auto
+  console.log(herausgezogen()); // this ist jetzt NICHT auto
 } catch (fehler) {
-    console.log('Fehler:', fehler.message);   // Cannot read properties of undefined ...
+  console.log("Fehler:", fehler.message); // Cannot read properties of undefined ...
 }
 
 // =====================================================
@@ -95,25 +96,25 @@ try {
 // Regeln: Schlüssel und Strings IMMER in "doppelten" Anführungszeichen,
 // keine Funktionen, kein undefined.
 
-console.log('\n--- 4.4 JSON ---');
+console.log("\n--- 4.4 JSON ---");
 
-const alsText = JSON.stringify(datensaetze[0]);       // Objekt → Text
-console.log(alsText);                                  // {"datum":"08.01.2021","neuinfiziert":"411"}
-console.log(typeof alsText);                           // string
+const alsText = JSON.stringify(datensaetze[0]); // Objekt → Text
+console.log(alsText); // {"datum":"08.01.2021","neuinfiziert":"411"}
+console.log(typeof alsText); // string
 
-const zurueck = JSON.parse('{"datum":"11.01.2021","neuinfiziert":"305"}');   // Text → Objekt
-console.log(zurueck.neuinfiziert);                     // 305
-console.log(typeof zurueck);                           // object
+const zurueck = JSON.parse('{"datum":"11.01.2021","neuinfiziert":"305"}'); // Text → Objekt
+console.log(zurueck.neuinfiziert); // 305
+console.log(typeof zurueck); // object
 
 // =====================================================
 // 4.5 Alle Schlüssel durchlaufen
 // =====================================================
 
-console.log('\n--- 4.5 Object.keys ---');
+console.log("\n--- 4.5 Object.keys ---");
 
-console.log(Object.keys(zurueck));                     // [ 'datum', 'neuinfiziert' ]
+console.log(Object.keys(zurueck)); // [ 'datum', 'neuinfiziert' ]
 for (const schluessel of Object.keys(zurueck)) {
-    console.log(`${schluessel} = ${zurueck[schluessel]}`);
+  console.log(`${schluessel} = ${zurueck[schluessel]}`);
 }
 
 // ✏️ Probiere aus
