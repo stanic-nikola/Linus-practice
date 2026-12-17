@@ -16,30 +16,42 @@
 //   { id: 1, region: 'juelich', datum: '11.01.2021', neuinfiziert: 305, genesen: 99, verstorben: 5 }
 
 export default class InfektionsDaten {
-    // TODO: private Eigenschaft für die Datensätze deklarieren (leeres Array)
+  #arr = [];
+  // TODO: private Eigenschaft für die Datensätze deklarieren (leeres Array)
+  constructor(arr = []) {
+    this.#arr = arr;
+  }
+  /**
+   * Fügt einen Datensatz hinzu und gibt seine ID zurück.
+   * IDs werden fortlaufend vergeben und beginnen bei 1.
+   */
+  addData(region, datum, neuinfiziert, genesen, verstorben) {
+    const id = this.#arr.length + 1;
+    this.#arr.push({ id, region, datum, neuinfiziert, genesen, verstorben });
+    return id;
+  }
 
-    /**
-     * Fügt einen Datensatz hinzu und gibt seine ID zurück.
-     * IDs werden fortlaufend vergeben und beginnen bei 1.
-     */
-    addData(region, datum, neuinfiziert, genesen, verstorben) {
-        // TODO
-        return 0;
+  /**
+   * Gibt den Datensatz mit dieser ID zurück, oder null, wenn es ihn nicht gibt.
+   */
+  getDataById(id) {
+    for (const data of this.#arr) {
+      if (data.id === id) {
+        return data;
+      }
     }
+    return null;
+  }
 
-    /**
-     * Gibt den Datensatz mit dieser ID zurück, oder null, wenn es ihn nicht gibt.
-     */
-    getDataById(id) {
-        // TODO
-        return undefined;
+  /**
+   * Gibt den ERSTEN Datensatz mit dieser Region und diesem Datum zurück, oder null.
+   */
+  getDataByRegionAndDate(region, datum) {
+    for (const data of this.#arr) {
+      if (data.region === region && data.datum === datum) {
+        return data;
+      }
     }
-
-    /**
-     * Gibt den ERSTEN Datensatz mit dieser Region und diesem Datum zurück, oder null.
-     */
-    getDataByRegionAndDate(region, datum) {
-        // TODO
-        return undefined;
-    }
+    return null;
+  }
 }

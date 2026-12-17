@@ -19,14 +19,32 @@
 //
 // Die Vorlage in der Klausur sah so aus. Bleib bei diesem Gerüst:
 
-document.addEventListener('DOMContentLoaded', function () {
-    const datenKnoten = document.getElementById('datensatz');
+document.addEventListener("DOMContentLoaded", function () {
+  const datenKnoten = document.getElementById("datensatz");
+  const knopf = document.getElementById("neuerEintrag");
+  // TODO 1: Den Button holen und einen click-Listener anhängen.
 
-    // TODO 1: Den Button holen und einen click-Listener anhängen.
+  document.addEventListener("click", function () {
+    {
+      const datensatz = {
+        region: document.getElementById("region").value,
+        datum: document.getElementById("datum").value,
+        neuinfiziert: Number(document.getElementById("neuinfiziert").value),
+        genesen: Number(document.getElementById("genesen").value),
+        verstorben: Number(document.getElementById("verstorben").value),
+      };
+      datenKnoten.innerHTML = "Er";
 
-    // TODO 2: Im Listener: die fünf Werte lesen und ein Objekt bauen.
+      if (datensatz.neuinfiziert > 99) {
+        datenKnoten.style.color = "red";
+      } else {
+        datenKnoten.style.color = "green";
+      }
+    }
+  });
+  // TODO 2: Im Listener: die fünf Werte lesen und ein Objekt bauen.
 
-    // TODO 3: Text in datenKnoten.innerHTML schreiben.
+  // TODO 3: Text in datenKnoten.innerHTML schreiben.
 
-    // TODO 4: Farbe abhängig von neuinfiziert setzen.
+  // TODO 4: Farbe abhängig von neuinfiziert setzen.
 });
