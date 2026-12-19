@@ -1,42 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Luftmessnetz Rheinland</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <header>
-        <h1>Luftmessnetz Rheinland</h1>
-        <nav>
-            <a href="messwerte.php">Alle Messwerte</a>
-            <a href="erfassung.html">Schnellerfassung</a>
-        </nav>
+      <h1>Luftmessnetz Rheinland</h1>
+      <nav>
+        <a href="messwerte.php">Alle Messwerte</a>
+        <a href="erfassung.html">Schnellerfassung</a>
+      </nav>
     </header>
 
     <main>
-        <!-- Gegeben (nicht ändern): Diese beiden Listen gestaltest du in Schritt 2 mit CSS. -->
-        <section id="stationen">
-            <h2>Stationen</h2>
-            <ul id="stadt">
-                <li class="verkehr">Aachen Innenstadt</li>
-                <li class="verkehr">Köln Ringstraße</li>
-                <li class="hintergrund">Jülich Marktplatz</li>
-            </ul>
-            <ul id="land">
-                <li class="wald">Eifel Nord</li>
-                <li class="wald">Eifel Süd</li>
-                <li class="industrie">Tagebau Hambach</li>
-                <li class="hintergrund">Nettetal</li>
-                <li class="berg">Hohes Venn</li>
-            </ul>
-        </section>
+      <!-- Gegeben (nicht ändern): Diese beiden Listen gestaltest du in Schritt 2 mit CSS. -->
+      <section id="stationen">
+        <h2>Stationen</h2>
+        <ul id="stadt">
+          <li class="verkehr">Aachen Innenstadt</li>
+          <li class="verkehr">Köln Ringstraße</li>
+          <li class="hintergrund">Jülich Marktplatz</li>
+        </ul>
+        <ul id="land">
+          <li class="wald">Eifel Nord</li>
+          <li class="wald">Eifel Süd</li>
+          <li class="industrie">Tagebau Hambach</li>
+          <li class="hintergrund">Nettetal</li>
+          <li class="berg">Hohes Venn</li>
+        </ul>
+      </section>
 
-        <section id="melden">
-            <h2>Messwert melden</h2>
-            <!-- TODO Schritt 1: Formular mit drei Feldern und einem Button zum Absenden -->
-        </section>
+      <section id="melden">
+        <h2>Messwert melden</h2>
+        <!-- TODO Schritt 1: Formular mit drei Feldern und einem Button zum Absenden -->
+        <form action="messwerte.php" method="post">
+          <label for="station">Station:</label>
+          <input type="text" id="station" name="station" required />
+          <label for="datum">Datum:</label>
+          <input type="text" id="datum" name="datum" required />
+          <label for="feinstaub">Feinstaub:</label>
+          <input type="number" id="feinstaub" name="feinstaub" required />
+
+          <button type="submit">Absenden</button>
+        </form>
+      </section>
     </main>
-</body>
+  </body>
 </html>

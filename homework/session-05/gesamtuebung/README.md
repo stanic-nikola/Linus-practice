@@ -6,16 +6,16 @@ Eine Übung, in der alles einmal vorkommt, was wir bisher gemacht haben: HTML, C
 
 > **Bitte keine KI-Werkzeuge** (ChatGPT, Copilot usw.). In der Klausur hast du sie auch nicht. Fehler sind ausdrücklich erwünscht: Sie zeigen uns, was wir noch üben müssen.
 
-| | Was | Datei | Zeit | Bezug zur Klausur |
-| --- | --- | --- | ---: | --- |
-| **A** | **Papier:** vier Aufgaben im Klausurformat | Foto in `paper/` | 20 Min. | 1 a, 1 c, 2 a, 3 a |
-| **B** | **Rechner:** 1. HTML-Formular | `index.html` | 10 Min. | 1 c Formulare |
-| | 2. CSS-Selektoren | `styles.css` | 5 Min. | 1 a Selektoren |
-| | 3. PHP: Closure aufrufen, Tabelle ausgeben | `messwerte.php` | 15 Min. | 2 b Closure-Aufruf |
-| | 4. JavaScript: Model-Klasse | `js/messdaten-model.js` | 10 Min. | 3 l Model der Programmieraufgabe |
-| | 5. JavaScript im Browser | `js/script.js` | 20 Min. | 3 l Frontend der Programmieraufgabe |
-| **C** | **Kontrolle:** Network-Tab, Papier vergleichen | diese Datei | 10 Min. | |
-| | | **Summe** | **90 Min.** | |
+|       | Was                                            | Datei                   |        Zeit | Bezug zur Klausur                   |
+| ----- | ---------------------------------------------- | ----------------------- | ----------: | ----------------------------------- |
+| **A** | **Papier:** vier Aufgaben im Klausurformat     | Foto in `paper/`        |     20 Min. | 1 a, 1 c, 2 a, 3 a                  |
+| **B** | **Rechner:** 1. HTML-Formular                  | `index.html`            |     10 Min. | 1 c Formulare                       |
+|       | 2. CSS-Selektoren                              | `styles.css`            |      5 Min. | 1 a Selektoren                      |
+|       | 3. PHP: Closure aufrufen, Tabelle ausgeben     | `messwerte.php`         |     15 Min. | 2 b Closure-Aufruf                  |
+|       | 4. JavaScript: Model-Klasse                    | `js/messdaten-model.js` |     10 Min. | 3 l Model der Programmieraufgabe    |
+|       | 5. JavaScript im Browser                       | `js/script.js`          |     20 Min. | 3 l Frontend der Programmieraufgabe |
+| **C** | **Kontrolle:** Network-Tab, Papier vergleichen | diese Datei             |     10 Min. |                                     |
+|       |                                                | **Summe**               | **90 Min.** |                                     |
 
 Stelle für jeden Block einen Timer. Wenn ein Schritt deutlich länger dauert, notiere das in Teil C und geh zum nächsten Schritt weiter.
 
@@ -58,27 +58,46 @@ Wo befinden sich die Parameter eines Formulars, die per POST-Request abgesendet 
 Gegeben ist folgendes HTML-Beispiel:
 
 ```html
- 1  <!DOCTYPE html>
- 2  <html>
- 3  <head>
- 4      <link rel="stylesheet" type="text/css" href="./styles.css">
- 5  </head>
- 6  <body>
- 7      <h1>Messstationen</h1>
- 8      <ul id="stadt">
- 9          <li class="verkehr">Aachen Innenstadt</li>
-10          <li class="verkehr">Köln Ringstraße</li>
-11          <li class="hintergrund">Jülich Marktplatz</li>
-12      </ul>
-13      <ul id="land">
-14          <li class="wald">Eifel Nord</li>
-15          <li class="wald">Eifel Süd</li>
-16          <li class="industrie">Tagebau Hambach</li>
-17          <li class="hintergrund">Nettetal</li>
-18          <li class="berg">Hohes Venn</li>
-19      </ul>
-20  </body>
-21  </html>
+1 <!DOCTYPE html> 2
+<html>
+  3
+  <head>
+    4
+    <link rel="stylesheet" type="text/css" href="./styles.css" />
+    5
+  </head>
+  6
+  <body>
+    7
+    <h1>Messstationen</h1>
+    8
+    <ul id="stadt">
+      9
+      <li class="verkehr">Aachen Innenstadt</li>
+      10
+      <li class="verkehr">Köln Ringstraße</li>
+      11
+      <li class="hintergrund">Jülich Marktplatz</li>
+      12
+    </ul>
+    13
+    <ul id="land">
+      14
+      <li class="wald">Eifel Nord</li>
+      15
+      <li class="wald">Eifel Süd</li>
+      16
+      <li class="industrie">Tagebau Hambach</li>
+      17
+      <li class="hintergrund">Nettetal</li>
+      18
+      <li class="berg">Hohes Venn</li>
+      19
+    </ul>
+    20
+  </body>
+  21
+</html>
 ```
 
 Implementieren Sie das zugehörige CSS-File, sodass folgende Eigenschaften erfüllt sind:
@@ -105,11 +124,11 @@ Lies jede Anforderung wie ein Pflichtenheft und übernimm alle Werte **exakt**.
 
 Ergänze im Abschnitt `#melden` ein Formular, das seine Daten per **POST** an `messwerte.php` schickt. Es enthält **genau** diese drei Felder, jeweils mit einem `label`, dessen `for` auf die `id` des Feldes zeigt, und **einen** Button zum Absenden:
 
-| Beschriftung | `type` | `name` und `id` | Pflichtfeld? |
-| --- | --- | --- | --- |
-| Station | `text` | `station` | ja |
-| Datum | `text` | `datum` | ja |
-| Feinstaub | `number` | `feinstaub` | ja |
+| Beschriftung | `type`   | `name` und `id` | Pflichtfeld? |
+| ------------ | -------- | --------------- | ------------ |
+| Station      | `text`   | `station`       | ja           |
+| Datum        | `text`   | `datum`         | ja           |
+| Feinstaub    | `number` | `feinstaub`     | ja           |
 
 ```bash
 node tests/run-tests.js html
@@ -134,8 +153,16 @@ Die Seite zeigt alle Messwerte als Tabelle. Dein Formular aus Schritt 1 schickt 
 **3b** Gib für jeden Messwert eine Tabellenzeile mit genau drei `<td>` (ohne Attribute) aus. Ist der Feinstaubwert **größer** als `$grenzwert`, bekommt die Zeile `class="kritisch"`, sonst keine Klasse. Gib jeden Wert mit `htmlspecialchars()` aus.
 
 ```html
-<tr class="kritisch"><td>aachen</td><td>10.12.2026</td><td>57</td></tr>
-<tr><td>koeln</td><td>11.12.2026</td><td>50</td></tr>
+<tr class="kritisch">
+  <td>aachen</td>
+  <td>10.12.2026</td>
+  <td>57</td>
+</tr>
+<tr>
+  <td>koeln</td>
+  <td>11.12.2026</td>
+  <td>50</td>
+</tr>
 ```
 
 ```bash
@@ -148,10 +175,10 @@ php tests/run-tests.php
 
 In der Klausur-Programmieraufgabe war ein Model gegeben. Hier baust du eine kleine Version selbst. Die Klasse `MessDaten` hält ihre Datensätze in einer **privaten** Eigenschaft (`#`).
 
-| Methode | Rückgabe |
-| --- | --- |
+| Methode                              | Rückgabe                                        |
+| ------------------------------------ | ----------------------------------------------- |
 | `addData(station, datum, feinstaub)` | die ID des neuen Datensatzes (fortlaufend ab 1) |
-| `getDataById(id)` | der Datensatz als Objekt, oder `null` |
+| `getDataById(id)`                    | der Datensatz als Objekt, oder `null`           |
 
 Ein gespeicherter Datensatz sieht so aus: `{ id: 1, station: 'juelich', datum: '14.12.2026', feinstaub: 62 }`
 
@@ -189,13 +216,13 @@ Das Frontend der Klausur-Programmieraufgabe (dort 10 P), noch ohne Server: Dein 
 
 **C3 Selbsteinschätzung.** Wie viele Punkte hätte deine Papierversion bekommen?
 
-| Aufgabe | Möglich | Meine Schätzung |
-| --- | ---: | ---: |
-| A POST-Request | 3 | |
-| B CSS-Selektoren | 6 | |
-| C Verarbeitungskette | 4 | |
-| D Ausführungsmodell | 7 | |
-| **Summe** | **20** | |
+| Aufgabe              | Möglich | Meine Schätzung |
+| -------------------- | ------: | --------------: |
+| A POST-Request       |       3 |                 |
+| B CSS-Selektoren     |       6 |                 |
+| C Verarbeitungskette |       4 |                 |
+| D Ausführungsmodell  |       7 |                 |
+| **Summe**            |  **20** |                 |
 
 > **✍️ Wie lange habe ich insgesamt gebraucht, und welcher Schritt hat am längsten gedauert?**
 >

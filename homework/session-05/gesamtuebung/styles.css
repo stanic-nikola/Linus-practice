@@ -9,52 +9,62 @@
 
 /* TODO Schritt 2: deine drei Regeln aus Papieraufgabe B */
 
-
+#stadt {
+  background-color: lightgray;
+}
+.verkehr,
+.industrie {
+  color: red;
+}
+#land li {
+  padding: 5px;
+}
 
 /* ---------- Gegeben (nicht ändern) ---------- */
 
 body {
-    margin: 0;
-    font-family: system-ui, sans-serif;
-    line-height: 1.5;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
 }
 
 header {
-    padding: 16px;
-    background-color: #17324d;
-    color: white;
+  padding: 16px;
+  background-color: #17324d;
+  color: white;
 }
 
 header a {
-    color: white;
-    margin-right: 12px;
+  color: white;
+  margin-right: 12px;
 }
 
 main {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
 }
 
 label {
-    display: block;
-    margin-top: 8px;
+  display: block;
+  margin-top: 8px;
 }
 
 button {
-    margin-top: 12px;
+  margin-top: 12px;
 }
 
 table {
-    border-collapse: collapse;
+  border-collapse: collapse;
 }
 
-th, td {
-    border: 1px solid gray;
-    padding: 6px;
+th,
+td {
+  border: 1px solid gray;
+  padding: 6px;
 }
 
 .kritisch {
-    color: red;
-    font-weight: bold;
+  color: red;
+  font-weight: bold;
 }
