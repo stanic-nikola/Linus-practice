@@ -16,30 +16,29 @@
 //   { id: 1, region: 'juelich', datum: '11.01.2021', neuinfiziert: 305, genesen: 99, verstorben: 5 }
 
 export default class InfektionsDaten {
-    // TODO: private Eigenschaft für die Datensätze deklarieren (leeres Array)
+  // TODO: private Eigenschaft für die Datensätze deklarieren (leeres Array)
 
-    /**
-     * Fügt einen Datensatz hinzu und gibt seine ID zurück.
-     * IDs werden fortlaufend vergeben und beginnen bei 1.
-     */
-    addData(region, datum, neuinfiziert, genesen, verstorben) {
-        // TODO
-        return 0;
-    }
+  /**
+   * Fügt einen Datensatz hinzu und gibt seine ID zurück.
+   * IDs werden fortlaufend vergeben und beginnen bei 1.
+   */
+  addData(region, datum, neuinfiziert, genesen, verstorben) {
+    return 0;
+  }
 
-    /**
-     * Gibt den Datensatz mit dieser ID zurück, oder null, wenn es ihn nicht gibt.
-     */
-    getDataById(id) {
-        // TODO
-        return undefined;
-    }
+  /**
+   * Gibt den Datensatz mit dieser ID zurück, oder null, wenn es ihn nicht gibt.
+   */
+  getDataById(id) {
+    // TODO
+    return undefined;
+  }
 
-    /**
-     * Gibt den ERSTEN Datensatz mit dieser Region und diesem Datum zurück, oder null.
-     */
-    getDataByRegionAndDate(region, datum) {
-        // TODO
-        return undefined;
-    }
+  /**
+   * Gibt den ERSTEN Datensatz mit dieser Region und diesem Datum zurück, oder null.
+   */
+  getDataByRegionAndDate(region, datum) {
+    // TODO
+    return undefined;
+  }
 }
