@@ -13,22 +13,28 @@
 //   { id: 1, station: 'juelich', datum: '14.12.2026', feinstaub: 62 }
 
 export default class MessDaten {
-    // TODO: private Eigenschaft für die Datensätze deklarieren (leeres Array)
+  // TODO: private Eigenschaft für die Datensätze deklarieren (leeres Array)
+  #eig = [];
 
-    /**
-     * Fügt einen Datensatz hinzu und gibt seine ID zurück.
-     * IDs werden fortlaufend vergeben und beginnen bei 1.
-     */
-    addData(station, datum, feinstaub) {
-        // TODO
-        return 0;
-    }
+  /**
+   * Fügt einen Datensatz hinzu und gibt seine ID zurück.
+   * IDs werden fortlaufend vergeben und beginnen bei 1.
+   */
+  addData(station, datum, feinstaub) {
+    const id = this.#eig.length + 1;
+    this.#eig.push({ id, station, datum, feinstaub });
+    return id;
+  }
 
-    /**
-     * Gibt den Datensatz mit dieser ID zurück, oder null, wenn es ihn nicht gibt.
-     */
-    getDataById(id) {
-        // TODO
-        return undefined;
+  /**
+   * Gibt den Datensatz mit dieser ID zurück, oder null, wenn es ihn nicht gibt.
+   */
+  getDataById(id) {
+    for (const data of this.#eig) {
+      if (data.id === id) {
+        return data;
+      }
     }
+    return null;
+  }
 }
