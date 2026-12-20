@@ -45,9 +45,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     ];
 }
 
+
 // TODO 3a: Den Grenzwert für "feinstaub" pro "tag" mit $grenzwertRechner ermitteln.
 //          Nicht die Zahl direkt hinschreiben, sondern die Funktion aufrufen.
-$grenzwert = 0;
+$grenzwert = $grenzwertRechner()("feinstaub", "tag");
 
 ?>
 <!DOCTYPE html>
@@ -70,8 +71,17 @@ $grenzwert = 0;
         <table>
             <tr><th>Station</th><th>Datum</th><th>Feinstaub</th></tr>
             <?php
+            foreach($messwerte as $daten){ 
+                if($daten["feinstaub"] > $grenzwert){ 
+                    echo "<tr class=\"kritisch\">"; 
+                    } else {
+                        echo "<tr>";
+                    }
+                    echo "<td>" . htmlspecialchars($daten["station"]) . "</td><td>" . htmlspecialchars($daten["datum"]) . "</td><td>" . htmlspecialchars($daten["feinstaub"]) . "</td></tr>";
+                }
             // TODO 3b: Für jeden Messwert eine Tabellenzeile mit drei <td> ausgeben.
             ?>
+
         </table>
     </main>
 </body>
