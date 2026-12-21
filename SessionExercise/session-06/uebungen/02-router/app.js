@@ -29,17 +29,19 @@
 //   http://localhost:3000/kurse                             → Zugriff verweigert
 
 import express from "express";
+import { router } from "./routes/kurse.js";
 
 const app = express();
 
-app.use("/kurse", router);
 function zugangPruefen(req, res, next) {
-  if (req.quary.schluessel === "fh2026") {
+  if (req.query.schluessel === "fh2026") {
     next();
   } else {
     res.status(401).send("Zugriff verweigert");
   }
 }
 app.use(zugangPruefen);
+
+app.use("/kurse", router);
 
 app.listen(3000);

@@ -12,16 +12,16 @@ const kurse = [
   { id: 2, titel: "Datenbanken" },
   { id: 3, titel: "Mathematik" },
 ];
-router.use(express().router);
-router.get("/kurse", (req, res) => {
+
+router.get("/", (req, res) => {
   res.json(kurse);
 });
 
-router.get("/kurse/anzahl", (req, res) => {
+router.get("/anzahl", (req, res) => {
   res.json({ anzahl: kurse.length });
 });
 
-router.get("/kurse/:id", (req, res) => {
+router.get("/:id", (req, res) => {
   // req.params.id ist ein String, die IDs sind Zahlen → umwandeln
   res.json(kurse.find((kurs) => kurs.id === Number(req.params.id)));
 });
