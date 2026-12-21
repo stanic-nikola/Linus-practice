@@ -1,0 +1,9 @@
+{
+  "name": "session-05-gesamtuebung",
+  "private": true,
+  "type": "module",
+  "description": "Gesamtübung Luftmessnetz: HTML, CSS, HTTP, PHP und JavaScript. Keine Abhängigkeiten.",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  }
+}
