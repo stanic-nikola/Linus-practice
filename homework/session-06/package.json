@@ -1,0 +1,12 @@
+{
+  "name": "homework-06-nodejs-express",
+  "private": true,
+  "type": "module",
+  "description": "Hausaufgabe 6: Node.js und Express wiederholen. Einzige Abhängigkeit: express (Version 4, wie in der Vorlesung).",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

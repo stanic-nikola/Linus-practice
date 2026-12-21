@@ -9,7 +9,7 @@
 | 3       | HTTP-Wiederholung, PHP (Modul 5, Modul 6) | [sessionExercise/session-03/](sessionExercise/session-03/README.md) | [homework/session-03/](homework/session-03/README.md) |
 | 4       | PHP-Wiederholung, JavaScript-Grundlagen (Modul 8) | [sessionExercise/session-04/](sessionExercise/session-04/README.md) | [homework/session-04/](homework/session-04/README.md) |
 | 5       | JavaScript-Grundlagen: Übungen (Modul 8) | [sessionExercise/session-04/](sessionExercise/session-04/README.md) | [homework/session-05/gesamtuebung/](homework/session-05/gesamtuebung/README.md) |
-| 6       | Node.js und Express (Modul 9, Modul 10) | [sessionExercise/session-06/](sessionExercise/session-06/README.md) | |
+| 6       | Node.js und Express (Modul 9, Modul 10) | [sessionExercise/session-06/](sessionExercise/session-06/README.md) | [homework/session-06/](homework/session-06/README.md) |
 
 ## Aufbau
 
