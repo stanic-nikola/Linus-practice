@@ -77,7 +77,8 @@ $grenzwert = $grenzwertRechner()("feinstaub", "tag");
                     } else {
                         echo "<tr>";
                     }
-                    echo "<td>" . htmlspecialchars($daten["station"]) . "</td><td>" . htmlspecialchars($daten["datum"]) . "</td><td>" . htmlspecialchars($daten["feinstaub"]) . "</td></tr>";
+                    echo "<td>" . htmlspecialchars($daten["station"]) . "</td><td>" . htmlspecialchars($daten["datum"]) . "</td><td>" . htmlspecialchars($daten["feinstaub"]) . "</td>";
+                    echo "</tr>";
                 }
             // TODO 3b: Für jeden Messwert eine Tabellenzeile mit drei <td> ausgeben.
             ?>
