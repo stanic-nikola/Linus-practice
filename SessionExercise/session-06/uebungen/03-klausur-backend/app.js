@@ -21,12 +21,21 @@
 // Die Vorlage unten ist die der Klausur. Einziger Unterschied: Dort stand der Pfad
 // '/modules/…' ohne Punkt. Damit Node die Datei findet, beginnt er hier mit './'.
 
-import express from 'express'
-const app = express()
-import InfektionsDaten from './modules/infektionsdaten-model.js'
-let router = express.Router()
-let infektionsdaten = new InfektionsDaten()
+import express from "express";
+const app = express();
+app.use(express.json());
+import InfektionsDaten from "./modules/infektionsdaten-model.js";
+let router = express.Router();
+let infektionsdaten = new InfektionsDaten();
 
-// TODO: deine Lösung
+router.post("/:region", (req, res) => {
+  const { datum, neuinfiziert, genesen, verstorben } = req.body;
+  const id = infektionsdaten.addData(req.params.region, datum, neuinfiziert, genesen, verstorben);
+  res.json(infektionsdaten.getDataById(id));
+});
 
-app.listen(3000)
+router.get("/:region", (req, res) => {
+  res.json(infektionsdaten.getDataByRegionAndDate(req.params.region, req.query.datum));
+});
+app.use("/regionen", router);
+app.listen(3000);
