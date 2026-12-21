@@ -28,27 +28,18 @@
 //   http://localhost:3000/kurse/2?schluessel=fh2026         → {"id":2,"titel":"Datenbanken"}
 //   http://localhost:3000/kurse                             → Zugriff verweigert
 
-import express from 'express';
+import express from "express";
 
 const app = express();
 
-const kurse = [
-    { id: 1, titel: 'Web Engineering' },
-    { id: 2, titel: 'Datenbanken' },
-    { id: 3, titel: 'Mathematik' },
-];
-
-app.get('/kurse', (req, res) => {
-    res.json(kurse);
-});
-
-app.get('/kurse/anzahl', (req, res) => {
-    res.json({ anzahl: kurse.length });
-});
-
-app.get('/kurse/:id', (req, res) => {
-    // req.params.id ist ein String, die IDs sind Zahlen → umwandeln
-    res.json(kurse.find((kurs) => kurs.id === Number(req.params.id)));
-});
+app.use("/kurse", router);
+function zugangPruefen(req, res, next) {
+  if (req.quary.schluessel === "fh2026") {
+    next();
+  } else {
+    res.status(401).send("Zugriff verweigert");
+  }
+}
+app.use(zugangPruefen);
 
 app.listen(3000);
