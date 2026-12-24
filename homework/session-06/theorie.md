@@ -34,7 +34,7 @@ Was macht jede der beiden Zeilen? Was bedeutet die Fehlermeldung `EADDRINUSE`, u
 
 **✍️ Deine Antwort:**
 
-> die letzte Zeile bestimmt den Port, worauf der Webserver hört. Die erste Zeile erzeugt eine leere Anwendung von Express.
+> die letzte Zeile bestimmt den Port, worauf der Webserver hört. Die erste Zeile erzeugt eine leere Anwendung von Express. EADDRINUSE der Port ist schon belegt.
 
 ---
 
@@ -45,7 +45,7 @@ Ein Server hat nur die Route `app.post('/bestellungen', …)`. Was antwortet er 
 
 **✍️ Deine Antwort:**
 
-> ine Express-Route besteht aus HTTP-Methode (get, post), Pfad ('/buecher') und Handler-Funktion ((req, res) => ...). Beispiel: app.get('/buecher', (req, res) => res.send('Hallo')); Auf GET /bestellungen antwortet der Server mit 404 Not Found (Cannot GET /bestellungen), da Express immer die Kombination aus Methode und Pfad prüft und für GET keine Route existiert.
+> eine Express-Route besteht aus HTTP-Methode (get, post), Pfad ('/buecher') und Handler-Funktion ((req, res) => ...). Beispiel: app.get('/buecher', (req, res) => res.send('Hallo')); Auf GET /bestellungen antwortet der Server mit 404 Not Found (Cannot GET /bestellungen), da Express immer die Kombination aus Methode und Pfad prüft und für GET keine Route existiert.
 
 ---
 
@@ -67,7 +67,7 @@ Content-Type: application/json
 
 **✍️ Deine Antwort:**
 
-> (a) app.post(express.json()); (b) entweder req.query, req.params oder req.body (c) req.params und req. query
+> (a) app.post(express.json()); (b) entweder req.params, req.query oder req.body (c) req.params und req. query
 
 ---
 
@@ -77,7 +77,7 @@ Was macht diese Zeile? Warum muss sie **vor** den Routen stehen? Was passiert in
 
 **✍️ Deine Antwort:**
 
-> die zeile ist darfür das das script den html body lesen kann. si3e muss vor den routen stehen weil sie den http body zugänglich acht. wennn app.use(express.json()) fehlt dann geht req.body.film nicht(es kommt ein fehler). ich brauche das für query und params nicht.
+> die zeile ist darfür, dass das script den hppt body lesen kann. sie muss vor den routen stehen weil sie den http body zugänglich macht. wennn app.use(express.json()) fehlt dann geht req.body.film nicht. (Cannot read body is Undefind) (es kommt ein fehler). ich brauche das für query und params nicht.
 
 ---
 
@@ -99,7 +99,7 @@ Was ist eine Middleware in Express? Welche **zwei** Möglichkeiten hat sie, und 
 
 **✍️ Deine Antwort:**
 
-> …
+> Eine Miiddelware ist eine funktion mit (req, res, next), die zwischen dem eingang und handler läuft(kettenmodell) wie eine passwortkontrolle. Wenn die validierung richtig ist wird mit next weitergegangen und wenn falsch dann bricht die kette ab(die Antwort kommt mit res.send() oder res.json()). wenn next oder res fehlen, hängt die Anfrage.
 
 ---
 
@@ -115,7 +115,7 @@ app.use('/buecher', router);
 
 **✍️ Deine Antwort:**
 
-> …
+> Der Anfang der url wiederholt sich, dafür sammelt ein Router routen. Drei Schritte: 1. Router erstellen const router = express.Router(); 2. routen an router hängen router.get(), 3. router an uri einbinden app.use("/", router); . die url iisrt unter get /buecher/verfuegbar erreichbar
 
 ---
 
@@ -128,7 +128,7 @@ app.use('/buecher', router);
 
 **✍️ Deine Antwort:**
 
-> …
+> (a) die erste passende route gewinnt (b)
 
 ---
 
@@ -142,4 +142,4 @@ Warum kann man `.json(…)` direkt an `res.status(201)` anhängen? Schreibe die 
 
 **✍️ Deine Antwort:**
 
-> …
+> res.status gibt wieder ein objekt zurück, dannn kann man es mit chaning weiter benutzen bzw. die nächste funktion aufrufen.
