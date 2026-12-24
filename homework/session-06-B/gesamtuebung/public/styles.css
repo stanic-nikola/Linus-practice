@@ -1,0 +1,58 @@
+/* =====================================================
+   Gesamtübung, Schritt 2: CSS-Selektoren (Klausur 1 a, 6 P)
+   =====================================================
+   Sieh dir zuerst die beiden Listen in index.html an (ul mit id, li mit class).
+   Schreibe drei Regeln, sodass folgende Eigenschaften erfüllt sind:
+
+   1. Die Hintergrundfarbe (background-color) der Unordered List (ul) mit den Skigebieten
+      im Sauerland soll hellblau (lightblue) sein.
+   2. Alle geschlossenen Skigebiete und alle Skigebiete mit Lawinengefahr sollen die
+      Schriftfarbe (color) rot (red) haben.
+   3. Der Innenabstand (padding) aller Listenelemente der Skigebiete in den Alpen soll
+      5 Pixel betragen.
+
+   Test (im Ordner homework/session-06-B):
+     node tests/run-tests.js css
+   Der Test zeigt dir, WELCHE Elemente deine Regel trifft. Steht dort [], trifft sie keines.
+   ===================================================== */
+
+/* TODO Schritt 2: deine drei Regeln */
+
+/* ---------- Gegeben (nicht ändern) ---------- */
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  padding: 16px;
+  background-color: #17324d;
+  color: white;
+}
+
+header a {
+  color: white;
+  margin-right: 12px;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+}
+
+button {
+  margin-top: 12px;
+}
+
+#datensatz {
+  margin-top: 12px;
+  font-family: monospace;
+}

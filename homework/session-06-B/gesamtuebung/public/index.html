@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Schneebericht</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Schneebericht</h1>
+      <nav>
+        <a href="index.html">Startseite</a>
+        <a href="erfassung.html">Schnellerfassung</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Gegeben (nicht ändern): Diese beiden Listen gestaltest du in Schritt 2 mit CSS. -->
+      <section id="gebiete">
+        <h2>Skigebiete</h2>
+        <ul id="sauerland">
+          <li class="offen">Winterberg</li>
+          <li class="offen">Willingen</li>
+          <li class="geschlossen">Bödefeld</li>
+        </ul>
+        <ul id="alpen">
+          <li class="offen">Oberstdorf</li>
+          <li class="gletscher">Zugspitze</li>
+          <li class="lawinengefahr">Garmisch</li>
+          <li class="geschlossen">Mittenwald</li>
+          <li class="gletscher">Hintertux</li>
+        </ul>
+      </section>
+
+      <section id="melden">
+        <h2>Schnee melden</h2>
+        <!--
+          TODO Schritt 1 (Klausur 1 c, Formulare): ein Formular, das seine Daten per POST
+          an /skigebiete schickt.
+
+          Es enthält GENAU diese fünf Felder, jeweils mit einem label, dessen for auf die id
+          des Feldes zeigt, und EINEN Button zum Absenden. Alle fünf sind Pflichtfelder.
+
+            Beschriftung    type      name und id
+            Skigebiet       text      gebiet
+            Datum           text      datum
+            Schneehöhe      number    schneehoehe
+            Neuschnee       number    neuschnee
+            Offene Lifte    number    lifte
+
+          Test:  node tests/run-tests.js html
+        -->
+      </section>
+    </main>
+  </body>
+</html>
