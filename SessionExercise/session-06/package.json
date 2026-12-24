@@ -1,0 +1,12 @@
+{
+  "name": "session-06-nodejs-express",
+  "private": true,
+  "type": "module",
+  "description": "Modul 9 und 10: Node.js, npm, Express. Einzige Abhängigkeit: express (Version 4, wie in der Vorlesung).",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
