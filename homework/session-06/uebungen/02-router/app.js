@@ -44,40 +44,39 @@
 //        -H "Content-Type: application/json" \
 //        -d '{"titel":"Der Vorleser"}'
 
-import express from 'express';
+import express from "express";
+import { router as b } from "./routes/buecher";
 
 const app = express();
 
 app.use(express.json());
 
 const buecher = [
-    { id: 1, titel: 'Der Prozess', ausgeliehen: false },
-    { id: 2, titel: 'Momo', ausgeliehen: true },
-    { id: 3, titel: 'Die Physiker', ausgeliehen: false },
-    { id: 4, titel: 'Tschick', ausgeliehen: true },
+  { id: 1, titel: "Der Prozess", ausgeliehen: false },
+  { id: 2, titel: "Momo", ausgeliehen: true },
+  { id: 3, titel: "Die Physiker", ausgeliehen: false },
+  { id: 4, titel: "Tschick", ausgeliehen: true },
 ];
 
-app.get('/oeffnungszeiten', (req, res) => {
-    res.send('Montag bis Freitag, 9 bis 18 Uhr');
+function protokoll(req, res, next) {
+  console.log(`${req.method} ${req.originalUrl}`);
+  next();
+}
+
+function ausweisPruefen(req, res, next) {
+  if (req.query.ausweis === "bib-2026") {
+    next();
+  } else {
+    res.status(401).json({ fehler: "Ausweis fehlt oder ist ungültig" });
+  }
+}
+
+app.use(protokoll);
+
+app.get("/oeffnungszeiten", (req, res) => {
+  res.send("Montag bis Freitag, 9 bis 18 Uhr");
 });
 
-app.get('/buecher', (req, res) => {
-    res.json(buecher);
-});
-
-app.get('/buecher/verfuegbar', (req, res) => {
-    res.json(buecher.filter((buch) => !buch.ausgeliehen));
-});
-
-app.get('/buecher/:id', (req, res) => {
-    // req.params.id ist ein String, die IDs sind Zahlen → umwandeln
-    res.json(buecher.find((buch) => buch.id === Number(req.params.id)));
-});
-
-app.post('/buecher', (req, res) => {
-    const buch = { id: buecher.length + 1, titel: req.body.titel, ausgeliehen: false };
-    buecher.push(buch);
-    res.status(201).json(buch);
-});
+app.use("/buecher", ausweisPruefen, buecherRouter);
 
 app.listen(3000);

@@ -18,7 +18,7 @@ Erkläre in je einem Satz, was **JavaScript**, **Node.js** und **Express** sind.
 
 **✍️ Deine Antwort:**
 
-> …
+> JavaScrippt ist eine Programmiersprache, node.js eine laufzeitumgebung. Exprees ist ein Framework
 
 ---
 
@@ -34,7 +34,7 @@ Was macht jede der beiden Zeilen? Was bedeutet die Fehlermeldung `EADDRINUSE`, u
 
 **✍️ Deine Antwort:**
 
-> …
+> die letzte Zeile bestimmt den Port, worauf der Webserver hört. Die erste Zeile erzeugt eine leere Anwendung von Express.
 
 ---
 
@@ -45,7 +45,7 @@ Ein Server hat nur die Route `app.post('/bestellungen', …)`. Was antwortet er 
 
 **✍️ Deine Antwort:**
 
-> …
+> ine Express-Route besteht aus HTTP-Methode (get, post), Pfad ('/buecher') und Handler-Funktion ((req, res) => ...). Beispiel: app.get('/buecher', (req, res) => res.send('Hallo')); Auf GET /bestellungen antwortet der Server mit 404 Not Found (Cannot GET /bestellungen), da Express immer die Kombination aus Methode und Pfad prüft und für GET keine Route existiert.
 
 ---
 
@@ -67,7 +67,7 @@ Content-Type: application/json
 
 **✍️ Deine Antwort:**
 
-> …
+> (a) app.post(express.json()); (b) entweder req.query, req.params oder req.body (c) req.params und req. query
 
 ---
 
@@ -77,7 +77,7 @@ Was macht diese Zeile? Warum muss sie **vor** den Routen stehen? Was passiert in
 
 **✍️ Deine Antwort:**
 
-> …
+> die zeile ist darfür das das script den html body lesen kann. si3e muss vor den routen stehen weil sie den http body zugänglich acht. wennn app.use(express.json()) fehlt dann geht req.body.film nicht(es kommt ein fehler). ich brauche das für query und params nicht.
 
 ---
 
@@ -89,7 +89,7 @@ Was passiert, wenn ein Handler erst `res.send(…)` und danach `res.json(…)` a
 
 **✍️ Deine Antwort:**
 
-> …
+> res.json(...) sendet ein json object und res.send() sendet string.
 
 ---
 
