@@ -24,13 +24,13 @@ Die Tests starten den Server selbst. **Beende vorher deinen eigenen Server**, so
 
 Die genaue Aufgabe steht als Kommentar oben in jeder Datei. Übernimm Pfade, Namen und Texte **exakt**.
 
-| Nr. | Datei | Was du machst | Klausur | ca. |
-| --- | --- | --- | --- | ---: |
-| 1 | [uebungen/01-chaining/chaining.js](uebungen/01-chaining/chaining.js) | Chaining: die Originalaufgabe, Chaining selbst bauen, eine kaputte Kette reparieren | 3 (b), 3 P | 15 Min. |
-| 2 | [uebungen/02-klausur-backend/app.js](uebungen/02-klausur-backend/app.js) | die Programmieraufgabe zum Backend mit anderen Daten, mit Timer | 3 (l) I und II, 10 P | 15 Min. |
-| 3 | [uebungen/03-vier-fehler/app.js](uebungen/03-vier-fehler/app.js) | vier Fehler finden, mit Zeilennummer und Lösungsvorschlag | Format von 3 (j), 6 P | 15 Min. |
-| 4 | [gesamtuebung/](gesamtuebung/app.js) | eine kleine Webanwendung vom Formular bis zum Backend, siehe unten | 1 (a), 1 (c), 3 (l) | 85 Min. |
-| 5 | [theorie.md](theorie.md) | 18 Fragen im Klausurformat, darunter die Originalfragen | Aufgaben 1 bis 3 | 80 Min. |
+| Nr. | Datei                                                                    | Was du machst                                                                       | Klausur               |     ca. |
+| --- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | --------------------- | ------: |
+| 1   | [uebungen/01-chaining/chaining.js](uebungen/01-chaining/chaining.js)     | Chaining: die Originalaufgabe, Chaining selbst bauen, eine kaputte Kette reparieren | 3 (b), 3 P            | 15 Min. |
+| 2   | [uebungen/02-klausur-backend/app.js](uebungen/02-klausur-backend/app.js) | die Programmieraufgabe zum Backend mit anderen Daten, mit Timer                     | 3 (l) I und II, 10 P  | 15 Min. |
+| 3   | [uebungen/03-vier-fehler/app.js](uebungen/03-vier-fehler/app.js)         | vier Fehler finden, mit Zeilennummer und Lösungsvorschlag                           | Format von 3 (j), 6 P | 15 Min. |
+| 4   | [gesamtuebung/](gesamtuebung/app.js)                                     | eine kleine Webanwendung vom Formular bis zum Backend, siehe unten                  | 1 (a), 1 (c), 3 (l)   | 85 Min. |
+| 5   | [theorie.md](theorie.md)                                                 | 18 Fragen im Klausurformat, darunter die Originalfragen                             | Aufgaben 1 bis 3      | 80 Min. |
 
 ## Gesamtübung: Schneebericht
 
@@ -40,13 +40,13 @@ Skigebiete melden ihre Schneehöhe. Du baust alles einmal selbst: das Formular, 
 node --watch gesamtuebung/app.js     # danach im Browser: http://localhost:3000/
 ```
 
-| Schritt | Datei | Was du machst | Test | ca. |
-| --- | --- | --- | --- | ---: |
-| 1 | [public/index.html](gesamtuebung/public/index.html) | HTML-Formular mit fünf Feldern | `html` | 10 Min. |
-| 2 | [public/styles.css](gesamtuebung/public/styles.css) | drei CSS-Regeln | `css` | 10 Min. |
-| 3 | [modules/schneedaten-model.js](gesamtuebung/modules/schneedaten-model.js) | Model-Klasse mit drei Methoden | `model` | 15 Min. |
-| 4 | [app.js](gesamtuebung/app.js) und [routes/skigebiete.js](gesamtuebung/routes/skigebiete.js) | zwei Middlewares, Router einbinden, drei Routen | `backend` | 25 Min. |
-| 5 | [public/js/script.js](gesamtuebung/public/js/script.js) | Klick, Eingaben lesen, an das Backend schicken, Antwort anzeigen | `frontend` | 20 Min. |
+| Schritt | Datei                                                                                       | Was du machst                                                    | Test       |     ca. |
+| ------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ---------- | ------: |
+| 1       | [public/index.html](gesamtuebung/public/index.html)                                         | HTML-Formular mit fünf Feldern                                   | `html`     | 10 Min. |
+| 2       | [public/styles.css](gesamtuebung/public/styles.css)                                         | drei CSS-Regeln                                                  | `css`      | 10 Min. |
+| 3       | [modules/schneedaten-model.js](gesamtuebung/modules/schneedaten-model.js)                   | Model-Klasse mit drei Methoden                                   | `model`    | 15 Min. |
+| 4       | [app.js](gesamtuebung/app.js) und [routes/skigebiete.js](gesamtuebung/routes/skigebiete.js) | zwei Middlewares, Router einbinden, drei Routen                  | `backend`  | 25 Min. |
+| 5       | [public/js/script.js](gesamtuebung/public/js/script.js)                                     | Klick, Eingaben lesen, an das Backend schicken, Antwort anzeigen | `frontend` | 20 Min. |
 
 Einen Schritt testest du mit `node tests/run-tests.js css`, die ganze Gesamtübung mit `node tests/run-tests.js g`.
 
@@ -60,17 +60,17 @@ Wenn alle Tests bestehen, prüfe im Browser (Server läuft, Developer Tools → 
 
 Kurz ausfüllen, wenn du fertig bist.
 
-| | Übung 1 | Übung 2 | Übung 3 | Gesamtübung | Theorie |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Zeit in Minuten | | | | | |
+|                 | Übung 1 | Übung 2 | Übung 3 | Gesamtübung | Theorie |
+| --------------- | ------: | ------: | ------: | ----------: | ------: |
+| Zeit in Minuten |         |         |         |             |         |
 
 > **✍️ Übung 2: Wie viele der 10 Tests waren beim ersten Start bestanden, und was hat gefehlt oder war falsch?**
 >
-> …
+> 2 von 10, Die Logik war schnell richtig, mir hat nur das 'verkehrsdaten.' gefehlt
 
 > **✍️ Übung 3: Wie viele der vier Zeilennummern hattest du beim Lesen richtig?**
 >
-> …
+> 3 von 4, Ich habe am Anfang nicht auf Params geachtet.
 
 > **✍️ Network-Tab: Wie sieht der Body der Formular-Anfrage aus, wie der Body der Anfrage von der Schnellerfassung? Welchen `Content-Type` hat jede?**
 >
