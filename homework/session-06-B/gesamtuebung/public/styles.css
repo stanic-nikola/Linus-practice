@@ -17,7 +17,18 @@
    ===================================================== */
 
 /* TODO Schritt 2: deine drei Regeln */
+#sauerland {
+  background-color: lightblue;
+}
 
+.geschlossen,
+.lawinengefahr {
+  color: red;
+}
+
+#alpen li {
+  padding: 5px;
+}
 /* ---------- Gegeben (nicht ändern) ---------- */
 
 body {
