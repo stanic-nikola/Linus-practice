@@ -10,7 +10,7 @@
 // Tests:
 //   node tests/run-tests.js 1
 
-import { document } from './bibliothek.js';
+import { document } from "./bibliothek.js";
 
 // ---------------------------------------------------------------
 // (a) Die Originalaufgabe aus der Klausur
@@ -23,10 +23,7 @@ import { document } from './bibliothek.js';
 // TODO (a): Ersetze die vier Zeilen durch EINE Anweisung. Die Variable value muss am Ende
 //           denselben Wert haben wie jetzt.
 
-document.getElementById('obj').set('color', 'red');
-document.getElementById('obj').show();
-document.getElementById('obj').doStuff();
-let value = document.getElementById('obj').get('value');
+const value = document.getElementById("obj").set("color", "red").show().doStuff().get("value");
 
 // ---------------------------------------------------------------
 // (b) Chaining selbst bauen
@@ -39,29 +36,31 @@ let value = document.getElementById('obj').get('value');
 //           Überlege bei JEDER der drei Methoden: Soll sie das Objekt zurückgeben oder einen Wert?
 
 class Bestellung {
-    #posten = [];
-    #rabatt = 0;
+  #posten = [];
+  #rabatt = 0;
 
-    add(name, preis) {
-        this.#posten.push({ name: name, preis: preis });
-    }
+  add(name, preis) {
+    this.#posten.push({ name: name, preis: preis });
+    return this;
+  }
 
-    mitRabatt(prozent) {
-        this.#rabatt = prozent;
-    }
+  mitRabatt(prozent) {
+    this.#rabatt = prozent;
+    return this;
+  }
 
-    summe() {
-        let summe = 0;
-        for (const posten of this.#posten) {
-            summe = summe + posten.preis;
-        }
-        return (summe * (100 - this.#rabatt)) / 100;
+  summe() {
+    let summe = 0;
+    for (const posten of this.#posten) {
+      summe = summe + posten.preis; // 12
     }
+    return (summe * (100 - this.#rabatt)) / 100; // 9
+  }
 }
 
 // Gegeben (nicht ändern): Pizza 9 Euro + Cola 3 Euro, 25 Prozent Rabatt → 9 Euro.
 function bestellen() {
-    return new Bestellung().add('Pizza', 9).add('Cola', 3).mitRabatt(25).summe();
+  return new Bestellung().add("Pizza", 9).add("Cola", 3).mitRabatt(25).summe();
 }
 
 // ---------------------------------------------------------------
@@ -74,11 +73,11 @@ function bestellen() {
 //           Schreibe in den Kommentar darunter in einem Satz, warum die Kette vorher abbricht.
 
 function helligkeitLesen() {
-    return document.getElementById('lampe').get('helligkeit').set('farbe', 'blau').show();
+  return document.getElementById("lampe").set("farbe", "blau").show().get("helligkeit");
 }
 
 // Warum bricht die Kette ab?
-// …
+// Get gibt nicht ein Objekt zurück, sondern die zahl 80
 
 // Gegeben (nicht ändern): Die Tests brauchen diese Zeile.
 export { value, Bestellung, bestellen, helligkeitLesen };
