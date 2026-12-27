@@ -20,23 +20,45 @@
 // Danach im Browser prüfen, siehe README.
 
 // Gegeben (nicht ändern): schickt den Datensatz an dein Backend, siehe backend.js.
-import { sendeMeldung } from './backend.js';
+import { sendeMeldung } from "./backend.js";
 
 // Die Vorlage in der Klausur sah so aus. Bleib bei diesem Gerüst:
-document.addEventListener('DOMContentLoaded', function () {
-    let datenKnoten = document.getElementById('datensatz');
+document.addEventListener("DOMContentLoaded", function () {
+  let datenKnoten = document.getElementById("datensatz");
 
-    // TODO 5a: Den Button holen und einen click-Listener anhängen.
-    //          Alles Weitere passiert IM Listener.
+  // TODO 5a: Den Button holen und einen click-Listener anhängen.
+  //          Alles Weitere passiert IM Listener.
+  const knopf = document.getElementById("neuerEintrag");
+  knopf.addEventListener("click", () => {
+    const gebiet = document.getElementById("gebiet").value;
+    const datum = document.getElementById("datum").value;
+    const schneehoehe = Number(document.getElementById("schneehoehe").value);
+    const neuschnee = Number(document.getElementById("neuschnee").value);
+    const lifte = Number(document.getElementById("lifte").value);
 
-    // TODO 5b: Die fünf Werte lesen. gebiet und datum bleiben Strings, die drei anderen
-    //          werden ZAHLEN (input.value ist immer ein String).
+    sendeMeldung(
+      gebiet,
+      { datum: datum, schneehoehe: schneehoehe, neuschnee: neuschnee, lifte: lifte },
+      function (antwort) {
+        datenKnoten.textContent = JSON.stringify(antwort);
 
-    // TODO 5c: sendeMeldung(gebiet, { datum: …, schneehoehe: …, neuschnee: …, lifte: … }, function (antwort) { … })
-    //          aufrufen. Das Gebiet steht in der URL, darum ist es ein eigener Parameter.
+        if (antwort.neuschnee > 20) {
+          datenKnoten.style.color = "red";
+        } else {
+          datenKnoten.style.color = "";
+        }
+      },
+    );
+  });
 
-    // TODO 5d: IM Callback: die Antwort als JSON-Text in datenKnoten anzeigen (JSON.stringify).
+  // TODO 5b: Die fünf Werte lesen. gebiet und datum bleiben Strings, die drei anderen
+  //          werden ZAHLEN (input.value ist immer ein String).
 
-    // TODO 5e: IM Callback: Ist antwort.neuschnee größer als 20, wird der Text rot
-    //          (style.color = 'red'), sonst wieder normal (style.color = '').
+  // TODO 5c: sendeMeldung(gebiet, { datum: …, schneehoehe: …, neuschnee: …, lifte: … }, function (antwort) { … })
+  //          aufrufen. Das Gebiet steht in der URL, darum ist es ein eigener Parameter.
+
+  // TODO 5d: IM Callback: die Antwort als JSON-Text in datenKnoten anzeigen (JSON.stringify).
+
+  // TODO 5e: IM Callback: Ist antwort.neuschnee größer als 20, wird der Text rot
+  //          (style.color = 'red'), sonst wieder normal (style.color = '').
 });
