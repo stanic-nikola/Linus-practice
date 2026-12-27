@@ -8,8 +8,8 @@
 // (unvollständige) REST-Schnittstellen:
 //
 //   Methode  Relative URL                         Request Body
-//   ?        /strassen/{strasse}                  {"datum":"28.12.2026","pkw":"840","lkw":"95","fahrraeder":"112"}
-//   ?        /strassen/{strasse}?datum={datum}    –
+//   post        /strassen/{strasse}                  {"datum":"28.12.2026","pkw":"840","lkw":"95","fahrraeder":"112"}
+//   get        /strassen/{strasse}?datum={datum}    –
 //
 //   Zeile 1: Fügt den neuen Datensatz zum Model hinzu.
 //            Beispiel-Rückgabewert: {"datum":"28.12.2026","pkw":"840","lkw":"95","fahrraeder":"112"}
@@ -39,12 +39,24 @@
 // Die Vorlage hat die Form der Klausur. Einziger Unterschied: Dort stand der Pfad '/modules/…'
 // ohne Punkt. Damit Node die Datei findet, beginnt er hier mit './'.
 
-import express from 'express'
-const app = express()
-import VerkehrsDaten from './modules/verkehrsdaten-model.js'
-let router = express.Router()
-let verkehrsdaten = new VerkehrsDaten()
+import express from "express";
+const app = express();
+import VerkehrsDaten from "./modules/verkehrsdaten-model.js";
+let router = express.Router();
+let verkehrsdaten = new VerkehrsDaten();
 
-// TODO: deine Lösung
+router.post("/:strasse", (req, res) => {
+  verkehrsdaten.addData({
+    strasse: req.params.strasse,
+    datum: req.body.datum,
+    pkw: req.body.pkw,
+    lkw: req.body.lkw,
+    fahrraeder: req.body.fahrraeder,
+  });
+});
 
-app.listen(3000)
+router.get("/:strasse", (req, res) => {
+  return getDataByStrasseAndDate(req.params.strasse, req.query.datum);
+});
+app.use("/strassen", router);
+app.listen(3000);

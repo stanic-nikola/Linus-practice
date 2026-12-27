@@ -11,45 +11,45 @@
 export const protokoll = [];
 
 const startwerte = {
-    obj: { value: 42 },
-    lampe: { helligkeit: 80 },
+  obj: { value: 42 },
+  lampe: { helligkeit: 80 },
 };
 
 class Knoten {
-    #werte;
+  #werte;
 
-    constructor(id) {
-        this.#werte = { ...startwerte[id] };
-    }
+  constructor(id) {
+    this.#werte = { ...startwerte[id] };
+  }
 
-    set(name, wert) {
-        protokoll.push(`set(${name}, ${wert})`);
-        this.#werte[name] = wert;
-        return this;
-    }
+  set(name, wert) {
+    protokoll.push(`set(${name}, ${wert})`);
+    this.#werte[name] = wert;
+    return this;
+  }
 
-    show() {
-        protokoll.push('show()');
-        return this;
-    }
+  show() {
+    protokoll.push("show()");
+    return this;
+  }
 
-    doStuff() {
-        protokoll.push('doStuff()');
-        return this;
-    }
+  doStuff() {
+    protokoll.push("doStuff()");
+    return this;
+  }
 
-    get(name) {
-        protokoll.push(`get(${name})`);
-        return this.#werte[name];
-    }
+  get(name) {
+    protokoll.push(`get(${name})`);
+    return this.#werte[name];
+  }
 }
 
 const knoten = {};
 
 export const document = {
-    getElementById(id) {
-        protokoll.push(`getElementById(${id})`);
-        if (knoten[id] === undefined) knoten[id] = new Knoten(id);
-        return knoten[id];
-    },
+  getElementById(id) {
+    protokoll.push(`getElementById(${id})`);
+    if (knoten[id] === undefined) knoten[id] = new Knoten(id);
+    return knoten[id];
+  },
 };
