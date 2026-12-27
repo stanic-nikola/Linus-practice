@@ -23,5 +23,29 @@
 //   node tests/run-tests.js model
 
 export default class SchneeDaten {
-    // TODO Schritt 3: private Eigenschaft und die drei Methoden
+  #datensaetze = [];
+
+  addData(gebiet, datum, schneehoehe, neuschnee, lifte) {
+    const id = this.#datensaetze.length + 1;
+    this.#datensaetze.push({ id, gebiet, datum, schneehoehe, neuschnee, lifte });
+    return id;
+  }
+
+  getDataById(id) {
+    for (const daten of this.#datensaetze) {
+      if (daten.id === id) {
+        return daten;
+      }
+    }
+    return null;
+  }
+  getDataByGebietAndDate(gebiet, datum) {
+    for (const daten of this.#datensaetze) {
+      if (daten.gebiet === gebiet && daten.datum === datum) {
+        return daten;
+      }
+    }
+    return null;
+  }
+  // TODO Schritt 3: private Eigenschaft und die drei Methoden
 }
