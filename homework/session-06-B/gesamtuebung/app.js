@@ -20,15 +20,19 @@
 // Test (im Ordner homework/session-06-B):
 //   node tests/run-tests.js backend
 
-import express from 'express';
-import { fileURLToPath } from 'node:url';
+import express from "express";
+import { fileURLToPath } from "node:url";
+import { router } from "./routes/skigebiete.js";
 
 const app = express();
 
 // Gegeben (nicht ändern): liefert die Dateien aus dem Ordner public aus,
 // z. B. public/index.html unter http://localhost:3000/index.html
-app.use(express.static(fileURLToPath(new URL('./public', import.meta.url))));
+app.use(express.static(fileURLToPath(new URL("./public", import.meta.url))));
 
 // TODO Schritt 4a
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+app.use("/skigebiete", router);
 
 app.listen(3000);
