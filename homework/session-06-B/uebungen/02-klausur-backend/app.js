@@ -41,22 +41,27 @@
 
 import express from "express";
 const app = express();
+app.use(express.json());
 import VerkehrsDaten from "./modules/verkehrsdaten-model.js";
 let router = express.Router();
 let verkehrsdaten = new VerkehrsDaten();
 
 router.post("/:strasse", (req, res) => {
-  verkehrsdaten.addData({
-    strasse: req.params.strasse,
-    datum: req.body.datum,
-    pkw: req.body.pkw,
-    lkw: req.body.lkw,
-    fahrraeder: req.body.fahrraeder,
-  });
+  res.send(
+    verkehrsdaten.getDataById(
+      verkehrsdaten.addData(
+        req.params.strasse,
+        req.body.datum,
+        req.body.pkw,
+        req.body.lkw,
+        req.body.fahrraeder,
+      ),
+    ),
+  );
 });
 
 router.get("/:strasse", (req, res) => {
-  return getDataByStrasseAndDate(req.params.strasse, req.query.datum);
+  res.send(verkehrsdaten.getDataByStrasseAndDate(req.params.strasse, req.query.datum));
 });
 app.use("/strassen", router);
 app.listen(3000);
