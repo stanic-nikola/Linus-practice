@@ -51,6 +51,19 @@
 
           Test:  node tests/run-tests.js html
         -->
+        <form action="/skigebiete" method="post">
+          <label for="gebiet">Skigebiet:</label>
+          <input type="text" name="gebiet" id="gebiet" required />
+          <label for="datum">Datum:</label>
+          <input type="text" name="datum" id="datum" required />
+          <label for="schneehoehe">Schneehöhe:</label>
+          <input type="number" name="schneehoehe" id="schneehoehe" required />
+          <label for="neuschnee">Neuschnee:</label>
+          <input type="number" name="neuschnee" id="neuschnee" required />
+          <label for="lifte">Offene Lifte:</label>
+          <input type="number" name="lifte" id="lifte" required />
+          <button type="submit">Absenden</button>
+        </form>
       </section>
     </main>
   </body>
