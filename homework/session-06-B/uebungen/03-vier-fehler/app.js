@@ -32,32 +32,32 @@
 //   3. Korrigiere die vier Zeilen im Code, bis alle Tests bestehen. Füge dabei keine Zeilen
 //      hinzu, sonst verschieben sich die Zeilennummern.
 
-import express from 'express'
-const app = express()
-import ParkDaten from './modules/parkdaten-model.js'
-let router = express.Router()
-let parkdaten = new ParkDaten()
+import express from "express";
+const app = express();
+import ParkDaten from "./modules/parkdaten-model.js";
+let router = express.Router();
+let parkdaten = new ParkDaten();
 
-app.use(express.json())
+app.use(express.json());
 
-router.post('/{haus}', (req, res) => {
-    const id = parkdaten.addData(req.body.haus, req.body.datum, req.body.frei)
-    res.json(id)
-})
+router.post("/:haus", (req, res) => {
+  const id = parkdaten.addData(req.params.haus, req.body.datum, req.body.frei);
+  res.json(parkdaten.getDataById(id));
+});
 
-router.get('/:haus?datum=:datum', (req, res) => {
-    res.json(parkdaten.getDataByHausAndDate(req.params.haus, req.query.datum))
-})
+router.get("/:haus", (req, res) => {
+  res.json(parkdaten.getDataByHausAndDate(req.params.haus, req.query.datum));
+});
 
-app.use('/parkhaeuser', router)
+app.use("/parkhaeuser", router);
 
-app.listen(3000)
+app.listen(3000);
 
 // ---------------------------------------------------------------
 // Deine Antwort, wie in der Klausur: Zeilennummer und Lösungsvorschlag.
 // Die Zeilennummern zeigt dir der Editor am linken Rand.
 // ---------------------------------------------------------------
-// Fehler 1: Zeile ___   Korrektur:
-// Fehler 2: Zeile ___   Korrektur:
-// Fehler 3: Zeile ___   Korrektur:
-// Fehler 4: Zeile ___   Korrektur:
+// Fehler 1: Zeile 43   Korrektur: /:haus
+// Fehler 2: Zeile 48   Korrektur: /:haus ohne querys
+// Fehler 3: Zeile 45   Korrektur: parkdaten.getDataById(id)
+// Fehler 4: Zeile 44   Korrektur: haus im params req.params.haus
