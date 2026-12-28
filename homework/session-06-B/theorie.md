@@ -52,7 +52,18 @@ Implementieren Sie das zugehörige CSS-File, sodass folgende Eigenschaften erfü
 **✍️ Deine Antwort:**
 
 ```css
+#kalt {
+  background-color: "yellow";
+}
 
+.saft,
+.kaffee {
+  color: "red";
+}
+
+#heiss li {
+  padding: 5p;
+}
 ```
 
 ## Frage 2 [5 P] HTML-Formulare (Originalfrage, Aufgabe 1 c)
@@ -67,11 +78,11 @@ Beantworten Sie folgende Fragen:
 
 **✍️ Deine Antwort:**
 
-> (I) …
+> (I) nach dem action attribut gibt man die route an, zu der man nach dem absenden des formulars gelangt.
 >
-> (II) …
+> (II) die parameter eines Formulars befinden sich im HTTP Body. Die Daten werden mit einem Post per req.body.username und req.body.password übertragen.
 >
-> (III) …
+> (III) Innerhalb eines Input-Tags wird das Type-Attribut bestimmen, welche Art des Formularfeldes es ist.
 
 ## Frage 3 [3 P] Keep-Alive (Originalfrage, Aufgabe 1 d)
 
@@ -79,7 +90,7 @@ Mit welcher HTTP-Version wurde das HTTP Header Feld „Connection: keep-alive“
 
 **✍️ Deine Antwort:**
 
-> …
+> Das HTTP-Headerfeld Connection: keep-alive wurde mit HTTP 1.1 eingeführt, weil davor der TCP-Handshake bei jeder Anfrage des Clients neu gemacht wurde. Dabei wollte man die Geschwindigkeit reduzieren, dadurch, dass nicht jedes Mal eine neue Verbindung aufgebaut wurde, konnte man die Geschwindigkeit drastisch senken.
 
 ## Frage 4 [6 P] Server-Push (Originalfrage, Aufgabe 1 e)
 
@@ -91,7 +102,7 @@ In der Klausur waren dafür drei Diagramme mit je einer Linie für Client und Se
 
 **✍️ Deine Antwort:**
 
-> (I) Idee: …
+> (I) Idee: Server Push ist zum Beispiel, wenn der Client den Server fragt, kann ich Index HTML haben? und der Server antwortet gleich mit. Index, CSS und JavaScript, aber nur wenn das in dem Header-Tag des HTMLs drinnen steht. Damit der Client nicht mehrere Anfragen hintereinander schickt, Worte sich überlegt, der Server kann doch sich vorher schon überlegen, was der Client als nächstes braucht und das gleich mitschicken.
 >
 > HTTP/1.1:
 >
@@ -108,13 +119,13 @@ Ein Express-Server hat genau diese Routen:
 ```js
 app.use(express.json());
 
-app.get('/pisten', (req, res) => {
-    res.json(pisten);
+app.get("/pisten", (req, res) => {
+  res.json(pisten);
 });
 
-app.post('/pisten', (req, res) => {
-    pisten.push(req.body);
-    res.status(201).json(req.body);
+app.post("/pisten", (req, res) => {
+  pisten.push(req.body);
+  res.status(201).json(req.body);
 });
 ```
 
@@ -122,12 +133,12 @@ Welchen Statuscode erhält der Client jeweils, und was bedeutet er (je 1 P)?
 
 **✍️ Deine Antwort:**
 
-| Anfrage | Statuscode | Bedeutung |
-| --- | --- | --- |
-| `GET /pisten` | | |
-| `POST /pisten` mit einem JSON-Body | | |
-| `DELETE /pisten` | | |
-| `GET /pisten`, aber im Handler steht versehentlich `res.json(piste)`, und eine Variable `piste` gibt es nicht | | |
+| Anfrage                                                                                                       | Statuscode | Bedeutung |
+| ------------------------------------------------------------------------------------------------------------- | ---------- | --------- |
+| `GET /pisten`                                                                                                 |            |           |
+| `POST /pisten` mit einem JSON-Body                                                                            |            |           |
+| `DELETE /pisten`                                                                                              |            |           |
+| `GET /pisten`, aber im Handler steht versehentlich `res.json(piste)`, und eine Variable `piste` gibt es nicht |            |           |
 
 ---
 
@@ -188,10 +199,10 @@ Erläutern Sie das Ausführungsmodell von JavaScript im Browser. Welche Rolle sp
 
 ```js
 // ...
-document.getElementById('karte').set('zoom', 12);
-document.getElementById('karte').marker('Dom');
-document.getElementById('karte').zeichnen();
-let breite = document.getElementById('karte').get('breite');
+document.getElementById("karte").set("zoom", 12);
+document.getElementById("karte").marker("Dom");
+document.getElementById("karte").zeichnen();
+let breite = document.getElementById("karte").get("breite");
 ```
 
 **(II) [2 P]** Was muss eine Methode zurückgeben, damit man die nächste Methode direkt anhängen kann? Warum muss `get('breite')` am Ende der Kette stehen?
@@ -207,12 +218,18 @@ let breite = document.getElementById('karte').get('breite');
 ## Frage 10 [4 P] Reihenfolge vorhersagen
 
 ```js
-console.log('A');
-setTimeout(function () { console.log('B'); }, 100);
-setTimeout(function () { console.log('C'); }, 0);
-function d() { console.log('D'); }
+console.log("A");
+setTimeout(function () {
+  console.log("B");
+}, 100);
+setTimeout(function () {
+  console.log("C");
+}, 0);
+function d() {
+  console.log("D");
+}
 d();
-console.log('E');
+console.log("E");
 ```
 
 **(I) [2 P]** In welcher Reihenfolge erscheinen die Buchstaben?
@@ -262,12 +279,12 @@ Erläutern Sie den Unterschied zwischen einem threadbasierten und einem eventbas
 
 **✍️ Deine Antwort:**
 
-| Methode | Relative URL | Request Body | Funktion |
-| --- | --- | --- | --- |
-| | `/pisten/{piste}` | `{"laenge": "1200", "farbe": "rot"}` | Fügt die neue Piste zum Modell hinzu. |
-| | `/pisten/{piste}` | | Gibt die Piste `{piste}` zurück. |
-| | `/pisten/{piste}` | `{"farbe": "schwarz"}` | Ändert die Farbe der Piste `{piste}`. |
-| | `/pisten/{piste}` | | Löscht die Piste `{piste}`. |
+| Methode | Relative URL      | Request Body                         | Funktion                              |
+| ------- | ----------------- | ------------------------------------ | ------------------------------------- |
+|         | `/pisten/{piste}` | `{"laenge": "1200", "farbe": "rot"}` | Fügt die neue Piste zum Modell hinzu. |
+|         | `/pisten/{piste}` |                                      | Gibt die Piste `{piste}` zurück.      |
+|         | `/pisten/{piste}` | `{"farbe": "schwarz"}`               | Ändert die Farbe der Piste `{piste}`. |
+|         | `/pisten/{piste}` |                                      | Löscht die Piste `{piste}`.           |
 
 **(II) [1 P]** In der Klausur waren nur zwei Zeilen gegeben. An welchen zwei Angaben einer Zeile erkennen Sie, ob die Methode POST oder GET ist?
 
@@ -277,9 +294,9 @@ Erläutern Sie den Unterschied zwischen einem threadbasierten und einem eventbas
 
 Gegeben ist diese REST-Schnittstelle. Der Router ist mit `app.use('/haltestellen', router)` eingebunden.
 
-| Methode | Relative URL | Request Body | Funktion |
-| --- | --- | --- | --- |
-| POST | `/haltestellen/{haltestelle}/abfahrten?linie={linie}` | `{"ziel": "Hauptbahnhof", "minuten": 4}` | Fügt eine Abfahrt hinzu. |
+| Methode | Relative URL                                          | Request Body                             | Funktion                 |
+| ------- | ----------------------------------------------------- | ---------------------------------------- | ------------------------ |
+| POST    | `/haltestellen/{haltestelle}/abfahrten?linie={linie}` | `{"ziel": "Hauptbahnhof", "minuten": 4}` | Fügt eine Abfahrt hinzu. |
 
 **(a) [2 P]** Schreiben Sie die erste Zeile der Route, bis zur öffnenden geschweiften Klammer des Handlers.
 
@@ -318,13 +335,13 @@ Geben Sie für jede Anfrage an, **welche Zeile** antwortet und **was** der Clien
 
 **✍️ Deine Antwort:**
 
-| Nr. | Anfrage | Zeile | Antwort |
-| --- | --- | --- | --- |
-| (1) | `GET /pisten` | | |
-| (2) | `GET /pisten/4?farbe=rot` | | |
-| (3) | `GET /pisten/offen` | | |
-| (4) | `POST /lifte` | | |
-| (5) | `POST /pisten` mit dem Body `{"name":"Talabfahrt"}` | | |
+| Nr. | Anfrage                                             | Zeile | Antwort |
+| --- | --------------------------------------------------- | ----- | ------- |
+| (1) | `GET /pisten`                                       |       |         |
+| (2) | `GET /pisten/4?farbe=rot`                           |       |         |
+| (3) | `GET /pisten/offen`                                 |       |         |
+| (4) | `POST /lifte`                                       |       |         |
+| (5) | `POST /pisten` mit dem Body `{"name":"Talabfahrt"}` |       |         |
 
 ## Frage 16 [4 P] Middleware
 
@@ -363,9 +380,9 @@ Geben Sie für jede Anfrage an, **welche Zeile** antwortet und **was** der Clien
 ## Frage 17 [3 P] Die Antwort schicken
 
 ```js
-app.get('/schnee', (req, res) => {
-    res.send('45 cm');
-    res.json({ schneehoehe: 45 });
+app.get("/schnee", (req, res) => {
+  res.send("45 cm");
+  res.json({ schneehoehe: 45 });
 });
 ```
 

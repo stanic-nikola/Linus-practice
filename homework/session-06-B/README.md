@@ -74,7 +74,8 @@ Kurz ausfüllen, wenn du fertig bist.
 
 > **✍️ Network-Tab: Wie sieht der Body der Formular-Anfrage aus, wie der Body der Anfrage von der Schnellerfassung? Welchen `Content-Type` hat jede?**
 >
-> …
+> body skigebiet: gebiet=winterberg&datum=28.12.2026&schneehoehe=52&neuschnee=25&lifte=11 content-type: application/x-www-form-urlencoded
+> body erfassung: {"datum":"","schneehoehe":80,"neuschnee":35,"lifte":2} content-type: application/json
 
 > **✍️ Was war am schwierigsten, und was möchtest du in der nächsten Sitzung noch einmal sehen?**
 >
