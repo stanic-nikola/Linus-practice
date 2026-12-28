@@ -1,0 +1,12 @@
+{
+  "name": "homework-06-b-klausurtraining",
+  "private": true,
+  "type": "module",
+  "description": "Hausaufgabe 6 B: Klausurtraining JavaScript, Node.js und Express. Einzige Abhängigkeit: express (Version 4, wie in der Vorlesung).",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

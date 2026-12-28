@@ -1,0 +1,9 @@
+{
+  "name": "session-07-promises",
+  "private": true,
+  "type": "module",
+  "description": "Modul 11: Promises, async und await. Einzige Abhängigkeit: express (Version 4, wie in der Vorlesung), nur für Beispiel 8.",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
