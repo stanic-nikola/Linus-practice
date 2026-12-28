@@ -11,6 +11,7 @@
 | 5       | JavaScript-Grundlagen: Übungen (Modul 8) | [sessionExercise/session-04/](sessionExercise/session-04/README.md) | [homework/session-05/gesamtuebung/](homework/session-05/gesamtuebung/README.md) |
 | 6       | Node.js und Express (Modul 9, Modul 10) | [sessionExercise/session-06/](sessionExercise/session-06/README.md) | [homework/session-06/](homework/session-06/README.md) |
 | 6 B     | Klausurtraining: JavaScript, Node.js und Express |                                          | [homework/session-06-B/](homework/session-06-B/README.md) |
+| 7       | Promises, `async` und `await` (Modul 11) | [sessionExercise/session-07/](sessionExercise/session-07/README.md) | folgt nach der Übungssitzung |
 
 ## Aufbau
 
