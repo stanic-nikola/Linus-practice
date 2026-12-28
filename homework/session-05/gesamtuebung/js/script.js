@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
       feinstaub: Number(document.getElementById("feinstaub").value),
     };
     const id = messdaten.addData(datensatz.station, datensatz.datum, datensatz.feinstaub);
-    datenKnoten.textContent = JSON.stringify(datensatz);
+    datenKnoten.textContent = JSON.stringify(messdaten.getDataById(id));
 
     if (datensatz.feinstaub > grenzwert) {
       datenKnoten.style.color = "red";

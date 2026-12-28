@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Schnellerfassung</title>
+    <!--
+      Gesamtübung, Schritt 5: die Seite aus der Klausur-Programmieraufgabe, Teil (III).
+      GEGEBEN, nicht ändern. Deine Arbeit passiert in js/script.js.
+
+      Öffnen, während dein Server läuft:  http://localhost:3000/erfassung.html
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="js/script.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Schnellerfassung</h1>
+      <nav>
+        <a href="index.html">Startseite</a>
+        <a href="erfassung.html">Schnellerfassung</a>
+      </nav>
+    </header>
+
+    <main>
+      <label for="gebiet">gebiet</label>
+      <input type="text" id="gebiet" />
+
+      <label for="datum">datum</label>
+      <input type="text" id="datum" placeholder="27.12.2026" />
+
+      <label for="schneehoehe">schneehoehe</label>
+      <input type="number" id="schneehoehe" />
+
+      <label for="neuschnee">neuschnee</label>
+      <input type="number" id="neuschnee" />
+
+      <label for="lifte">lifte</label>
+      <input type="number" id="lifte" />
+
+      <p><button id="neuerEintrag">neuer Eintrag</button></p>
+
+      <div id="datensatz"></div>
+    </main>
+  </body>
+</html>
