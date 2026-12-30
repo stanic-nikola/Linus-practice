@@ -102,15 +102,15 @@ In der Klausur waren dafür drei Diagramme mit je einer Linie für Client und Se
 
 **✍️ Deine Antwort:**
 
-> (I) Idee: Server Push ist zum Beispiel, wenn der Client den Server fragt, kann ich Index HTML haben? und der Server antwortet gleich mit. Index, CSS und JavaScript, aber nur wenn das in dem Header-Tag des HTMLs drinnen steht. Damit der Client nicht mehrere Anfragen hintereinander schickt, Worte sich überlegt, der Server kann doch sich vorher schon überlegen, was der Client als nächstes braucht und das gleich mitschicken.
+> (I) Idee: Server Push ist zum Beispiel, wenn der Client den Server fragt, kann ich Index HTML haben? und der Server antwortet gleich mit. Index, CSS und JavaScript, aber nur wenn das in dem Header-Tag des HTMLs drinnen steht. Damit der Client nicht mehrere Anfragen hintereinander schickt, vorher überlegt, der Server kann doch sich vorher schon überlegen, was der Client als nächstes braucht und das gleich mitschicken.
 >
-> HTTP/1.1:
+> HTTP/1.1: Keep Alive
 >
-> HTTP/2 (no Push):
+> HTTP/2 (no Push): Pipelining
 >
-> HTTP/2 (with Push):
+> HTTP/2 (with Push): Mit dem Push habe ich oben schon erklärt. In Http3 kommt Multiplexing.
 >
-> (II) …
+> (II) Wenn der Server Push zu viele Images mitschickt, dann kommt die erste Seite beim Client erst an, wenn alles da ist. Man will ja am Anfang Die grobe Form laden, dann Bilder, CSS und alles nacheinander. Wenn alles gleichzeitig passiert, dann wartet der Client lange, aber es ist alles schon da.
 
 ## Frage 5 [4 P] Statuscodes
 
@@ -133,12 +133,12 @@ Welchen Statuscode erhält der Client jeweils, und was bedeutet er (je 1 P)?
 
 **✍️ Deine Antwort:**
 
-| Anfrage                                                                                                       | Statuscode | Bedeutung |
-| ------------------------------------------------------------------------------------------------------------- | ---------- | --------- |
-| `GET /pisten`                                                                                                 |            |           |
-| `POST /pisten` mit einem JSON-Body                                                                            |            |           |
-| `DELETE /pisten`                                                                                              |            |           |
-| `GET /pisten`, aber im Handler steht versehentlich `res.json(piste)`, und eine Variable `piste` gibt es nicht |            |           |
+| Anfrage                                                                                                       | Statuscode | Bedeutung                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------------------------------------------------------- |
+| `GET /pisten`                                                                                                 | x          | json objekt pisten geht an den client                                                                            |
+| `POST /pisten` mit einem JSON-Body                                                                            | 201        | Den Body in das Objekt Pisten pushen. Statuscode senden an den Client und das JSON-Objekt vom Buddy auch senden. |
+| `DELETE /pisten`                                                                                              | 200        | Das Objekt wurde gelöscht.                                                                                       |
+| `GET /pisten`, aber im Handler steht versehentlich `res.json(piste)`, und eine Variable `piste` gibt es nicht | 404        | Client Error                                                                                                     |
 
 ---
 
@@ -152,7 +152,7 @@ Sie haben eine Website in PHP geschrieben und diese mit dem Apache Webserver geh
 
 **✍️ Deine Antwort:**
 
-> …
+> 1. DNS-Prüfung 2. Anfrage an Server 3. Der Server schickt weiter an den PHP-Interpreter 4. Der PHP-Interpreter führt das PHP-Skript aus und wandelt es in HTML um und schickt es weiter an den Server 5. Der Server leitet das HTML-Formular an den Client weiter
 
 ## Frage 7 [4 P] Closure aufrufen (Format der Klausur, Aufgabe 2 b)
 
@@ -176,7 +176,7 @@ Geben Sie den zugehörigen Funktionsaufruf zum Ermitteln des Preises an, den Kin
 **✍️ Deine Antwort:**
 
 ```php
-
+$ergebnis = $tarif () (kinder, halbtags);
 ```
 
 ---
@@ -191,7 +191,7 @@ Erläutern Sie das Ausführungsmodell von JavaScript im Browser. Welche Rolle sp
 
 **✍️ Deine Antwort:**
 
-> …
+> Das Ausführungsmodell. Es gibt drei Aufgaben, die nacheinander ausgeführt werden. Erstmal wird das normale Java-Skript ausgeführt, von oben nach unten. Dann wird geguckt, wo ist Z-Timeout? Das wird auf die Event Loop gepackt und Async Await auf eine andere Event Loop, wenn das JavaScript mit den Console Logs durch ist. Wird das zweite mit den Async Await Funktionen ausgeführt und als drittes SetTimeout von oben nach unten.
 
 ## Frage 9 [5 P] Chaining (Format der Klausur, Aufgabe 3 b)
 
@@ -210,10 +210,10 @@ let breite = document.getElementById("karte").get("breite");
 **✍️ Deine Antwort:**
 
 ```js
-
+document.getElementById("karte").set("zoom", 12).marker("Dom").zeichnen().get("breite");
 ```
 
-> (II) …
+> (II) eine methde muss ein objekt zurückgegeben, um chaining zu benutzen. die. methode get muss ab ende kommen, weil sie kein objekt zuruck bekommt.
 
 ## Frage 10 [4 P] Reihenfolge vorhersagen
 
@@ -238,9 +238,9 @@ console.log("E");
 
 **✍️ Deine Antwort:**
 
-> (I) …
+> (I) A D E C B
 >
-> (II) …
+> (II)
 
 ## Frage 11 [4 P] Threadbasiert und eventbasiert
 
