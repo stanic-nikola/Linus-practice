@@ -240,7 +240,7 @@ console.log("E");
 
 > (I) A D E C B
 >
-> (II)
+> (II) das Skript wird abgearbeitet und dabei sind A und E und die Funktion D in der Event Loop und Timeout ist in der Queue und Await im Call Stack.
 
 ## Frage 11 [4 P] Threadbasiert und eventbasiert
 
@@ -248,7 +248,9 @@ Erläutern Sie den Unterschied zwischen einem threadbasierten und einem eventbas
 
 **✍️ Deine Antwort:**
 
-> …
+> threadbasiert ist wenn es einen hauptthread gibt und er nebenthreads öffnet. eventbasiert wenn es einen eventlistener gibt wie ein knopf wenn er geklickt wird passiert ein event.
+
+**Ist der wie ki threats**
 
 ## Frage 12 [4 P] Module und npm
 
@@ -267,11 +269,11 @@ Erläutern Sie den Unterschied zwischen einem threadbasierten und einem eventbas
 
 **✍️ Deine Antwort:**
 
-> (I) …
+> (I) in Zeile 2 wird die Bibliothek Express eingebunden, in Zeile 3 die Klasse Schneedaten und in Zeile 3 den Router, der in der anderen Klasse Skigebiet.json exportiert wurde.
 >
-> (II) …
+> (II) das ist der Unterschied zwischen Modul aus „Klasse einbinden“ und „Klasse direkt“.
 >
-> (III) …
+> (III) importiert das JSON-Modul.
 
 ## Frage 13 [3 P] REST-Schnittstellen (Format der Klausur, Aufgabe 3 l, Teil I)
 
@@ -281,14 +283,16 @@ Erläutern Sie den Unterschied zwischen einem threadbasierten und einem eventbas
 
 | Methode | Relative URL      | Request Body                         | Funktion                              |
 | ------- | ----------------- | ------------------------------------ | ------------------------------------- |
-|         | `/pisten/{piste}` | `{"laenge": "1200", "farbe": "rot"}` | Fügt die neue Piste zum Modell hinzu. |
-|         | `/pisten/{piste}` |                                      | Gibt die Piste `{piste}` zurück.      |
-|         | `/pisten/{piste}` | `{"farbe": "schwarz"}`               | Ändert die Farbe der Piste `{piste}`. |
-|         | `/pisten/{piste}` |                                      | Löscht die Piste `{piste}`.           |
+| post    | `/pisten/{piste}` | `{"laenge": "1200", "farbe": "rot"}` | Fügt die neue Piste zum Modell hinzu. |
+| get     | `/pisten/{piste}` |                                      | Gibt die Piste `{piste}` zurück.      |
+| patch   | `/pisten/{piste}` | `{"farbe": "schwarz"}`               | Ändert die Farbe der Piste `{piste}`. |
+| deleate | `/pisten/{piste}` |                                      | Löscht die Piste `{piste}`.           |
+
+> man muss wegen Idempotenz aufpassen. Patch und Put ist ähnlich, nur idempotet anders
 
 **(II) [1 P]** In der Klausur waren nur zwei Zeilen gegeben. An welchen zwei Angaben einer Zeile erkennen Sie, ob die Methode POST oder GET ist?
 
-> (II) …
+> (II) ob es einen Request-Header gibt oder nicht, und ob etwas hinzugefügt wird oder nur zurückgeben.
 
 ## Frage 14 [5 P] Von der Aufgabe zum Code
 
@@ -306,11 +310,11 @@ Gegeben ist diese REST-Schnittstelle. Der Router ist mit `app.use('/haltestellen
 
 **✍️ Deine Antwort:**
 
-> (a) …
+> (a) router.post("/haltestellen/haltestellen/:haltestelle/abfahrten", (req, res)=>{....})
 >
-> (b) …
+> (b) req.params.haltestelle und req.query.linie und req.body.ziel
 >
-> (c) …
+> (c) ganz oben unter const app = express;// app.use(express.json);
 
 ## Frage 15 [5 P] Welche Route antwortet?
 
@@ -335,13 +339,13 @@ Geben Sie für jede Anfrage an, **welche Zeile** antwortet und **was** der Clien
 
 **✍️ Deine Antwort:**
 
-| Nr. | Anfrage                                             | Zeile | Antwort |
-| --- | --------------------------------------------------- | ----- | ------- |
-| (1) | `GET /pisten`                                       |       |         |
-| (2) | `GET /pisten/4?farbe=rot`                           |       |         |
-| (3) | `GET /pisten/offen`                                 |       |         |
-| (4) | `POST /lifte`                                       |       |         |
-| (5) | `POST /pisten` mit dem Body `{"name":"Talabfahrt"}` |       |         |
+| Nr. | Anfrage                                             | Zeile | Antwort         |
+| --- | --------------------------------------------------- | ----- | --------------- |
+| (1) | `GET /pisten`                                       | 7     | Alle Pisten     |
+| (2) | `GET /pisten/4?farbe=rot`                           | 8     | Piste 4         |
+| (3) | `GET /pisten/offen`                                 | 9     | 2 Pisten offen  |
+| (4) | `POST /lifte`                                       | 404   |                 |
+| (5) | `POST /pisten` mit dem Body `{"name":"Talabfahrt"}` | 10    | Neu: Talabfahrt |
 
 ## Frage 16 [4 P] Middleware
 
@@ -371,11 +375,11 @@ Geben Sie für jede Anfrage an, **welche Zeile** antwortet und **was** der Clien
 
 **✍️ Deine Antwort:**
 
-> (I) …
+> (I) der cliet bekommt "sonnig". Jede Route wird im Serverlock gespeichert außer "#"
 >
-> (II) …
+> (II) es gibt keine direkte Route. Deshalb wird in Zeile 15 der Route eingebunden. Vorher laufen die zwei Funktionen: Protokoll und Zugang prüfen.
 >
-> (III) …
+> (III) es gibt wieder keine direkte Route, deshalb wird der Router in Zeile 15 ausgerufen. Aber es gibt kein Query Objekt für dann den Schlüssel und deshalb gibt es einen Fehler vom sever.
 
 ## Frage 17 [3 P] Die Antwort schicken
 
@@ -394,11 +398,11 @@ app.get("/schnee", (req, res) => {
 
 **✍️ Deine Antwort:**
 
-> (I) …
+> (I) nichts. Wenn er keine Route angibt, nichts, aber wenn er Schnee angibt im Browser als Route, dann 45 cm und ein JSON-Objekt.
 >
-> (II) …
+> (II) ein JSON-Objekt wird geschickt mit den Daten Schneehöhe und 45.
 >
-> (III) …
+> (III) 1. applikation/text 2. applikation/json
 
 ## Frage 18 [3 P] PHP und Node.js im Vergleich
 
@@ -410,6 +414,6 @@ In `app.js` steht außerhalb aller Routen die Zeile `let schneedaten = new Schne
 
 **✍️ Deine Antwort:**
 
-> (I) …
+> (I) bei der nächsten Anfrage ist die Variable in PHP wieder leer, weil Es mit dem Scope zu tun hat. Eine let Variable kann man verändern.
 >
-> (II) …
+> (II) JavaScript ist persistent, PHP nnicht
